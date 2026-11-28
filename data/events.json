@@ -1,6 +1,39 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "events": [
+    {
+      "id": "evt-2026-11-21-bepicolombo-mercury-orbit",
+      "date": "2026-11-21",
+      "event_date": "2026-11-21",
+      "published_at": "2026-11-23",
+      "recorded_at": "2026-11-28",
+      "updated_at": "2026-11-28",
+      "topic": "cislunar",
+      "status": "confirms",
+      "title": "BepiColombo confirma competências europeias e japonesas em exploração espacial profunda",
+      "summary": "A missão ESA–JAXA alcançou órbita estável de Mercúrio em 21 de novembro após oito anos de viagem, propulsão elétrica solar e nove assistências gravitacionais. Foi a primeira captura por estabilidade fraca em outro planeta. Uma falha de software interrompeu a frenagem após cerca de 77% da variação de velocidade prevista; a órbita obtida tem período de 75 horas em vez de 58. A ESA adaptou a sequência restante sem manobras adicionais, embora a margem para novos problemas tenha diminuído.",
+      "impact": "Confirma competências de navegação, propulsão, integração internacional e recuperação operacional em espaço profundo, relevantes para diversificação dos atores da infraestrutura espacial até 2030. Não demonstra transporte lunar, autonomia integral ou operação científica dos dois orbitadores; não altera datas de Artemis ou ILRS.",
+      "timeline": [
+        "2026 — Inserção orbital de missão europeia-japonesa em Mercúrio",
+        "2027 — Operações científicas previstas para abril, condicionadas à separação e ajustes orbitais",
+        "2028–2030 — Acompanhar transferência efetiva de competências para infraestrutura espacial e cislunar"
+      ],
+      "maturity": "Inserção orbital demonstrada; separação dos orbitadores e operação científica pendentes",
+      "source": {
+        "name": "ESA — BepiColombo safely in Mercury orbit despite unexpected challenge (23 nov 2026)",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge"
+      },
+      "related_sources": [
+        {
+          "name": "ESA — Latest updates",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+        },
+        {
+          "name": "CNN Brasil — Falha de software (28 nov 2026)",
+          "url": "https://www.cnnbrasil.com.br/ciencia/falha-de-software-interrompe-chegada-da-espaconave-bilionaria-a-mercurio-japao-e-europa-sao-responsaveis-pelo-projeto/"
+        }
+      ]
+    },
     {
       "id": "evt-2026-10-21-positron-quantum-cyclotron",
       "date": "2026-10-21",
