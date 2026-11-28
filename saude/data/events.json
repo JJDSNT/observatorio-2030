@@ -77,6 +77,21 @@
       }
     },
     {
+      "id": "2026-11-09-microrrobotica-cardiovascular",
+      "title": "Microrrobótica magnética cardiovascular: da navegação direcionada à trombólise experimental",
+      "published_at": "2026-11-09",
+      "topic": "organs",
+      "stage": "Pré-clínico · síntese de estudos e divulgação institucional",
+      "summary": "A plataforma de Landers et al. (Science, 2025, doi:10.1126/science.adx1708) utiliza cápsulas magnéticas para entrega direcionada. Trabalhos subsequentes investigam módulos cooperativos para administração cardíaca (doi:10.1002/admt.71353) e microrrobôs geradores de fluxo para favorecer trombólise, divulgados pela ETH Zürich em novembro de 2026.",
+      "limitations": "Não há eficácia clínica humana estabelecida. Os resultados quantitativos da trombólise e o estado da revisão por pares não foram reconfirmados nesta atualização. Segurança vascular, recuperação ou eliminação dos dispositivos e durabilidade exigem investigação.",
+      "barrier": "Intervenção localizada e minimamente invasiva em tecidos e vasos.",
+      "impact": "Convergência de navegação magnética e administração terapêutica localizada; potencial de reduzir exposição sistêmica ainda sujeito a validação.",
+      "source": {
+        "name": "Landers et al., Science (2025); estudos complementares no resumo",
+        "url": "https://doi.org/10.1126/science.adx1708"
+      }
+    },
+    {
       "id": "2026-11-06-senolise-cisteinas",
       "title": "Senólise por vulnerabilidade redox aumenta sobrevida em camundongos",
       "published_at": "2026-11-06",
@@ -134,6 +149,21 @@
       "source": {
         "name": "Lee et al., Nature (estudo original, 21/10/2026)",
         "url": "https://doi.org/10.1038/s41586-026-11152-9"
+      }
+    },
+    {
+      "id": "2026-10-16-microrrobotica-celular-oncologia",
+      "title": "Microrrobótica celular aplicada à oncologia: direcionamento magnético de agentes terapêuticos vivos",
+      "published_at": "2026-10-16",
+      "topic": "oncology",
+      "stage": "Pré-clínico · síntese de pesquisas",
+      "summary": "Pesquisa sobre células CAR-NK magneticamente direcionadas investiga controle coletivo para administração de imunoterapia celular em tumores sólidos (PMID 42886800). Uma abordagem complementar investiga células geneticamente modificadas para produzir TRAIL localmente (doi:10.1126/sciadv.aea9831). A combinação de direcionamento físico e seletividade biológica constitui o foco da investigação.",
+      "limitations": "As fontes integrais não foram reconfirmadas nesta atualização; não se apresentam estimativas quantitativas de eficácia, sobrevivência ou segurança. Não há validação clínica humana estabelecida.",
+      "barrier": "Entrega de terapias celulares a regiões tumorais de difícil acesso.",
+      "impact": "Possível integração entre imunoterapia celular, engenharia genética e controle magnético, ainda experimental.",
+      "source": {
+        "name": "Therapeutic-scale CAR-NK microrobots, registro PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42886800/"
       }
     },
     {
@@ -299,6 +329,21 @@
       "source": {
         "name": "Celik et al., Chemical Engineering Journal",
         "url": "https://doi.org/10.1016/j.cej.2026.178521"
+      }
+    },
+    {
+      "id": "2026-06-16-microrrobotica-regeneracao-cartilagem",
+      "title": "Microrrobôs biodegradáveis combinam células-tronco e fatores bioativos para reparação cartilaginosa",
+      "published_at": "2026-06-16",
+      "topic": "regeneration",
+      "stage": "Pré-clínico · coelhos vivos e cartilagem humana ex vivo",
+      "summary": "Tang et al. desenvolveram microrrobôs de núcleo magnético biodegradável e revestimento de células-tronco mesenquimais, permitindo direcionamento externo e liberação sustentada de TGF-β1. O resumo do artigo relata melhorias no reparo da cartilagem em coelhos e em tecido humano isolado. A abordagem amplia pesquisas anteriores sobre transporte celular magnético (Science Robotics, 2020, doi:10.1126/scirobotics.aay6626).",
+      "limitations": "O resumo primário foi confirmado, mas os dados quantitativos integrais, propriedades biomecânicas e durabilidade não foram verificados. Não demonstra regeneração clínica em pacientes.",
+      "barrier": "Administração localizada de células e sinais regenerativos.",
+      "impact": "Integração de transporte celular e liberação sustentada de fatores bioativos numa plataforma biodegradável.",
+      "source": {
+        "name": "Tang et al., Small 22, e74212 (2026)",
+        "url": "https://doi.org/10.1002/smll.74212"
       }
     },
     {
