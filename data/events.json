@@ -1,6 +1,86 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "events": [
+    {
+      "id": "evt-2026-11-30-dissipative-structural-plasticity",
+      "date": "2026-11-30",
+      "event_date": "2026-11-30",
+      "published_at": "2026-11-30",
+      "recorded_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "topic": "neuro-alt-compute",
+      "status": "confirms",
+      "title": "Plasticidade estrutural dissipativa permite processamento temporal em material neuromórfico",
+      "summary": "Nanopartículas de ouro funcionalizadas com viologênios agregam-se e dispersam-se reversivelmente por processos eletroquímicos. A dinâmica dependente do histórico de estímulos permite distinguir nove sequências em um dispositivo com dois nós virtuais. O trabalho relata variação de tensão de 100 mV e dinâmica estrutural em segundos a minutos.",
+      "impact": "Confirma a exploração computacional da auto-organização dissipativa e da memória física. Não demonstra aprendizagem contínua generalista, eficiência energética integral ou integração escalável. Acompanhar redes físicas, estabilidade, retenção e reprodução independente.",
+      "maturity": "Experimento revisado por pares; dispositivo individual; reprodução independente não identificada.",
+      "source": {
+        "name": "Nature Nanotechnology — Structural plasticity of a dissipative neuromorphic material enables temporal information processing",
+        "url": "https://doi.org/10.1038/s41565-026-02333-8"
+      },
+      "timeline": [
+        "2027–2030 — Diversificação dos substratos da inteligência; acompanhar integração e escalabilidade"
+      ],
+      "related_sources": [
+        {
+          "name": "Nature Materials — redes de nanofios auto-organizadas (2021)",
+          "url": "https://doi.org/10.1038/s41563-021-01099-9"
+        },
+        {
+          "name": "Nature Communications — aprendizagem online em nanofios (2023)",
+          "url": "https://doi.org/10.1038/s41467-023-42470-5"
+        },
+        {
+          "name": "Nature Communications — dinâmica de redes neuromórficas (2025)",
+          "url": "https://doi.org/10.1038/s41467-025-58741-2"
+        }
+      ]
+    },
+    {
+      "id": "evt-2026-05-biological-neural-network-3d",
+      "date": "2026-05",
+      "event_date": "2026-05",
+      "published_at": "2026-05",
+      "recorded_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "topic": "neuro-alt-compute",
+      "status": "confirms",
+      "title": "Rede neural viva tridimensional integra microeletrônica distribuída",
+      "summary": "Trabalho da edição de maio de 2026 da Nature Electronics descreve uma malha microeletrônica tridimensional integrada a dezenas de milhares de neurônios vivos, com acompanhamento por mais de seis meses e discriminação de padrões espaciais e temporais de estimulação. A divulgação de novembro motivou o registro retrospectivo.",
+      "impact": "Confirma avanços na interface distribuída entre redes neurais vivas e eletrônica. Não demonstra inteligência generalista, autonomia cognitiva ou vantagem energética integral.",
+      "maturity": "Demonstração experimental revisada por pares; registro retrospectivo; data diária de publicação não confirmada.",
+      "source": {
+        "name": "Nature Electronics — A three-dimensional micro-instrumented neural network device",
+        "url": "https://doi.org/10.1038/s41928-026-01608-1"
+      },
+      "timeline": [
+        "2027–2030 — Computação biológica e sistemas híbridos bio-silício"
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "evt-2026-11-18-ai-research-acceleration",
+      "date": "2026-11-18",
+      "event_date": "2026-11-18",
+      "published_at": "2026-11-18",
+      "recorded_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "topic": "ai",
+      "status": "confirms",
+      "title": "Agentes de IA ampliam execução paralela de tarefas de pesquisa",
+      "summary": "Relatório interno da OpenAI apresenta aumento de cerca de 4 para 45,6 horas diárias de execução de agentes por pesquisador, incluindo concorrência. A taxa estimada de conclusão autônoma de tarefas de 2–4 horas humanas passou de 23% para 46%, e de 4–8 horas de 13% para 35%, entre março e outubro de 2026.",
+      "impact": "Evidência de adoção e reorganização do trabalho de pesquisa em IA; relevante também para Trabalho e AGI. Horas de execução não equivalem a produtividade humana; taxas internas não demonstram AGI, ganho causal de produtividade ou autoaperfeiçoamento recursivo autônomo.",
+      "maturity": "Relatório primário de uso interno; avaliação independente não demonstrada.",
+      "source": {
+        "name": "OpenAI — Research acceleration: The jagged frontier",
+        "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+      },
+      "timeline": [
+        "2027 — Automação cognitiva",
+        "2029 — IA pesquisadora"
+      ],
+      "related_sources": []
+    },
     {
       "id": "evt-2026-11-21-bepicolombo-mercury-orbit",
       "date": "2026-11-21",
