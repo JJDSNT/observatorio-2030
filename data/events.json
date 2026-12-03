@@ -1,6 +1,113 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "events": [
+    {
+      "id": "evt-2026-12-02-northwestern-biohybrid-muscle-feedback",
+      "date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "published_at": "2026-12-02",
+      "recorded_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "topic": "robotics",
+      "status": "confirms",
+      "title": "Robótica bio-híbrida integra músculos vivos e controle fisiológico em malha fechada",
+      "summary": "Northwestern demonstrou robô com dois feixes musculares cultivados e fibras condutoras PEDOT incorporadas, permitindo atuação seletiva a partir de 1 V. Em ensaios de controle muscular, o sinal de deformação orientou pausas e retomadas da estimulação, reduzindo fadiga e marcadores de estresse metabólico.",
+      "impact": "Complementa o marco de 13/11 sobre neurônios vivos em robótica, com foco distinto em atuação e sensoriamento. Reforça robótica bio-híbrida e interfaces bioeletrônicas em 2027–2030 (temas 4, 10 e 11). Não demonstra aprendizagem, autonomia cognitiva ou manutenção metabólica prolongada.",
+      "timeline": [
+        "2026 — Robótica bio-híbrida integra músculos vivos e controle fisiológico em malha fechada",
+        "2027–2030 — Reforço da trajetória de robótica bio-híbrida, sem antecipação de datas"
+      ],
+      "maturity": "Artigo revisado por pares em Matter; protótipo laboratorial e ensaios de controle muscular, sem reprodução independente confirmada.",
+      "source": {
+        "name": "Trabalho científico original",
+        "url": "https://doi.org/10.1016/j.matt.2026.103127"
+      },
+      "related_sources": [
+        {
+          "name": "Divulgação institucional",
+          "url": "https://rivnay.northwestern.edu/news/2026/12/02/xie-matter-biohybrid-robot/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2026-11-30-sparrow-deterministic-photon-entanglement",
+      "date": "2026-11-30",
+      "event_date": "2026-11-30",
+      "published_at": "2026-11-30",
+      "recorded_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "topic": "quantum",
+      "status": "confirms",
+      "title": "Interface semicondutora gera estados multifotônicos entrelaçados sob demanda",
+      "summary": "Sparrow Quantum e colaboradores demonstraram interface spin-fóton em ponto quântico, com fidelidade spin-fóton superior a 90%, violação de desigualdade de Bell e estados entrelaçados validados até quatro qubits (spin e fótons). Doze qubits são projeção, não resultado medido.",
+      "impact": "Reforça trajetórias de computação fotônica e interconexões quânticas em 2027–2029. A substituição estimada de 100–1.000 fontes probabilísticas depende da arquitetura e não foi demonstrada em processador completo.",
+      "timeline": [
+        "2026 — Interface semicondutora gera estados multifotônicos entrelaçados sob demanda",
+        "2027–2029 — Reforço das hipóteses existentes, sem antecipação de datas"
+      ],
+      "maturity": "Preprint experimental, divulgado institucionalmente em 02/12; revisão por pares e reprodução independente não confirmadas.",
+      "source": {
+        "name": "Trabalho científico original",
+        "url": "https://arxiv.org/abs/2611.40634"
+      },
+      "related_sources": [
+        {
+          "name": "Divulgação institucional",
+          "url": "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers"
+        }
+      ]
+    },
+    {
+      "id": "evt-2026-12-01-cellgemma-functional-discovery",
+      "date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "published_at": "2026-12-01",
+      "recorded_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "topic": "ai",
+      "status": "confirms",
+      "title": "CellGemma identifica intervenções biológicas com validação funcional in vitro",
+      "summary": "O relatório CellGemma descreve modelo de respostas celulares treinado com mais de 564 milhões de perfis celulares e triagem virtual de intervenções. Compostos selecionados foram testados em linhagens de carcinoma de tireoide para aumentar expressão de GPNMB e sensibilizar células à terapia CAR-T. A resposta variou entre linhagens.",
+      "impact": "Reforça a hipótese de IA pesquisadora em 2027–2029 pela passagem de previsão computacional a teste funcional. Trata-se de novos usos potenciais de compostos, não descoberta de moléculas inéditas, eficácia clínica ou AGI. Seletividade e segurança permanecem abertas.",
+      "timeline": [
+        "2026 — CellGemma identifica intervenções biológicas com validação funcional in vitro",
+        "2027–2029 — Reforço das hipóteses existentes, sem antecipação de datas"
+      ],
+      "maturity": "Relatório técnico com validação in vitro; acesso parcial ao manuscrito e reprodução independente não confirmada.",
+      "source": {
+        "name": "Trabalho científico original",
+        "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "evt-2026-12-02-quantinuum-realtime-universal-logic",
+      "date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "published_at": "2026-12-02",
+      "recorded_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "topic": "quantum",
+      "status": "confirms",
+      "title": "Quantinuum integra operações quânticas lógicas universais e decodificação em tempo real",
+      "summary": "Helios demonstrou operações lógicas universais em código qLDPC Bring [[30,8,3]], combinado com código Steane, e decisões adaptativas durante circuitos por decodificação acelerada em GPU. Sete decisões permitem 128 trajetórias. Em benchmark separado, a taxa efetiva de erro lógico por camada caiu de 10,79% para 0,719%.",
+      "impact": "Complementa o marco de 19/10 sobre supressão de erros. Reforça a trajetória para Apollo em 2029, meta empresarial, sem demonstrar vantagem prática ou tolerância a falhas em escala industrial. A decodificação final pode ocorrer após a execução.",
+      "timeline": [
+        "2026 — Quantinuum integra operações quânticas lógicas universais e decodificação em tempo real",
+        "2027–2029 — Reforço das hipóteses existentes, sem antecipação de datas"
+      ],
+      "maturity": "Preprint experimental; reprodução independente não confirmada.",
+      "source": {
+        "name": "Trabalho científico original",
+        "url": "https://arxiv.org/abs/2612.02257"
+      },
+      "related_sources": [
+        {
+          "name": "Divulgação institucional",
+          "url": "https://www.quantinuum.com/blog/quantinuum-demonstrates-real-time-decoding-with-universal-logic"
+        }
+      ]
+    },
     {
       "id": "evt-2026-11-30-anthropic-post-quantum-cryptography",
       "date": "2026-11-30",
