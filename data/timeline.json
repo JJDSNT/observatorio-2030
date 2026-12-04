@@ -1,6 +1,6 @@
 {
   "version": "2026-10-21",
-  "updated": "2026-11-28",
+  "updated": "2026-12-04",
   "years": [
     {
       "year": 2026,
@@ -12,7 +12,8 @@
         "Computação biológica avança para experimentos de infraestrutura multiunidade e rack-scale",
         "Mobilidade aérea avançada entra no radar de adoção: certificação de eVTOLs e implantação inicial de infraestrutura de vertiports",
         "Microrrobótica demonstra navegação controlada e entrega localizada em modelos anatômicos e tecidos ex vivo; evidência experimental, não terapia clínica",
-        "Exploração espacial profunda: BepiColombo confirma competências europeias e japonesas em navegação, propulsão e inserção orbital interplanetária; transferência para infraestrutura cislunar permanece a demonstrar."
+        "Exploração espacial profunda: BepiColombo confirma competências europeias e japonesas em navegação, propulsão e inserção orbital interplanetária; transferência para infraestrutura cislunar permanece a demonstrar.",
+        "Industrialização orbital: plataformas comerciais experimentais, fabricação de fibras ópticas em microgravidade e recuperação de cápsulas demonstram competências complementares; rentabilidade industrial ainda não estabelecida."
       ]
     },
     {
@@ -26,7 +27,8 @@
         "Convergência Neuro-AI e computação neuromórfica amplia aplicações em percepção, edge AI e robótica",
         "eVTOLs avançam da certificação e demonstrações para primeiras operações comerciais e validação de vertiports em mercados pioneiros",
         "Lunar Pathfinder, primeiro satélite de retransmissão lunar do programa Moonlight da ESA: lançamento previsto para 2027 com a missão Blue Ghost 2, sem data confirmada",
-        "Artemis III tem como meta demonstrar em órbita terrestre encontro e acoplagem da Orion com módulos de teste HLS da SpaceX e/ou Blue Origin; observar maturidade de Starship V3 e transferência orbital de propelente (objetivos sujeitos a atrasos)"
+        "Artemis III tem como meta demonstrar em órbita terrestre encontro e acoplagem da Orion com módulos de teste HLS da SpaceX e/ou Blue Origin; observar maturidade de Starship V3 e transferência orbital de propelente (objetivos sujeitos a atrasos)",
+        "Industrialização orbital: acompanhar repetibilidade de missões produtivas, automação e recuperação de amostras."
       ]
     },
     {
@@ -40,7 +42,8 @@
         "Interfaces neurais bidirecionais e substratos adaptativos tornam-se um eixo relevante de observação",
         "Mobilidade aérea avançada testa viabilidade econômica: expansão inicial de rotas, frotas e redes de vertiports",
         "Micro/nanorrobótica busca validação pré-clínica reproduzível em ambientes fisiológicos complexos, com rastreamento, eficácia e segurança (projeção, confiança média)",
-        "Starship HLS e Blue Moon: avaliar demonstração lunar não tripulada, reabastecimento orbital, integração com Orion e logística lunar antes de inferir capacidade operacional"
+        "Starship HLS e Blue Moon: avaliar demonstração lunar não tripulada, reabastecimento orbital, integração com Orion e logística lunar antes de inferir capacidade operacional",
+        "Industrialização orbital: acompanhar validação de materiais e produtos farmacêuticos de alto valor, com comparação terrestre e custos de retorno."
       ]
     },
     {
@@ -54,7 +57,8 @@
         "Fusão avança de experimentos para desafios de engenharia de plantas-piloto",
         "Sistemas cognitivos híbridos bio-silício emergem como cenário de convergência a monitorar",
         "AAM entra em fase de seleção de mercado: custos, utilização, segurança, integração urbana e aceitação pública determinam onde o modelo escala",
-        "China: Chang’e-8 tem lançamento previsto por volta de 2029 para experimentos de utilização de recursos locais e preparação da ILRS (meta CNSA: https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670293/content.html)."
+        "China: Chang’e-8 tem lançamento previsto por volta de 2029 para experimentos de utilização de recursos locais e preparação da ILRS (meta CNSA: https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670293/content.html).",
+        "Industrialização orbital: possível integração de plataformas produtivas e logística comercial, condicionada à maturidade operacional."
       ]
     },
     {
@@ -70,7 +74,8 @@
         "Micro/nanorrobótica pode alcançar primeiros estudos clínicos humanos de segurança e viabilidade em aplicações selecionadas até 2029–2030; hipótese de baixa a média confiança, sem pressupor aprovação ou uso rotineiro",
         "China: objetivo de pouso lunar tripulado até 2030, com Long March-10, Mengzhou e Lanyue; meta, não capacidade demonstrada (https://english.www.gov.cn/news/202605/23/content_WS6a118ca1c6d00ca5f9a0b33c.html).",
         "Energia lunar contínua: NASA/DOE visam Lunar Reactor-1 (LR-1), 20 kW elétricos, pronto para lançamento até 2030, com vida operacional prevista de pelo menos cinco anos após implantação; não implica operação lunar em 2030 (https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/).",
-        "Infraestrutura lunar internacional: acompanhar evolução efetiva de energia, comunicações, navegação, logística, robótica, ISRU e preparação de bases, incluindo ILRS e Moon Base; não pressupor bases permanentes operacionais até 2030."
+        "Infraestrutura lunar internacional: acompanhar evolução efetiva de energia, comunicações, navegação, logística, robótica, ISRU e preparação de bases, incluindo ILRS e Moon Base; não pressupor bases permanentes operacionais até 2030.",
+        "Possível emergência de cadeias produtivas orbitais especializadas, condicionada à vantagem material, custos, demanda e continuidade da infraestrutura após a ISS; não pressupõe produção industrial em larga escala."
       ]
     }
   ]
