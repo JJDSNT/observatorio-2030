@@ -509,6 +509,34 @@
         "name": "Wang et al., Nature Communications (2026)",
         "url": "https://doi.org/10.1038/s41467-026-69521-x"
       }
+    },
+    {
+      "id": "2026-11-20-atpnbot-recuperacao-bioenergetica",
+      "title": "Nanorrobôs biohíbridos produzem ATP intracelular e recuperam função cardíaca em camundongos",
+      "published_at": "2026-11-20",
+      "stage": "Evidência pré-clínica in vivo",
+      "summary": "Yue e colaboradores desenvolveram ATPNbots com ATP sintase bacteriana integrada a membranas lipídicas e ativação por luz infravermelha próxima. Em laboratório, a síntese de ATP persistiu por pelo menos 60 minutos, com taxa máxima de 0,57 µM/min. Em camundongos com cardiotoxicidade induzida por doxorrubicina, observaram melhora da função contrátil, sinal de acúmulo cardíaco 2,4 vezes superior ao controle passivo e área de fibrose de 5,85%.",
+      "barrier": "Suplementação energética localizada em células com disfunção mitocondrial.",
+      "impact": "Demonstra a possibilidade de complementar artificialmente o metabolismo energético de células existentes, componente potencial de futuras estratégias de manutenção intracelular.",
+      "limitations": "Modelo de lesão induzida, não de envelhecimento natural; avaliações cardíacas com três animais por grupo. Depende de iluminação externa. Segurança prolongada, eficácia humana e manutenção contínua não demonstradas.",
+      "source": {
+        "name": "Yue et al., Science Advances (2026)",
+        "url": "https://doi.org/10.1126/sciadv.aej7353"
+      }
+    },
+    {
+      "id": "2026-11-25-mitodart-computacao-molecular",
+      "title": "Computação molecular por DNA combina intervenção mitocondrial seletiva e monitoramento da resposta celular",
+      "published_at": "2026-11-25",
+      "stage": "Evidência experimental pré-clínica",
+      "summary": "Yuan e colaboradores desenvolveram Mito-DART, sistema de montagem intracelular de DNA direcionado às mitocôndrias. Uma operação lógica AND responde à endonuclease APE1 e a microRNAs tumorais, desencadeando montagem de DNA, disfunção mitocondrial e respostas associadas à apoptose. O dispositivo também permite detectar a liberação de citocromo c em até uma hora após a intervenção mitocondrial.",
+      "barrier": "Combinar reconhecimento seletivo de células, intervenção molecular e leitura precoce da resposta.",
+      "impact": "Oferece um componente experimental para sistemas programáveis de vigilância e intervenção celular, potencialmente relevantes ao controle do câncer e à manutenção biológica.",
+      "limitations": "Avaliação baseada no resumo científico original. Não demonstra cura do câncer, eficácia clínica, controle autônomo em malha fechada ou segurança de longo prazo.",
+      "source": {
+        "name": "Yuan et al., Angewandte Chemie International Edition (2026)",
+        "url": "https://doi.org/10.1002/anie.9226602"
+      }
     }
   ]
 }
