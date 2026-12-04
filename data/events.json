@@ -1,6 +1,47 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "events": [
+    {
+      "id": "evt-2026-12-02-orbital-industrialization",
+      "date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "published_at": "2026-12-04",
+      "recorded_at": "2026-12-04",
+      "updated_at": "2026-12-04",
+      "topic": "cislunar",
+      "status": "confirms",
+      "title": "Industrialização orbital avança com plataformas comerciais, recuperação de cargas e fabricação em microgravidade",
+      "summary": "Em 2 de dezembro, a AZSPACE colocou em órbita o complexo experimental não tripulado Haidian-1 (DEAR-6 e DEAR-11), com massa de aproximadamente 1,4 tonelada, 600 kg de equipamentos e 76 cargas experimentais. Separação, encontro, acoplamento e retorno de amostras permanecem pendentes. A Varda já demonstrou processamento farmacêutico e retornos de cápsulas em missões distintas, nem todas produtivas. A Flawless Photonics produziu 11,8 km de fibra ZBLAN na ISS em 2024; análises divulgadas em 2026 indicam menor atenuação em determinadas configurações, sem benefício universal.",
+      "impact": "A convergência entre plataformas experimentais comerciais, logística de retorno e vantagens materiais mensuráveis reforça a hipótese de cadeias produtivas orbitais especializadas até 2030. Não demonstra rentabilidade, produção em escala industrial ou estação comercial plenamente operacional. Impurezas, custos de lançamento e retorno, automação e continuidade da infraestrutura após a ISS permanecem gargalos.",
+      "timeline": [
+        "2026 — Evidências complementares de fabricação em microgravidade, recuperação e plataformas experimentais comerciais",
+        "2027–2028 — Acompanhar repetibilidade, automação, recuperação de amostras e validação de produtos de alto valor",
+        "2029–2030 — Possível emergência de cadeias produtivas orbitais especializadas, condicionada a custos e infraestrutura"
+      ],
+      "maturity": "Inserção orbital confirmada; fabricação e recuperação demonstradas em outras missões; vantagem óptica parcial reportada em análise independente. Artigo original ZBLAN não acessado integralmente; rentabilidade não demonstrada.",
+      "source": {
+        "name": "Governo distrital de Haidian — Haidian-1 Blasts Off Into Space (3 dez 2026)",
+        "url": "https://en.bjhd.gov.cn/investinginhaidian/latesttrends/202612/t20261203_4838274.shtml"
+      },
+      "related_sources": [
+        {
+          "name": "Reuters — AZSPACE commercial space-station prototype",
+          "url": "https://www.reuters.com/business/media-telecom/chinese-firm-azspace-launches-commercial-space-station-prototype-2026-12-02/"
+        },
+        {
+          "name": "IEEE Spectrum — ZBLAN fiber optics in orbit",
+          "url": "https://spectrum.ieee.org/zblan-fiber-optic-cables-iss"
+        },
+        {
+          "name": "NASA — Optical Fiber Production",
+          "url": "https://www.nasa.gov/humans-in-space/optical-fiber-production/"
+        },
+        {
+          "name": "Reuters — Varda orbital drug manufacturing",
+          "url": "https://www.reuters.com/legal/transactional/varda-raises-250-million-16-billion-valuation-scale-orbital-drug-manufacturing-2026-09-30/"
+        }
+      ]
+    },
     {
       "id": "evt-2026-12-02-northwestern-biohybrid-muscle-feedback",
       "date": "2026-12-02",
