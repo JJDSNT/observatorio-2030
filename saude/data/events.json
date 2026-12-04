@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-04",
   "events": [
     {
       "id": "2026-11-28-microbioma-regulacao-multiorganica",
@@ -494,6 +494,20 @@
       "source": {
         "name": "Science",
         "url": "https://doi.org/10.1126/science.adu8000"
+      }
+    },
+    {
+      "id": "2026-02-25-motor-molecular-rna",
+      "title": "Motor molecular programável alimentado por RNA realiza ciclos mecânicos autônomos",
+      "published_at": "2026-02-25",
+      "stage": "Engenharia molecular experimental in vitro",
+      "summary": "Wang e colaboradores construíram um atuador de origami de DNA que movimenta uma partícula de 500 nm. A hibridização com RNA promove a mudança conformacional e a RNase H permite reiniciar o ciclo. Em condições otimizadas, observaram ciclos de aproximadamente 10 segundos; a seleção por sequência permite endereçar diferentes atuadores.",
+      "barrier": "Conversão controlada de energia química em trabalho mecânico e atuação molecular seletiva.",
+      "impact": "Estabelece um componente experimental para futuras máquinas de manutenção intracelular programável, sem demonstrar reparação biológica ou extensão da vida.",
+      "limitations": "Sistema ancorado em substrato experimental, dependente de reagentes disponíveis; não demonstrado dentro de células vivas. Durabilidade, integração e segurança biológica permanecem em aberto.",
+      "source": {
+        "name": "Wang et al., Nature Communications (2026)",
+        "url": "https://doi.org/10.1038/s41467-026-69521-x"
       }
     }
   ]
