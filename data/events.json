@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "events": [
+    {
+      "id": "evt-2026-12-03-robotic-contextual-memory",
+      "date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "published_at": "2026-12-03",
+      "recorded_at": "2026-12-05",
+      "updated_at": "2026-12-05",
+      "topic": "robotics",
+      "status": "confirms",
+      "title": "Memória temporal e contextual na robótica autônoma",
+      "summary": "O preprint S²Mem apresenta mecanismos de seleção e recuperação de eventos relevantes para decisões robóticas. Os autores reportam 80,9% de sucesso em robôs físicos contra 39,5% da referência. Intervenções sobre a memória fornecem evidência experimental de sua influência nas ações. Workspace Models e T²Mem, trabalhos anteriores divulgados em setembro, constituem evidências complementares de abordagens distintas de memória robótica.",
+      "impact": "Reforça a perspectiva de autonomia em tarefas sequenciais e ambientes parcialmente observáveis em 2027–2028. Não demonstra aprendizagem contínua de novas habilidades, AGI ou autonomia irrestrita. Os resultados dos três trabalhos não são diretamente comparáveis.",
+      "timeline": [
+        "2026 — Demonstrações experimentais de memória contextual para decisões robóticas",
+        "2027–2028 — Acompanhar generalização, retenção, robustez e replicação independente em robôs físicos"
+      ],
+      "maturity": "Preprint com experimentos físicos reportados pelos autores; reprodução independente não confirmada.",
+      "source": {
+        "name": "S²Mem — artigo científico",
+        "url": "https://arxiv.org/abs/2612.06133"
+      },
+      "related_sources": [
+        {
+          "name": "Workspace Models — artigo científico",
+          "url": "https://arxiv.org/abs/2609.20820"
+        },
+        {
+          "name": "T²Mem — artigo científico",
+          "url": "https://arxiv.org/abs/2609.36720"
+        },
+        {
+          "name": "MIT — divulgação institucional",
+          "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
+        }
+      ]
+    },
     {
       "id": "evt-2026-12-02-orbital-industrialization",
       "date": "2026-12-02",
