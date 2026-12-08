@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "events": [
     {
       "id": "evt-2026-12-03-robotic-contextual-memory",
@@ -107,30 +107,30 @@
       ]
     },
     {
-      "id": "evt-2026-11-30-sparrow-deterministic-photon-entanglement",
-      "date": "2026-11-30",
-      "event_date": "2026-11-30",
-      "published_at": "2026-11-30",
+      "id": "evt-2026-12-02-quantinuum-realtime-universal-logic",
+      "date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "published_at": "2026-12-02",
       "recorded_at": "2026-12-03",
       "updated_at": "2026-12-03",
       "topic": "quantum",
       "status": "confirms",
-      "title": "Interface semicondutora gera estados multifotônicos entrelaçados sob demanda",
-      "summary": "Sparrow Quantum e colaboradores demonstraram interface spin-fóton em ponto quântico, com fidelidade spin-fóton superior a 90%, violação de desigualdade de Bell e estados entrelaçados validados até quatro qubits (spin e fótons). Doze qubits são projeção, não resultado medido.",
-      "impact": "Reforça trajetórias de computação fotônica e interconexões quânticas em 2027–2029. A substituição estimada de 100–1.000 fontes probabilísticas depende da arquitetura e não foi demonstrada em processador completo.",
+      "title": "Quantinuum integra operações quânticas lógicas universais e decodificação em tempo real",
+      "summary": "Helios demonstrou operações lógicas universais em código qLDPC Bring [[30,8,3]], combinado com código Steane, e decisões adaptativas durante circuitos por decodificação acelerada em GPU. Sete decisões permitem 128 trajetórias. Em benchmark separado, a taxa efetiva de erro lógico por camada caiu de 10,79% para 0,719%.",
+      "impact": "Complementa o marco de 19/10 sobre supressão de erros. Reforça a trajetória para Apollo em 2029, meta empresarial, sem demonstrar vantagem prática ou tolerância a falhas em escala industrial. A decodificação final pode ocorrer após a execução.",
       "timeline": [
-        "2026 — Interface semicondutora gera estados multifotônicos entrelaçados sob demanda",
+        "2026 — Quantinuum integra operações quânticas lógicas universais e decodificação em tempo real",
         "2027–2029 — Reforço das hipóteses existentes, sem antecipação de datas"
       ],
-      "maturity": "Preprint experimental, divulgado institucionalmente em 02/12; revisão por pares e reprodução independente não confirmadas.",
+      "maturity": "Preprint experimental; reprodução independente não confirmada.",
       "source": {
         "name": "Trabalho científico original",
-        "url": "https://arxiv.org/abs/2611.40634"
+        "url": "https://arxiv.org/abs/2612.02257"
       },
       "related_sources": [
         {
           "name": "Divulgação institucional",
-          "url": "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers"
+          "url": "https://www.quantinuum.com/blog/quantinuum-demonstrates-real-time-decoding-with-universal-logic"
         }
       ]
     },
@@ -158,30 +158,30 @@
       "related_sources": []
     },
     {
-      "id": "evt-2026-12-02-quantinuum-realtime-universal-logic",
-      "date": "2026-12-02",
-      "event_date": "2026-12-02",
-      "published_at": "2026-12-02",
+      "id": "evt-2026-11-30-sparrow-deterministic-photon-entanglement",
+      "date": "2026-11-30",
+      "event_date": "2026-11-30",
+      "published_at": "2026-11-30",
       "recorded_at": "2026-12-03",
       "updated_at": "2026-12-03",
       "topic": "quantum",
       "status": "confirms",
-      "title": "Quantinuum integra operações quânticas lógicas universais e decodificação em tempo real",
-      "summary": "Helios demonstrou operações lógicas universais em código qLDPC Bring [[30,8,3]], combinado com código Steane, e decisões adaptativas durante circuitos por decodificação acelerada em GPU. Sete decisões permitem 128 trajetórias. Em benchmark separado, a taxa efetiva de erro lógico por camada caiu de 10,79% para 0,719%.",
-      "impact": "Complementa o marco de 19/10 sobre supressão de erros. Reforça a trajetória para Apollo em 2029, meta empresarial, sem demonstrar vantagem prática ou tolerância a falhas em escala industrial. A decodificação final pode ocorrer após a execução.",
+      "title": "Interface semicondutora gera estados multifotônicos entrelaçados sob demanda",
+      "summary": "Sparrow Quantum e colaboradores demonstraram interface spin-fóton em ponto quântico, com fidelidade spin-fóton superior a 90%, violação de desigualdade de Bell e estados entrelaçados validados até quatro qubits (spin e fótons). Doze qubits são projeção, não resultado medido.",
+      "impact": "Reforça trajetórias de computação fotônica e interconexões quânticas em 2027–2029. A substituição estimada de 100–1.000 fontes probabilísticas depende da arquitetura e não foi demonstrada em processador completo.",
       "timeline": [
-        "2026 — Quantinuum integra operações quânticas lógicas universais e decodificação em tempo real",
+        "2026 — Interface semicondutora gera estados multifotônicos entrelaçados sob demanda",
         "2027–2029 — Reforço das hipóteses existentes, sem antecipação de datas"
       ],
-      "maturity": "Preprint experimental; reprodução independente não confirmada.",
+      "maturity": "Preprint experimental, divulgado institucionalmente em 02/12; revisão por pares e reprodução independente não confirmadas.",
       "source": {
         "name": "Trabalho científico original",
-        "url": "https://arxiv.org/abs/2612.02257"
+        "url": "https://arxiv.org/abs/2611.40634"
       },
       "related_sources": [
         {
           "name": "Divulgação institucional",
-          "url": "https://www.quantinuum.com/blog/quantinuum-demonstrates-real-time-decoding-with-universal-logic"
+          "url": "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers"
         }
       ]
     },
@@ -252,222 +252,6 @@
           "url": "https://doi.org/10.1038/s41467-025-58741-2"
         }
       ]
-    },
-    {
-      "id": "evt-2026-05-biological-neural-network-3d",
-      "date": "2026-05",
-      "event_date": "2026-05",
-      "published_at": "2026-05",
-      "recorded_at": "2026-12-01",
-      "updated_at": "2026-12-01",
-      "topic": "neuro-alt-compute",
-      "status": "confirms",
-      "title": "Rede neural viva tridimensional integra microeletrônica distribuída",
-      "summary": "Trabalho da edição de maio de 2026 da Nature Electronics descreve uma malha microeletrônica tridimensional integrada a dezenas de milhares de neurônios vivos, com acompanhamento por mais de seis meses e discriminação de padrões espaciais e temporais de estimulação. A divulgação de novembro motivou o registro retrospectivo.",
-      "impact": "Confirma avanços na interface distribuída entre redes neurais vivas e eletrônica. Não demonstra inteligência generalista, autonomia cognitiva ou vantagem energética integral.",
-      "maturity": "Demonstração experimental revisada por pares; registro retrospectivo; data diária de publicação não confirmada.",
-      "source": {
-        "name": "Nature Electronics — A three-dimensional micro-instrumented neural network device",
-        "url": "https://doi.org/10.1038/s41928-026-01608-1"
-      },
-      "timeline": [
-        "2027–2030 — Computação biológica e sistemas híbridos bio-silício"
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "evt-2026-11-18-ai-research-acceleration",
-      "date": "2026-11-18",
-      "event_date": "2026-11-18",
-      "published_at": "2026-11-18",
-      "recorded_at": "2026-12-01",
-      "updated_at": "2026-12-01",
-      "topic": "ai",
-      "status": "confirms",
-      "title": "Agentes de IA ampliam execução paralela de tarefas de pesquisa",
-      "summary": "Relatório interno da OpenAI apresenta aumento de cerca de 4 para 45,6 horas diárias de execução de agentes por pesquisador, incluindo concorrência. A taxa estimada de conclusão autônoma de tarefas de 2–4 horas humanas passou de 23% para 46%, e de 4–8 horas de 13% para 35%, entre março e outubro de 2026.",
-      "impact": "Evidência de adoção e reorganização do trabalho de pesquisa em IA; relevante também para Trabalho e AGI. Horas de execução não equivalem a produtividade humana; taxas internas não demonstram AGI, ganho causal de produtividade ou autoaperfeiçoamento recursivo autônomo.",
-      "maturity": "Relatório primário de uso interno; avaliação independente não demonstrada.",
-      "source": {
-        "name": "OpenAI — Research acceleration: The jagged frontier",
-        "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
-      },
-      "timeline": [
-        "2027 — Automação cognitiva",
-        "2029 — IA pesquisadora"
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "evt-2026-11-21-bepicolombo-mercury-orbit",
-      "date": "2026-11-21",
-      "event_date": "2026-11-21",
-      "published_at": "2026-11-23",
-      "recorded_at": "2026-11-28",
-      "updated_at": "2026-11-28",
-      "topic": "cislunar",
-      "status": "confirms",
-      "title": "BepiColombo confirma competências europeias e japonesas em exploração espacial profunda",
-      "summary": "A missão ESA–JAXA alcançou órbita estável de Mercúrio em 21 de novembro após oito anos de viagem, propulsão elétrica solar e nove assistências gravitacionais. Foi a primeira captura por estabilidade fraca em outro planeta. Uma falha de software interrompeu a frenagem após cerca de 77% da variação de velocidade prevista; a órbita obtida tem período de 75 horas em vez de 58. A ESA adaptou a sequência restante sem manobras adicionais, embora a margem para novos problemas tenha diminuído.",
-      "impact": "Confirma competências de navegação, propulsão, integração internacional e recuperação operacional em espaço profundo, relevantes para diversificação dos atores da infraestrutura espacial até 2030. Não demonstra transporte lunar, autonomia integral ou operação científica dos dois orbitadores; não altera datas de Artemis ou ILRS.",
-      "timeline": [
-        "2026 — Inserção orbital de missão europeia-japonesa em Mercúrio",
-        "2027 — Operações científicas previstas para abril, condicionadas à separação e ajustes orbitais",
-        "2028–2030 — Acompanhar transferência efetiva de competências para infraestrutura espacial e cislunar"
-      ],
-      "maturity": "Inserção orbital demonstrada; separação dos orbitadores e operação científica pendentes",
-      "source": {
-        "name": "ESA — BepiColombo safely in Mercury orbit despite unexpected challenge (23 nov 2026)",
-        "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge"
-      },
-      "related_sources": [
-        {
-          "name": "ESA — Latest updates",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
-        },
-        {
-          "name": "CNN Brasil — Falha de software (28 nov 2026)",
-          "url": "https://www.cnnbrasil.com.br/ciencia/falha-de-software-interrompe-chegada-da-espaconave-bilionaria-a-mercurio-japao-e-europa-sao-responsaveis-pelo-projeto/"
-        }
-      ]
-    },
-    {
-      "id": "evt-2026-10-21-positron-quantum-cyclotron",
-      "date": "2026-10-21",
-      "event_date": "2026-10-21",
-      "published_at": "2026-11-27",
-      "recorded_at": "2026-11-27",
-      "updated_at": "2026-11-27",
-      "topic": "quantum",
-      "status": "confirms",
-      "title": "Ciclotron quântico de um único pósitron demonstra controle de estados de antimatéria",
-      "summary": "Confinamento prolongado de um pósitron individual em armadilha de Penning e controle de transições entre estados quantizados de energia. O confinamento por meses não equivale a coerência quântica por meses.",
-      "impact": "Avanço em metrologia e infraestrutura de tecnologias quânticas para física fundamental; não demonstra computação quântica escalável, aplicação energética ou propulsão. Preserva as previsões vigentes.",
-      "timeline": [
-        "2026 — Demonstração experimental revisada por pares",
-        "2027–2030 — Monitorar precisão, controle coerente e infraestrutura distribuída"
-      ],
-      "maturity": "Experimento revisado por pares; reprodução independente não confirmada.",
-      "source": {
-        "name": "Physical Review Letters — artigo original",
-        "url": "https://doi.org/10.1103/gbkc-6nlj"
-      },
-      "related_sources": []
-    },
-    {
-      "id": "evt-2026-09-16-antiproton-road-transport",
-      "date": "2026-09-16",
-      "event_date": "2026-09-16",
-      "published_at": "2026-11-27",
-      "recorded_at": "2026-11-27",
-      "updated_at": "2026-11-27",
-      "topic": "quantum",
-      "status": "confirms",
-      "title": "BASE-STEP demonstra transporte rodoviário de antiprótons sem perdas",
-      "summary": "A colaboração BASE transportou 92 antiprótons por 7,5 km sem perdas durante o trajeto. Transferência para laboratório receptor e ganho metrológico de 100 vezes continuam objetivos.",
-      "impact": "Avanço em metrologia e infraestrutura de tecnologias quânticas para física fundamental; não demonstra computação quântica escalável, aplicação energética ou propulsão. Preserva as previsões vigentes.",
-      "timeline": [
-        "2026 — Demonstração experimental revisada por pares",
-        "2027–2030 — Monitorar precisão, controle coerente e infraestrutura distribuída"
-      ],
-      "maturity": "Experimento revisado por pares; reprodução independente não confirmada.",
-      "source": {
-        "name": "Nature — artigo original",
-        "url": "https://doi.org/10.1038/s41586-026-11019-z"
-      },
-      "related_sources": []
-    },
-    {
-      "id": "evt-2026-05-27-antihydrogen-hyperfine-four-ppm",
-      "date": "2026-05-27",
-      "event_date": "2026-05-27",
-      "published_at": "2026-11-27",
-      "recorded_at": "2026-11-27",
-      "updated_at": "2026-11-27",
-      "topic": "quantum",
-      "status": "confirms",
-      "title": "Espectroscopia do anti-hidrogênio alcança precisão de quatro partes por milhão",
-      "summary": "A colaboração ALPHA mediu a separação hiperfina do anti-hidrogênio com incerteza relativa de quatro ppm, cerca de cem vezes menor que a anterior. Não demonstrou violação CPT.",
-      "impact": "Avanço em metrologia e infraestrutura de tecnologias quânticas para física fundamental; não demonstra computação quântica escalável, aplicação energética ou propulsão. Preserva as previsões vigentes.",
-      "timeline": [
-        "2026 — Demonstração experimental revisada por pares",
-        "2027–2030 — Monitorar precisão, controle coerente e infraestrutura distribuída"
-      ],
-      "maturity": "Experimento revisado por pares; reprodução independente não confirmada.",
-      "source": {
-        "name": "Nature — artigo original",
-        "url": "https://doi.org/10.1038/s41586-026-10556-x"
-      },
-      "related_sources": []
-    },
-    {
-      "id": "evt-2026-09-10-iontronic-biohybrid-nerve",
-      "date": "2026-09-10",
-      "event_date": "2026-09-10",
-      "published_at": "2026-11-27",
-      "recorded_at": "2026-11-27",
-      "updated_at": "2026-11-27",
-      "topic": "neuro-alt-compute",
-      "status": "confirms",
-      "title": "Processador iontrônico em gel integra sinais de nervo biológico vivo",
-      "summary": "Wu et al. demonstraram plasticidade temporal e processamento multiestado em géis com interfaces que retêm íons; conectaram o dispositivo ao nervo ciático seccionado de um rato vivo para reconfigurar sinais neurais. O consumo mínimo reportado foi 0,61 pJ por impulso no dispositivo.",
-      "impact": "Reforça a diversificação experimental dos substratos da inteligência. Não estabelece aprendizagem contínua, vantagem energética sistêmica, escala comercial ou reprodução independente. Preserva as previsões vigentes.",
-      "timeline": [
-        "2026 — Demonstração experimental",
-        "2027–2030 — Monitorar estabilidade, escalabilidade, integração e aplicações verificadas"
-      ],
-      "maturity": "Experimento in vivo em animal; não demonstra recuperação clínica nem consumo integral.",
-      "source": {
-        "name": "Nature Electronics — artigo original",
-        "url": "https://doi.org/10.1038/s41928-026-01688-z"
-      },
-      "related_sources": []
-    },
-    {
-      "id": "evt-2026-07-23-neuromorphic-biomolecular-tissues",
-      "date": "2026-07-23",
-      "event_date": "2026-07-23",
-      "published_at": "2026-11-27",
-      "recorded_at": "2026-11-27",
-      "updated_at": "2026-11-27",
-      "topic": "neuro-alt-compute",
-      "status": "confirms",
-      "title": "Tecidos neuromórficos de gotículas realizam recorrência física intrínseca",
-      "summary": "Armendarez et al. demonstraram redes artificiais de compartimentos aquosos conectados por membranas lipídicas e canais iônicos, com dinâmica não linear e memória transitória. A previsão de séries temporais e sistemas caóticos foi avaliada com modelagem apoiada por experimentos.",
-      "impact": "Reforça a diversificação experimental dos substratos da inteligência. Não estabelece aprendizagem contínua, vantagem energética sistêmica, escala comercial ou reprodução independente. Preserva as previsões vigentes.",
-      "timeline": [
-        "2026 — Demonstração experimental",
-        "2027–2030 — Monitorar estabilidade, escalabilidade, integração e aplicações verificadas"
-      ],
-      "maturity": "Rede biomolecular experimental e modelagem; não são células vivas.",
-      "source": {
-        "name": "Science Advances — artigo original",
-        "url": "https://doi.org/10.1126/sciadv.aed0971"
-      },
-      "related_sources": []
-    },
-    {
-      "id": "evt-2026-07-16-optoelectronic-iontronic-networks",
-      "date": "2026-07-16",
-      "event_date": "2026-07-16",
-      "published_at": "2026-11-27",
-      "recorded_at": "2026-11-27",
-      "updated_at": "2026-11-27",
-      "topic": "neuro-alt-compute",
-      "status": "confirms",
-      "title": "Redes nanofluídicas optoeletrônicas avançam na computação iônica",
-      "summary": "Memristores aquosos respondem a estímulos ópticos, elétricos e químicos, com plasticidade sináptica. A computação de reservatório reportou aproximadamente 91% de precisão em MNIST e 97% em reconhecimento de movimentos; os autores também integraram dispositivos em um sensor de imagens.",
-      "impact": "Reforça a diversificação experimental dos substratos da inteligência. Não estabelece aprendizagem contínua, vantagem energética sistêmica, escala comercial ou reprodução independente. Preserva as previsões vigentes.",
-      "timeline": [
-        "2026 — Demonstração experimental",
-        "2027–2030 — Monitorar estabilidade, escalabilidade, integração e aplicações verificadas"
-      ],
-      "maturity": "Protótipo experimental; velocidade limitada pelo transporte iônico; não é sistema autônomo completo.",
-      "source": {
-        "name": "Advanced Materials — artigo original",
-        "url": "https://doi.org/10.1002/adma.74080"
-      },
-      "related_sources": []
     },
     {
       "id": "evt-2026-11-26-neuromorphic-temporal-memristors",
@@ -554,29 +338,6 @@
       ]
     },
     {
-      "id": "evt-2026-11-18-integrated-polaritonic-computing",
-      "date": "2026-11-18",
-      "event_date": "2026-11-18",
-      "published_at": "2026-11-25",
-      "recorded_at": "2026-11-25",
-      "updated_at": "2026-11-25",
-      "topic": "neuro-alt-compute",
-      "status": "confirms",
-      "title": "Circuitos polaritônicos ativos integrados à temperatura ambiente avançam como substrato computacional híbrido luz-matéria",
-      "summary": "Fieramosca et al., em artigo publicado na Nature em 18/11/2026, demonstraram uma plataforma de guias de onda de perovskita CsPbBr3 com emissão coerente guiada, amplificação óptica próxima de 100 vezes e modulação não linear de fase de até 2π. Um interferômetro Mach–Zehnder converteu a modulação de fase em intensidade, com região ativa de aproximadamente 20 µm². A fabricação integra redes de difração e guias em uma etapa de crescimento.",
-      "impact": "Reforça a diversificação dos substratos computacionais e o potencial de processamento óptico não linear. A resposta de limiar da amplificação sugere aplicações neuromórficas, ainda não demonstradas como rede neural completa. O experimento usa bombeamento óptico externo; não estabelece eficiência energética integral, produção industrial, processador funcional nem computação quântica universal à temperatura ambiente. Preserva as previsões atuais.",
-      "timeline": [
-        "2026 — Integração experimental de funcionalidades polaritônicas ativas",
-        "2027–2030 — Acompanhar cascata, estabilidade, integração de fontes, eficiência integral e benchmarks de processamento"
-      ],
-      "maturity": "Experimento revisado por pares; escalabilidade industrial e reprodução independente não confirmadas.",
-      "source": {
-        "name": "Fieramosca et al. — Fully integrated perovskite active polaritonic circuits, Nature",
-        "url": "https://doi.org/10.1038/s41586-026-11299-5"
-      },
-      "related_sources": []
-    },
-    {
       "id": "evt-2026-11-24-quantum-simulation-fundamental-physics",
       "date": "2026-11-24",
       "event_date": "2026-05-07",
@@ -602,47 +363,6 @@
         {
           "name": "John et al. — Non-Abelian String-Breaking Dynamics on a Qudit Quantum Computer (7 mai 2026)",
           "url": "https://arxiv.org/abs/2605.05841"
-        }
-      ]
-    },
-    {
-      "id": "evt-2026-11-13-biohybrid-robotics-living-neurons",
-      "date": "2026-11-13",
-      "event_date": "2026-11-13",
-      "published_at": "2026-11-13",
-      "recorded_at": "2026-11-24",
-      "updated_at": "2026-11-24",
-      "topic": "neuro-alt-compute",
-      "status": "confirms",
-      "title": "Robótica bio-híbrida emerge com neurônios humanos vivos integrados à tomada de decisões de robôs físicos",
-      "summary": "Em 13 de novembro, The Scientist descreveu o humanoide Iris, da OpenMind, conectado remotamente a culturas corticais humanas 2D e esferoides 3D. Respostas neuronais modulam comportamentos sociais em um circuito híbrido com processamento digital. A acurácia de decodificação reportada chegou a 94% (2D, 150–240 ms) e 91% (3D, até 2 s), não sendo medida de desempenho robótico geral. Em preprint de 15 de setembro, Cai et al. apresentaram Brainobot, controlador de alto nível baseado em reservoir computing com organoides, em tarefas físicas de apreensão de objetos e perseguição de luz. Em trabalho complementar, Zhou et al. avaliaram cerca de 1.300 configurações em mais de 4.000 horas de interação em navegação simulada; 12 configurações demonstraram aprendizagem consistente e desempenho superior ao DQN de comparação sob igual orçamento de interações.",
-      "impact": "Confirma a integração experimental de substratos neurais vivos a circuitos de percepção e ação, conectando neurotecnologia à robótica. Complementa os marcos de infraestrutura CL1 e decodificação tátil em Braille. Reforça as hipóteses de sistemas híbridos bio-silício em 2029 e diversificação de substratos em 2030, sem antecipar datas. Não demonstra controle motor integral por neurônios, aprendizagem contínua generalista em robôs físicos, consciência, AGI ou vantagem energética sistêmica.",
-      "timeline": [
-        "2026 — Integração experimental de computação biológica à robótica",
-        "2029 — Sistemas cognitivos híbridos bio-silício (perspectiva reforçada)",
-        "2030 — Diversificação dos substratos da inteligência (sem antecipação)"
-      ],
-      "maturity": "Provas de conceito; Brainobot em preprint, consultado pelo resumo indexado no PMC (texto integral indisponível); Iris documentado por entrevistas e reportagem científica; aprendizagem de navegação demonstrada em simulação no preprint de Zhou et al. Sem reprodução independente confirmada ou implantação comercial.",
-      "source": {
-        "name": "Cai et al. — Brain organoid computing for robotic decision-making (bioRxiv, 15 set 2026)",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13596552/"
-      },
-      "related_sources": [
-        {
-          "name": "The Scientist — Lab-Grown Human Neurons Power a Humanoid Robot (13 nov 2026)",
-          "url": "https://www.the-scientist.com/lab-grown-human-neurons-power-a-humanoid-robot-75267"
-        },
-        {
-          "name": "Zhou et al. — Embodied Neurocomputation (arXiv v2)",
-          "url": "https://arxiv.org/abs/2605.13315v2"
-        },
-        {
-          "name": "Observatório 2030 — rack CL1",
-          "url": "https://jjdsnt.github.io/observatorio-2030/#marco=evt-2026-08-06-cortical-cl1-singapore"
-        },
-        {
-          "name": "Observatório 2030 — organoides e Braille",
-          "url": "https://jjdsnt.github.io/observatorio-2030/#marco=evt-2026-10-16-organoid-braille"
         }
       ]
     },
@@ -684,38 +404,35 @@
       ]
     },
     {
-      "id": "evt-2026-11-18-architect-labs-frostbite",
-      "date": "2026-11-18",
-      "event_date": "2026-11-18",
-      "published_at": "2026-11-18",
-      "recorded_at": "2026-11-22",
-      "updated_at": "2026-11-22",
-      "topic": "ai",
+      "id": "evt-2026-11-21-bepicolombo-mercury-orbit",
+      "date": "2026-11-21",
+      "event_date": "2026-11-21",
+      "published_at": "2026-11-23",
+      "recorded_at": "2026-11-28",
+      "updated_at": "2026-11-28",
+      "topic": "cislunar",
       "status": "confirms",
-      "title": "Agentes de IA co-projetam uma CPU experimental, do compilador ao layout",
-      "summary": "Em 18 de novembro de 2026, a Architect Labs apresentou o Frostbite, um projeto de CPU baseado em redes de interação. Segundo a empresa, seus agentes iteraram em conjunto o compilador, um novo conjunto de instruções, a microarquitetura, a descrição do circuito (RTL) e o layout físico, usando contratos formais para checar alterações. O processador foi projetado para que módulos ociosos possam assumir tarefas de vizinhos. Nos testes pré-silício da empresa, quatro módulos com memória L3 atingiram uma média geométrica de 4,59× em desempenho por watt nas 25 cargas e de 3,83× nas 15 que ficaram fora do ajuste. O comparador foi um único núcleo in-order de área semelhante e modelo não divulgado. Alguns testes usaram entradas reduzidas. Os números não são medições em chips fabricados nem demonstram vantagem sobre CPUs out-of-order modernas.",
-      "impact": "Reforça o marco de IA agentiva de 2026 pelo uso de agentes para explorar e modificar em conjunto software e arquitetura de hardware, não por um recorde comprovado de eficiência. Redes de interação e CPUs projetadas por IA têm precedentes; o diferencial relatado é o escopo da iteração. Não altera as previsões de 2027–2030 nem demonstra AGI.",
+      "title": "BepiColombo confirma competências europeias e japonesas em exploração espacial profunda",
+      "summary": "A missão ESA–JAXA alcançou órbita estável de Mercúrio em 21 de novembro após oito anos de viagem, propulsão elétrica solar e nove assistências gravitacionais. Foi a primeira captura por estabilidade fraca em outro planeta. Uma falha de software interrompeu a frenagem após cerca de 77% da variação de velocidade prevista; a órbita obtida tem período de 75 horas em vez de 58. A ESA adaptou a sequência restante sem manobras adicionais, embora a margem para novos problemas tenha diminuído.",
+      "impact": "Confirma competências de navegação, propulsão, integração internacional e recuperação operacional em espaço profundo, relevantes para diversificação dos atores da infraestrutura espacial até 2030. Não demonstra transporte lunar, autonomia integral ou operação científica dos dois orbitadores; não altera datas de Artemis ou ILRS.",
       "timeline": [
-        "2026 — IA agentiva: projeto conjunto de compilador, conjunto de instruções e circuito, com verificação formal relatada",
-        "2027–2030 — Acompanhar abertura do RTL e da ISA, demonstração em FPGA e medições em silício com cargas representativas e comparadores identificados"
+        "2026 — Inserção orbital de missão europeia-japonesa em Mercúrio",
+        "2027 — Operações científicas previstas para abril, condicionadas à separação e ajustes orbitais",
+        "2028–2030 — Acompanhar transferência efetiva de competências para infraestrutura espacial e cislunar"
       ],
-      "maturity": "Layout físico reportado e resultados pré-silício internos; sem validação independente do desempenho por watt. Protótipo público em FPGA e abertura do RTL e da ISA ainda anunciados como próximos passos.",
+      "maturity": "Inserção orbital demonstrada; separação dos orbitadores e operação científica pendentes",
       "source": {
-        "name": "Architect Labs — Introducing Frostbite (18 nov 2026)",
-        "url": "https://architectlabs.com/blog/frostbite"
+        "name": "ESA — BepiColombo safely in Mercury orbit despite unexpected challenge (23 nov 2026)",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge"
       },
       "related_sources": [
         {
-          "name": "Architect Labs — Introducing Redwood (27 ago 2026)",
-          "url": "https://architectlabs.com/blog/redwood"
+          "name": "ESA — Latest updates",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
         },
         {
-          "name": "IJCAI — Automated CPU Design by Learning from Input-Output Examples (2024)",
-          "url": "https://www.ijcai.org/proceedings/2024/0425.pdf"
-        },
-        {
-          "name": "Verkor — Design Conductor (2026)",
-          "url": "https://arxiv.org/abs/2603.08716"
+          "name": "CNN Brasil — Falha de software (28 nov 2026)",
+          "url": "https://www.cnnbrasil.com.br/ciencia/falha-de-software-interrompe-chegada-da-espaconave-bilionaria-a-mercurio-japao-e-europa-sao-responsaveis-pelo-projeto/"
         }
       ]
     },
@@ -795,39 +512,6 @@
       ]
     },
     {
-      "id": "evt-2026-11-17-magic-state-cultivation-lattice-surgery-ibm",
-      "date": "2026-11-17",
-      "event_date": "2026-11-17",
-      "published_at": "2026-11-17",
-      "recorded_at": "2026-11-20",
-      "updated_at": "2026-11-20",
-      "topic": "quantum",
-      "status": "confirms",
-      "title": "Estados mágicos: IBM Nighthawk demonstra cultivo e transferência por lattice surgery",
-      "summary": "Pesquisadores da Q-CTRL demonstraram em um processador supercondutor IBM Nighthawk o cultivo de estados mágicos T e, pela primeira vez em hardware, sua transferência direta para um código de superfície por lattice surgery. O estado cultivado apresentou probabilidade de erro lógico estimada em 2 × 10⁻⁵ (6 erros em 300.462 tentativas retidas), com retenção de cerca de 25% nessa etapa. Após transferência e dez ciclos de estabilização, a fidelidade foi de aproximadamente 99,1%, mas com retenção de apenas cerca de 5% das tentativas. O trabalho compara também a estratégia grafting e dá continuidade à demonstração anterior do Google Willow. As métricas de cultivo e de armazenamento após transferência não devem ser confundidas.",
-      "impact": "O resultado confirma progresso experimental em um componente essencial da computação quântica universal tolerante a falhas: estados mágicos possibilitam portas não-Clifford, como a porta T, difíceis de realizar diretamente em qubits lógicos protegidos. A transferência para código de superfície compatível com decodificação eficiente aproxima a integração com futuras fábricas de estados mágicos. Ainda não demonstra consumo do estado em uma porta T lógica operacional, decodificação e feed-forward em tempo real, produção sustentada em escala nem vantagem quântica prática. O erro muito baixo depende de pós-seleção e a comparação entre processadores não isola os efeitos do hardware e do protocolo. Confirma a direção do marco de 2029, sem antecipar sua realização.",
-      "timeline": [
-        "2026 — Cultivo de estado mágico com erro lógico estimado de 2 × 10⁻⁵ e transferência por lattice surgery demonstrados em hardware",
-        "2027–2028 — Acompanhar decodificação e feed-forward em tempo real, consumo em portas T lógicas e redução do custo da pós-seleção",
-        "2029–2030 — Avaliar fábricas escaláveis de estados mágicos e algoritmos úteis com operações não-Clifford tolerantes a falhas"
-      ],
-      "maturity": "Experimento físico em hardware supercondutor publicamente acessível, divulgado em preprint (17 nov 2026), ainda sem revisão por pares; decodificação offline, pós-seleção elevada, código de distância 5 e ausência de computação útil integrada",
-      "source": {
-        "name": "Liao et al. — Magic state cultivation with lattice-surgery escape on superconducting hardware (arXiv, 17 nov 2026)",
-        "url": "https://arxiv.org/abs/2611.22035"
-      },
-      "related_sources": [
-        {
-          "name": "Q-CTRL — Detalhes experimentais e comparação de protocolos (nov 2026)",
-          "url": "https://q-ctrl.com/blog/cultivating-record-fidelity-magic-states-with-lattice-surgery-on-publicly-accessible-ibm-quantum-computers"
-        },
-        {
-          "name": "Google Quantum AI — Magic-state cultivation no Willow (out 2026)",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing/"
-        }
-      ]
-    },
-    {
       "id": "evt-2026-11-20-ai-mathematical-discovery-computation-foundations",
       "date": "2026-11-20",
       "event_date": "2026-11-20",
@@ -869,6 +553,121 @@
         {
           "name": "Google DeepMind — Formal verification of Signal",
           "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf"
+        }
+      ]
+    },
+    {
+      "id": "evt-2026-11-18-ai-research-acceleration",
+      "date": "2026-11-18",
+      "event_date": "2026-11-18",
+      "published_at": "2026-11-18",
+      "recorded_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "topic": "ai",
+      "status": "confirms",
+      "title": "Agentes de IA ampliam execução paralela de tarefas de pesquisa",
+      "summary": "Relatório interno da OpenAI apresenta aumento de cerca de 4 para 45,6 horas diárias de execução de agentes por pesquisador, incluindo concorrência. A taxa estimada de conclusão autônoma de tarefas de 2–4 horas humanas passou de 23% para 46%, e de 4–8 horas de 13% para 35%, entre março e outubro de 2026.",
+      "impact": "Evidência de adoção e reorganização do trabalho de pesquisa em IA; relevante também para Trabalho e AGI. Horas de execução não equivalem a produtividade humana; taxas internas não demonstram AGI, ganho causal de produtividade ou autoaperfeiçoamento recursivo autônomo.",
+      "maturity": "Relatório primário de uso interno; avaliação independente não demonstrada.",
+      "source": {
+        "name": "OpenAI — Research acceleration: The jagged frontier",
+        "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+      },
+      "timeline": [
+        "2027 — Automação cognitiva",
+        "2029 — IA pesquisadora"
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "evt-2026-11-18-integrated-polaritonic-computing",
+      "date": "2026-11-18",
+      "event_date": "2026-11-18",
+      "published_at": "2026-11-25",
+      "recorded_at": "2026-11-25",
+      "updated_at": "2026-11-25",
+      "topic": "neuro-alt-compute",
+      "status": "confirms",
+      "title": "Circuitos polaritônicos ativos integrados à temperatura ambiente avançam como substrato computacional híbrido luz-matéria",
+      "summary": "Fieramosca et al., em artigo publicado na Nature em 18/11/2026, demonstraram uma plataforma de guias de onda de perovskita CsPbBr3 com emissão coerente guiada, amplificação óptica próxima de 100 vezes e modulação não linear de fase de até 2π. Um interferômetro Mach–Zehnder converteu a modulação de fase em intensidade, com região ativa de aproximadamente 20 µm². A fabricação integra redes de difração e guias em uma etapa de crescimento.",
+      "impact": "Reforça a diversificação dos substratos computacionais e o potencial de processamento óptico não linear. A resposta de limiar da amplificação sugere aplicações neuromórficas, ainda não demonstradas como rede neural completa. O experimento usa bombeamento óptico externo; não estabelece eficiência energética integral, produção industrial, processador funcional nem computação quântica universal à temperatura ambiente. Preserva as previsões atuais.",
+      "timeline": [
+        "2026 — Integração experimental de funcionalidades polaritônicas ativas",
+        "2027–2030 — Acompanhar cascata, estabilidade, integração de fontes, eficiência integral e benchmarks de processamento"
+      ],
+      "maturity": "Experimento revisado por pares; escalabilidade industrial e reprodução independente não confirmadas.",
+      "source": {
+        "name": "Fieramosca et al. — Fully integrated perovskite active polaritonic circuits, Nature",
+        "url": "https://doi.org/10.1038/s41586-026-11299-5"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "evt-2026-11-18-architect-labs-frostbite",
+      "date": "2026-11-18",
+      "event_date": "2026-11-18",
+      "published_at": "2026-11-18",
+      "recorded_at": "2026-11-22",
+      "updated_at": "2026-11-22",
+      "topic": "ai",
+      "status": "confirms",
+      "title": "Agentes de IA co-projetam uma CPU experimental, do compilador ao layout",
+      "summary": "Em 18 de novembro de 2026, a Architect Labs apresentou o Frostbite, um projeto de CPU baseado em redes de interação. Segundo a empresa, seus agentes iteraram em conjunto o compilador, um novo conjunto de instruções, a microarquitetura, a descrição do circuito (RTL) e o layout físico, usando contratos formais para checar alterações. O processador foi projetado para que módulos ociosos possam assumir tarefas de vizinhos. Nos testes pré-silício da empresa, quatro módulos com memória L3 atingiram uma média geométrica de 4,59× em desempenho por watt nas 25 cargas e de 3,83× nas 15 que ficaram fora do ajuste. O comparador foi um único núcleo in-order de área semelhante e modelo não divulgado. Alguns testes usaram entradas reduzidas. Os números não são medições em chips fabricados nem demonstram vantagem sobre CPUs out-of-order modernas.",
+      "impact": "Reforça o marco de IA agentiva de 2026 pelo uso de agentes para explorar e modificar em conjunto software e arquitetura de hardware, não por um recorde comprovado de eficiência. Redes de interação e CPUs projetadas por IA têm precedentes; o diferencial relatado é o escopo da iteração. Não altera as previsões de 2027–2030 nem demonstra AGI.",
+      "timeline": [
+        "2026 — IA agentiva: projeto conjunto de compilador, conjunto de instruções e circuito, com verificação formal relatada",
+        "2027–2030 — Acompanhar abertura do RTL e da ISA, demonstração em FPGA e medições em silício com cargas representativas e comparadores identificados"
+      ],
+      "maturity": "Layout físico reportado e resultados pré-silício internos; sem validação independente do desempenho por watt. Protótipo público em FPGA e abertura do RTL e da ISA ainda anunciados como próximos passos.",
+      "source": {
+        "name": "Architect Labs — Introducing Frostbite (18 nov 2026)",
+        "url": "https://architectlabs.com/blog/frostbite"
+      },
+      "related_sources": [
+        {
+          "name": "Architect Labs — Introducing Redwood (27 ago 2026)",
+          "url": "https://architectlabs.com/blog/redwood"
+        },
+        {
+          "name": "IJCAI — Automated CPU Design by Learning from Input-Output Examples (2024)",
+          "url": "https://www.ijcai.org/proceedings/2024/0425.pdf"
+        },
+        {
+          "name": "Verkor — Design Conductor (2026)",
+          "url": "https://arxiv.org/abs/2603.08716"
+        }
+      ]
+    },
+    {
+      "id": "evt-2026-11-17-magic-state-cultivation-lattice-surgery-ibm",
+      "date": "2026-11-17",
+      "event_date": "2026-11-17",
+      "published_at": "2026-11-17",
+      "recorded_at": "2026-11-20",
+      "updated_at": "2026-11-20",
+      "topic": "quantum",
+      "status": "confirms",
+      "title": "Estados mágicos: IBM Nighthawk demonstra cultivo e transferência por lattice surgery",
+      "summary": "Pesquisadores da Q-CTRL demonstraram em um processador supercondutor IBM Nighthawk o cultivo de estados mágicos T e, pela primeira vez em hardware, sua transferência direta para um código de superfície por lattice surgery. O estado cultivado apresentou probabilidade de erro lógico estimada em 2 × 10⁻⁵ (6 erros em 300.462 tentativas retidas), com retenção de cerca de 25% nessa etapa. Após transferência e dez ciclos de estabilização, a fidelidade foi de aproximadamente 99,1%, mas com retenção de apenas cerca de 5% das tentativas. O trabalho compara também a estratégia grafting e dá continuidade à demonstração anterior do Google Willow. As métricas de cultivo e de armazenamento após transferência não devem ser confundidas.",
+      "impact": "O resultado confirma progresso experimental em um componente essencial da computação quântica universal tolerante a falhas: estados mágicos possibilitam portas não-Clifford, como a porta T, difíceis de realizar diretamente em qubits lógicos protegidos. A transferência para código de superfície compatível com decodificação eficiente aproxima a integração com futuras fábricas de estados mágicos. Ainda não demonstra consumo do estado em uma porta T lógica operacional, decodificação e feed-forward em tempo real, produção sustentada em escala nem vantagem quântica prática. O erro muito baixo depende de pós-seleção e a comparação entre processadores não isola os efeitos do hardware e do protocolo. Confirma a direção do marco de 2029, sem antecipar sua realização.",
+      "timeline": [
+        "2026 — Cultivo de estado mágico com erro lógico estimado de 2 × 10⁻⁵ e transferência por lattice surgery demonstrados em hardware",
+        "2027–2028 — Acompanhar decodificação e feed-forward em tempo real, consumo em portas T lógicas e redução do custo da pós-seleção",
+        "2029–2030 — Avaliar fábricas escaláveis de estados mágicos e algoritmos úteis com operações não-Clifford tolerantes a falhas"
+      ],
+      "maturity": "Experimento físico em hardware supercondutor publicamente acessível, divulgado em preprint (17 nov 2026), ainda sem revisão por pares; decodificação offline, pós-seleção elevada, código de distância 5 e ausência de computação útil integrada",
+      "source": {
+        "name": "Liao et al. — Magic state cultivation with lattice-surgery escape on superconducting hardware (arXiv, 17 nov 2026)",
+        "url": "https://arxiv.org/abs/2611.22035"
+      },
+      "related_sources": [
+        {
+          "name": "Q-CTRL — Detalhes experimentais e comparação de protocolos (nov 2026)",
+          "url": "https://q-ctrl.com/blog/cultivating-record-fidelity-magic-states-with-lattice-surgery-on-publicly-accessible-ibm-quantum-computers"
+        },
+        {
+          "name": "Google Quantum AI — Magic-state cultivation no Willow (out 2026)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing/"
         }
       ]
     },
@@ -939,95 +738,43 @@
       ]
     },
     {
-      "id": "evt-2026-10-07-cortivis-estimulacao-visual-personalizada",
-      "date": "2026-10-07",
-      "event_date": "2026-10-07",
-      "published_at": "2026-10-07",
-      "recorded_at": "2026-11-22",
-      "updated_at": "2026-11-22",
+      "id": "evt-2026-11-13-biohybrid-robotics-living-neurons",
+      "date": "2026-11-13",
+      "event_date": "2026-11-13",
+      "published_at": "2026-11-13",
+      "recorded_at": "2026-11-24",
+      "updated_at": "2026-11-24",
       "topic": "neuro-alt-compute",
       "status": "confirms",
-      "title": "CORTIVIS mostra por que a estimulação do córtex visual precisa ser calibrada para cada pessoa",
-      "summary": "Em artigo revisado por pares publicado na Neuron em 7 de agosto de 2026, Moure e colegas usaram um implante intracortical de 96 canais em uma pessoa cega. Padrões selecionados por aprendizagem profunda aproximaram a resposta cortical do alvo com menor corrente total que os métodos de comparação. Incluir a atividade cerebral elevou de 77% para 87,8% a precisão ao prever se a pessoa relataria um fosfeno, uma percepção luminosa evocada pela estimulação. Em preprint de 7 de outubro do mesmo programa, quatro participantes perceberam fosfenos com estímulos em eletrodos individuais; os dois participantes submetidos ao teste de discriminação distinguiram percepções associadas a eletrodos diferentes.",
-      "impact": "Reforça a convergência entre IA e interfaces neurais: medir a resposta do cérebro ajuda a programar a estimulação, sem supor que cada eletrodo produza um pixel previsível. A precisão reportada é de previsão de um relato, não de acuidade visual. Não demonstra visão normal, benefício no cotidiano ou eficácia clínica. O Blindsight da Neuralink é uma iniciativa paralela de visão cortical artificial; até 22/11/2026 não foram localizados resultados humanos públicos do programa. Nenhuma data da timeline é antecipada.",
+      "title": "Robótica bio-híbrida emerge com neurônios humanos vivos integrados à tomada de decisões de robôs físicos",
+      "summary": "Em 13 de novembro, The Scientist descreveu o humanoide Iris, da OpenMind, conectado remotamente a culturas corticais humanas 2D e esferoides 3D. Respostas neuronais modulam comportamentos sociais em um circuito híbrido com processamento digital. A acurácia de decodificação reportada chegou a 94% (2D, 150–240 ms) e 91% (3D, até 2 s), não sendo medida de desempenho robótico geral. Em preprint de 15 de setembro, Cai et al. apresentaram Brainobot, controlador de alto nível baseado em reservoir computing com organoides, em tarefas físicas de apreensão de objetos e perseguição de luz. Em trabalho complementar, Zhou et al. avaliaram cerca de 1.300 configurações em mais de 4.000 horas de interação em navegação simulada; 12 configurações demonstraram aprendizagem consistente e desempenho superior ao DQN de comparação sob igual orçamento de interações.",
+      "impact": "Confirma a integração experimental de substratos neurais vivos a circuitos de percepção e ação, conectando neurotecnologia à robótica. Complementa os marcos de infraestrutura CL1 e decodificação tátil em Braille. Reforça as hipóteses de sistemas híbridos bio-silício em 2029 e diversificação de substratos em 2030, sem antecipar datas. Não demonstra controle motor integral por neurônios, aprendizagem contínua generalista em robôs físicos, consciência, AGI ou vantagem energética sistêmica.",
       "timeline": [
-        "2027 — Convergência Neuro-AI em aplicações de percepção",
-        "2028 — Interfaces neurais bidirecionais e substratos adaptativos como eixo de observação"
+        "2026 — Integração experimental de computação biológica à robótica",
+        "2029 — Sistemas cognitivos híbridos bio-silício (perspectiva reforçada)",
+        "2030 — Diversificação dos substratos da inteligência (sem antecipação)"
       ],
-      "maturity": "Prova de conceito humana em um participante, revisada por pares; preprint complementar de quatro participantes do mesmo programa, sem somar as amostras",
+      "maturity": "Provas de conceito; Brainobot em preprint, consultado pelo resumo indexado no PMC (texto integral indisponível); Iris documentado por entrevistas e reportagem científica; aprendizagem de navegação demonstrada em simulação no preprint de Zhou et al. Sem reprodução independente confirmada ou implantação comercial.",
       "source": {
-        "name": "Moure et al. — Neuron, 7 ago 2026",
-        "url": "https://doi.org/10.1016/j.neuron.2026.07.006"
+        "name": "Cai et al. — Brain organoid computing for robotic decision-making (bioRxiv, 15 set 2026)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13596552/"
       },
       "related_sources": [
         {
-          "name": "Soo et al. — preprint CORTIVIS, 7 out 2026",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.10.05.26364412v1"
+          "name": "The Scientist — Lab-Grown Human Neurons Power a Humanoid Robot (13 nov 2026)",
+          "url": "https://www.the-scientist.com/lab-grown-human-neurons-power-a-humanoid-robot-75267"
         },
         {
-          "name": "Neuralink — proposta Blindsight e situação pública dos ensaios",
-          "url": "https://neuralink.com/trials/visual-prosthesis/"
+          "name": "Zhou et al. — Embodied Neurocomputation (arXiv v2)",
+          "url": "https://arxiv.org/abs/2605.13315v2"
         },
         {
-          "name": "Observatório Saúde — reparo do circuito visual com enxerto vivo",
-          "url": "https://jjdsnt.github.io/observatorio-2030/saude/#marco=2026-11-06-chang-organoides-circuito-visual"
-        }
-      ]
-    },
-    {
-      "id": "evt-2026-08-24-fegp-online-motor-learning",
-      "date": "2026-08-24",
-      "event_date": "2026-08-24",
-      "published_at": "2026-08-24",
-      "recorded_at": "2026-11-12",
-      "updated_at": "2026-11-12",
-      "topic": "robotics",
-      "status": "confirms",
-      "title": "Robô aprende três padrões motores em tempo real com plasticidade neural regulada pelo erro de previsão",
-      "summary": "Em preprint divulgado em 24 de agosto de 2026, Hiroki Sawada e Jun Tani demonstraram Free-Energy-Gated Plasticity (FEGP), mecanismo que regula atualizações dos pesos de uma rede recorrente variacional de codificação preditiva conforme a discrepância entre previsões e observações. Durante interação cinestésica com o robô de dois braços Torobo, uma rede inicializada aleatoriamente adquiriu três padrões motores cíclicos em sessões físicas de cinco minutos, com aprendizagem online a 20 Hz, sem pré-treinamento offline, replay de experiências ou marcação de limites entre tarefas. Os três padrões apareceram em trajetórias geradas autonomamente pelo modelo. Em experimentos controlados com dez sequências de ensino e cinco inicializações por sequência, o mecanismo melhorou a cobertura do repertório e a retenção de padrões anteriores frente a condições de aprendizagem com taxa constante e controles de temporização da plasticidade. A demonstração não comprova execução física autônoma de três tarefas completas, aprendizagem de habilidades complexas ou eliminação do esquecimento catastrófico. A arquitetura não é uma spiking neural network (SNN).",
-      "impact": "Estabelece evidência experimental de aquisição e retenção parcial de padrões motores durante interação física contínua, relevante à linha transversal Aprendizagem Contínua e Inteligência Neuromórfica e à hipótese de robôs capazes de aprender durante a operação até 2030. Não demonstra produto comercial, generalização entre robôs ou autonomia robusta e não justifica antecipar datas de previsões.",
-      "timeline": [
-        "2026 — Demonstração experimental de plasticidade online em robô físico e geração autônoma pelo modelo de três padrões motores ensinados por interação",
-        "2027–2028 — Monitorar revisão por pares, replicação independente, repertórios maiores, retenção de longo prazo e execução autônoma de tarefas físicas",
-        "2029–2030 — Avaliar transferência entre plataformas, aprendizagem segura em operação e implantação comercial com ganhos mensuráveis; sem antecipar previsões"
-      ],
-      "maturity": "Preprint científico e demonstração em robô físico, com controles experimentais; sem revisão por pares confirmada, replicação independente ou implantação comercial",
-      "source": {
-        "name": "Sawada e Tani — Free-Energy-Gated Plasticity for Real-Time Online Motor Learning in Physical Human–Robot Interaction (arXiv, 24 ago 2026)",
-        "url": "https://arxiv.org/abs/2608.23000"
-      },
-      "related_sources": [
+          "name": "Observatório 2030 — rack CL1",
+          "url": "https://jjdsnt.github.io/observatorio-2030/#marco=evt-2026-08-06-cortical-cl1-singapore"
+        },
         {
-          "name": "Hiroki Sawada — descrição técnica e experimentos do FEGP",
-          "url": "https://www.hiroki-sawada.com/en/activities/fegp_2026"
-        }
-      ]
-    },
-    {
-      "id": "evt-2026-11-10-anthropic-fable-scientific-discovery-hardware",
-      "date": "2026-11-10",
-      "event_date": "2026-11-10",
-      "published_at": "2026-11-10",
-      "recorded_at": "2026-11-12",
-      "updated_at": "2026-11-12",
-      "topic": "ai",
-      "status": "confirms",
-      "title": "Claude Fable 5.2 produz resultados inéditos em física teórica e projeta dispositivos eletrônicos funcionais",
-      "summary": "A Anthropic divulgou trabalhos de pesquisa assistida pelo Claude Fable 5.2, incluindo dois preprints sobre problemas matemáticos de gravidade quântica: um cálculo da transição Hawking–Page em um modelo de acoplamento fraco e uma análise dos limites do bootstrap modular sem spin em grande carga central. Os manuscritos descrevem contribuições substantivas da IA, com formulação, revisão e checagens por pesquisadores humanos; ainda não há revisão por pares ou reprodução científica independente concluída. Uma demonstração complementar com a empresa Diode resultou em três dispositivos eletrônicos com placas, firmware e gabinetes projetados com auxílio da IA, fabricados e funcionais sem modificações elétricas nas placas, segundo os responsáveis. Os protótipos não passaram por validação completa, certificação ou preparação para produção industrial. Fable e Mythos são variantes de salvaguardas do mesmo modelo subjacente, não verificações independentes. Os resultados não envolvem observação experimental de buracos negros nem demonstram AGI.",
-      "impact": "Marco de 2026 em pesquisa científica especializada assistida por agentes de IA e projeto de engenharia com realização física. Reforça a plausibilidade de agentes pesquisadores em 2027–2029, mas não comprova pesquisa generalista autônoma nem justifica antecipar a timeline. Monitorar auditoria independente dos preprints, disponibilidade de artefatos reproduzíveis e validação de engenharia em condições reais.",
-      "timeline": [
-        "2026 — Preprints de física teórica produzidos com contribuição de IA e três protótipos eletrônicos fisicamente construídos e funcionais, conforme relato dos responsáveis",
-        "2027–2029 — Acompanhar revisão independente, reprodução de resultados, robustez de agentes científicos e testes rigorosos de engenharia; sem antecipação de previsões"
-      ],
-      "maturity": "Preprints científicos públicos, ainda sem validação independente concluída; protótipos eletrônicos fabricados e funcionais segundo Anthropic/Diode, sem qualificação industrial",
-      "source": {
-        "name": "Anthropic — Claude Fable and Mythos 5.2: scientific and engineering results (nov 2026)",
-        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
-      },
-      "related_sources": [
-        {
-          "name": "UOL — Anthropic diz que novas IAs resolvem problemas de buracos negros (10 nov 2026)",
-          "url": "https://www.uol.com.br/tilt/noticias/redacao/2026/11/10/anthropic-diz-que-novas-ias-resolvem-problemas-de-buracos-negros.ghtm"
+          "name": "Observatório 2030 — organoides e Braille",
+          "url": "https://jjdsnt.github.io/observatorio-2030/#marco=evt-2026-10-16-organoid-braille"
         }
       ]
     },
@@ -1066,6 +813,34 @@
         {
           "name": "IBM Quantum — Modular quantum computing takes shape with l-couplers (27 out 2026)",
           "url": "https://www.ibm.com/quantum/blog/connecting-quantum-processors-with-l-couplers"
+        }
+      ]
+    },
+    {
+      "id": "evt-2026-11-10-anthropic-fable-scientific-discovery-hardware",
+      "date": "2026-11-10",
+      "event_date": "2026-11-10",
+      "published_at": "2026-11-10",
+      "recorded_at": "2026-11-12",
+      "updated_at": "2026-11-12",
+      "topic": "ai",
+      "status": "confirms",
+      "title": "Claude Fable 5.2 produz resultados inéditos em física teórica e projeta dispositivos eletrônicos funcionais",
+      "summary": "A Anthropic divulgou trabalhos de pesquisa assistida pelo Claude Fable 5.2, incluindo dois preprints sobre problemas matemáticos de gravidade quântica: um cálculo da transição Hawking–Page em um modelo de acoplamento fraco e uma análise dos limites do bootstrap modular sem spin em grande carga central. Os manuscritos descrevem contribuições substantivas da IA, com formulação, revisão e checagens por pesquisadores humanos; ainda não há revisão por pares ou reprodução científica independente concluída. Uma demonstração complementar com a empresa Diode resultou em três dispositivos eletrônicos com placas, firmware e gabinetes projetados com auxílio da IA, fabricados e funcionais sem modificações elétricas nas placas, segundo os responsáveis. Os protótipos não passaram por validação completa, certificação ou preparação para produção industrial. Fable e Mythos são variantes de salvaguardas do mesmo modelo subjacente, não verificações independentes. Os resultados não envolvem observação experimental de buracos negros nem demonstram AGI.",
+      "impact": "Marco de 2026 em pesquisa científica especializada assistida por agentes de IA e projeto de engenharia com realização física. Reforça a plausibilidade de agentes pesquisadores em 2027–2029, mas não comprova pesquisa generalista autônoma nem justifica antecipar a timeline. Monitorar auditoria independente dos preprints, disponibilidade de artefatos reproduzíveis e validação de engenharia em condições reais.",
+      "timeline": [
+        "2026 — Preprints de física teórica produzidos com contribuição de IA e três protótipos eletrônicos fisicamente construídos e funcionais, conforme relato dos responsáveis",
+        "2027–2029 — Acompanhar revisão independente, reprodução de resultados, robustez de agentes científicos e testes rigorosos de engenharia; sem antecipação de previsões"
+      ],
+      "maturity": "Preprints científicos públicos, ainda sem validação independente concluída; protótipos eletrônicos fabricados e funcionais segundo Anthropic/Diode, sem qualificação industrial",
+      "source": {
+        "name": "Anthropic — Claude Fable and Mythos 5.2: scientific and engineering results (nov 2026)",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      },
+      "related_sources": [
+        {
+          "name": "UOL — Anthropic diz que novas IAs resolvem problemas de buracos negros (10 nov 2026)",
+          "url": "https://www.uol.com.br/tilt/noticias/redacao/2026/11/10/anthropic-diz-que-novas-ias-resolvem-problemas-de-buracos-negros.ghtm"
         }
       ]
     },
@@ -1386,6 +1161,29 @@
       ]
     },
     {
+      "id": "evt-2026-10-21-positron-quantum-cyclotron",
+      "date": "2026-10-21",
+      "event_date": "2026-10-21",
+      "published_at": "2026-11-27",
+      "recorded_at": "2026-11-27",
+      "updated_at": "2026-11-27",
+      "topic": "quantum",
+      "status": "confirms",
+      "title": "Ciclotron quântico de um único pósitron demonstra controle de estados de antimatéria",
+      "summary": "Confinamento prolongado de um pósitron individual em armadilha de Penning e controle de transições entre estados quantizados de energia. O confinamento por meses não equivale a coerência quântica por meses.",
+      "impact": "Avanço em metrologia e infraestrutura de tecnologias quânticas para física fundamental; não demonstra computação quântica escalável, aplicação energética ou propulsão. Preserva as previsões vigentes.",
+      "timeline": [
+        "2026 — Demonstração experimental revisada por pares",
+        "2027–2030 — Monitorar precisão, controle coerente e infraestrutura distribuída"
+      ],
+      "maturity": "Experimento revisado por pares; reprodução independente não confirmada.",
+      "source": {
+        "name": "Physical Review Letters — artigo original",
+        "url": "https://doi.org/10.1103/gbkc-6nlj"
+      },
+      "related_sources": []
+    },
+    {
       "id": "evt-2026-10-21-hassabis-agi-forecast",
       "date": "2026-10-21",
       "event_date": "2026-10-21",
@@ -1619,6 +1417,42 @@
       "maturity": "Financiamento e parcerias industriais; sem novo resultado físico comprovado"
     },
     {
+      "id": "evt-2026-10-07-cortivis-estimulacao-visual-personalizada",
+      "date": "2026-10-07",
+      "event_date": "2026-10-07",
+      "published_at": "2026-10-07",
+      "recorded_at": "2026-11-22",
+      "updated_at": "2026-11-22",
+      "topic": "neuro-alt-compute",
+      "status": "confirms",
+      "title": "CORTIVIS mostra por que a estimulação do córtex visual precisa ser calibrada para cada pessoa",
+      "summary": "Em artigo revisado por pares publicado na Neuron em 7 de agosto de 2026, Moure e colegas usaram um implante intracortical de 96 canais em uma pessoa cega. Padrões selecionados por aprendizagem profunda aproximaram a resposta cortical do alvo com menor corrente total que os métodos de comparação. Incluir a atividade cerebral elevou de 77% para 87,8% a precisão ao prever se a pessoa relataria um fosfeno, uma percepção luminosa evocada pela estimulação. Em preprint de 7 de outubro do mesmo programa, quatro participantes perceberam fosfenos com estímulos em eletrodos individuais; os dois participantes submetidos ao teste de discriminação distinguiram percepções associadas a eletrodos diferentes.",
+      "impact": "Reforça a convergência entre IA e interfaces neurais: medir a resposta do cérebro ajuda a programar a estimulação, sem supor que cada eletrodo produza um pixel previsível. A precisão reportada é de previsão de um relato, não de acuidade visual. Não demonstra visão normal, benefício no cotidiano ou eficácia clínica. O Blindsight da Neuralink é uma iniciativa paralela de visão cortical artificial; até 22/11/2026 não foram localizados resultados humanos públicos do programa. Nenhuma data da timeline é antecipada.",
+      "timeline": [
+        "2027 — Convergência Neuro-AI em aplicações de percepção",
+        "2028 — Interfaces neurais bidirecionais e substratos adaptativos como eixo de observação"
+      ],
+      "maturity": "Prova de conceito humana em um participante, revisada por pares; preprint complementar de quatro participantes do mesmo programa, sem somar as amostras",
+      "source": {
+        "name": "Moure et al. — Neuron, 7 ago 2026",
+        "url": "https://doi.org/10.1016/j.neuron.2026.07.006"
+      },
+      "related_sources": [
+        {
+          "name": "Soo et al. — preprint CORTIVIS, 7 out 2026",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.10.05.26364412v1"
+        },
+        {
+          "name": "Neuralink — proposta Blindsight e situação pública dos ensaios",
+          "url": "https://neuralink.com/trials/visual-prosthesis/"
+        },
+        {
+          "name": "Observatório Saúde — reparo do circuito visual com enxerto vivo",
+          "url": "https://jjdsnt.github.io/observatorio-2030/saude/#marco=2026-11-06-chang-organoides-circuito-visual"
+        }
+      ]
+    },
+    {
       "id": "evt-2026-10-10-ai-math",
       "date": "2026-10-06",
       "topic": "ai",
@@ -1725,6 +1559,52 @@
       ]
     },
     {
+      "id": "evt-2026-09-16-antiproton-road-transport",
+      "date": "2026-09-16",
+      "event_date": "2026-09-16",
+      "published_at": "2026-11-27",
+      "recorded_at": "2026-11-27",
+      "updated_at": "2026-11-27",
+      "topic": "quantum",
+      "status": "confirms",
+      "title": "BASE-STEP demonstra transporte rodoviário de antiprótons sem perdas",
+      "summary": "A colaboração BASE transportou 92 antiprótons por 7,5 km sem perdas durante o trajeto. Transferência para laboratório receptor e ganho metrológico de 100 vezes continuam objetivos.",
+      "impact": "Avanço em metrologia e infraestrutura de tecnologias quânticas para física fundamental; não demonstra computação quântica escalável, aplicação energética ou propulsão. Preserva as previsões vigentes.",
+      "timeline": [
+        "2026 — Demonstração experimental revisada por pares",
+        "2027–2030 — Monitorar precisão, controle coerente e infraestrutura distribuída"
+      ],
+      "maturity": "Experimento revisado por pares; reprodução independente não confirmada.",
+      "source": {
+        "name": "Nature — artigo original",
+        "url": "https://doi.org/10.1038/s41586-026-11019-z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "evt-2026-09-10-iontronic-biohybrid-nerve",
+      "date": "2026-09-10",
+      "event_date": "2026-09-10",
+      "published_at": "2026-11-27",
+      "recorded_at": "2026-11-27",
+      "updated_at": "2026-11-27",
+      "topic": "neuro-alt-compute",
+      "status": "confirms",
+      "title": "Processador iontrônico em gel integra sinais de nervo biológico vivo",
+      "summary": "Wu et al. demonstraram plasticidade temporal e processamento multiestado em géis com interfaces que retêm íons; conectaram o dispositivo ao nervo ciático seccionado de um rato vivo para reconfigurar sinais neurais. O consumo mínimo reportado foi 0,61 pJ por impulso no dispositivo.",
+      "impact": "Reforça a diversificação experimental dos substratos da inteligência. Não estabelece aprendizagem contínua, vantagem energética sistêmica, escala comercial ou reprodução independente. Preserva as previsões vigentes.",
+      "timeline": [
+        "2026 — Demonstração experimental",
+        "2027–2030 — Monitorar estabilidade, escalabilidade, integração e aplicações verificadas"
+      ],
+      "maturity": "Experimento in vivo em animal; não demonstra recuperação clínica nem consumo integral.",
+      "source": {
+        "name": "Nature Electronics — artigo original",
+        "url": "https://doi.org/10.1038/s41928-026-01688-z"
+      },
+      "related_sources": []
+    },
+    {
       "id": "evt-2026-09-08-navier-stokes-ai",
       "date": "2026-09-08",
       "event_date": "2026-09-05",
@@ -1744,6 +1624,35 @@
         "url": "https://openai.com/pt-BR/index/navier-stokes-solution/"
       },
       "maturity": "Proposta pública de prova com formalização; reconhecimento independente pendente"
+    },
+    {
+      "id": "evt-2026-08-24-fegp-online-motor-learning",
+      "date": "2026-08-24",
+      "event_date": "2026-08-24",
+      "published_at": "2026-08-24",
+      "recorded_at": "2026-11-12",
+      "updated_at": "2026-11-12",
+      "topic": "robotics",
+      "status": "confirms",
+      "title": "Robô aprende três padrões motores em tempo real com plasticidade neural regulada pelo erro de previsão",
+      "summary": "Em preprint divulgado em 24 de agosto de 2026, Hiroki Sawada e Jun Tani demonstraram Free-Energy-Gated Plasticity (FEGP), mecanismo que regula atualizações dos pesos de uma rede recorrente variacional de codificação preditiva conforme a discrepância entre previsões e observações. Durante interação cinestésica com o robô de dois braços Torobo, uma rede inicializada aleatoriamente adquiriu três padrões motores cíclicos em sessões físicas de cinco minutos, com aprendizagem online a 20 Hz, sem pré-treinamento offline, replay de experiências ou marcação de limites entre tarefas. Os três padrões apareceram em trajetórias geradas autonomamente pelo modelo. Em experimentos controlados com dez sequências de ensino e cinco inicializações por sequência, o mecanismo melhorou a cobertura do repertório e a retenção de padrões anteriores frente a condições de aprendizagem com taxa constante e controles de temporização da plasticidade. A demonstração não comprova execução física autônoma de três tarefas completas, aprendizagem de habilidades complexas ou eliminação do esquecimento catastrófico. A arquitetura não é uma spiking neural network (SNN).",
+      "impact": "Estabelece evidência experimental de aquisição e retenção parcial de padrões motores durante interação física contínua, relevante à linha transversal Aprendizagem Contínua e Inteligência Neuromórfica e à hipótese de robôs capazes de aprender durante a operação até 2030. Não demonstra produto comercial, generalização entre robôs ou autonomia robusta e não justifica antecipar datas de previsões.",
+      "timeline": [
+        "2026 — Demonstração experimental de plasticidade online em robô físico e geração autônoma pelo modelo de três padrões motores ensinados por interação",
+        "2027–2028 — Monitorar revisão por pares, replicação independente, repertórios maiores, retenção de longo prazo e execução autônoma de tarefas físicas",
+        "2029–2030 — Avaliar transferência entre plataformas, aprendizagem segura em operação e implantação comercial com ganhos mensuráveis; sem antecipar previsões"
+      ],
+      "maturity": "Preprint científico e demonstração em robô físico, com controles experimentais; sem revisão por pares confirmada, replicação independente ou implantação comercial",
+      "source": {
+        "name": "Sawada e Tani — Free-Energy-Gated Plasticity for Real-Time Online Motor Learning in Physical Human–Robot Interaction (arXiv, 24 ago 2026)",
+        "url": "https://arxiv.org/abs/2608.23000"
+      },
+      "related_sources": [
+        {
+          "name": "Hiroki Sawada — descrição técnica e experimentos do FEGP",
+          "url": "https://www.hiroki-sawada.com/en/activities/fegp_2026"
+        }
+      ]
     },
     {
       "id": "evt-2026-10-10-environmental-robotics",
@@ -1881,6 +1790,129 @@
         "name": "Stanford University — Evo 2 AI tool and E. coli-killing bacteriophages (agosto de 2026)",
         "url": "https://news.stanford.edu/stories/2026/08/evo-2-ai-tool-e-coli-killer-bacteriophages"
       },
+      "related_sources": []
+    },
+    {
+      "id": "evt-2026-07-23-neuromorphic-biomolecular-tissues",
+      "date": "2026-07-23",
+      "event_date": "2026-07-23",
+      "published_at": "2026-11-27",
+      "recorded_at": "2026-11-27",
+      "updated_at": "2026-11-27",
+      "topic": "neuro-alt-compute",
+      "status": "confirms",
+      "title": "Tecidos neuromórficos de gotículas realizam recorrência física intrínseca",
+      "summary": "Armendarez et al. demonstraram redes artificiais de compartimentos aquosos conectados por membranas lipídicas e canais iônicos, com dinâmica não linear e memória transitória. A previsão de séries temporais e sistemas caóticos foi avaliada com modelagem apoiada por experimentos.",
+      "impact": "Reforça a diversificação experimental dos substratos da inteligência. Não estabelece aprendizagem contínua, vantagem energética sistêmica, escala comercial ou reprodução independente. Preserva as previsões vigentes.",
+      "timeline": [
+        "2026 — Demonstração experimental",
+        "2027–2030 — Monitorar estabilidade, escalabilidade, integração e aplicações verificadas"
+      ],
+      "maturity": "Rede biomolecular experimental e modelagem; não são células vivas.",
+      "source": {
+        "name": "Science Advances — artigo original",
+        "url": "https://doi.org/10.1126/sciadv.aed0971"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "evt-2026-07-16-optoelectronic-iontronic-networks",
+      "date": "2026-07-16",
+      "event_date": "2026-07-16",
+      "published_at": "2026-11-27",
+      "recorded_at": "2026-11-27",
+      "updated_at": "2026-11-27",
+      "topic": "neuro-alt-compute",
+      "status": "confirms",
+      "title": "Redes nanofluídicas optoeletrônicas avançam na computação iônica",
+      "summary": "Memristores aquosos respondem a estímulos ópticos, elétricos e químicos, com plasticidade sináptica. A computação de reservatório reportou aproximadamente 91% de precisão em MNIST e 97% em reconhecimento de movimentos; os autores também integraram dispositivos em um sensor de imagens.",
+      "impact": "Reforça a diversificação experimental dos substratos da inteligência. Não estabelece aprendizagem contínua, vantagem energética sistêmica, escala comercial ou reprodução independente. Preserva as previsões vigentes.",
+      "timeline": [
+        "2026 — Demonstração experimental",
+        "2027–2030 — Monitorar estabilidade, escalabilidade, integração e aplicações verificadas"
+      ],
+      "maturity": "Protótipo experimental; velocidade limitada pelo transporte iônico; não é sistema autônomo completo.",
+      "source": {
+        "name": "Advanced Materials — artigo original",
+        "url": "https://doi.org/10.1002/adma.74080"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "evt-2026-06-11-relational-entropic-time",
+      "date": "2026-06-11",
+      "event_date": "2026-06-11",
+      "published_at": "2026-06-11",
+      "recorded_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "topic": "quantum",
+      "status": "confirms",
+      "title": "Simulação quântica da cosmologia: tempo emergente e referenciais temporais internos",
+      "summary": "Giovanni Barontini demonstrou em um condensado de Bose–Einstein dividido por uma barreira óptica que uma variável temporal construída a partir da entropia coarse-grained permite ordenar eventos em ciclos de expansão e contração. Uma equação de Schrödinger efetiva parametrizada por essa variável reproduz a evolução medida. O trabalho dialoga conceitualmente com a dinâmica quântica relacional, sem constituir validação direta de seus formalismos.",
+      "impact": "Reforça a investigação experimental de questões de física fundamental por simuladores quânticos no horizonte 2027–2030. O sistema é uma analogia controlada, não uma validação da gravidade quântica ou prova de que o tempo cosmológico emerge da entropia. A entropia medida está associada à população atômica; reprodução independente e capacidade preditiva fora das condições observadas permanecem questões abertas.",
+      "timeline": [
+        "2026 — Teste quantitativo de uma construção temporal interna em átomos ultrafrios",
+        "2027–2030 — Acompanhar reprodução independente, comparação de relógios internos e testes discriminantes de modelos, sem antecipação de datas"
+      ],
+      "maturity": "Experimento publicado com revisão por pares em 11/06/2026; preprint de 2025. Reprodução independente não confirmada.",
+      "source": {
+        "name": "Physical Review Research — Testing the problem of time with cold atoms",
+        "url": "https://doi.org/10.1103/1h9j-df4k"
+      },
+      "related_sources": [
+        {
+          "name": "Dados experimentais — Zenodo",
+          "url": "https://doi.org/10.5281/zenodo.19651064"
+        },
+        {
+          "name": "Trinity of relational quantum dynamics (2021)",
+          "url": "https://doi.org/10.1103/PhysRevD.104.066001"
+        }
+      ]
+    },
+    {
+      "id": "evt-2026-05-27-antihydrogen-hyperfine-four-ppm",
+      "date": "2026-05-27",
+      "event_date": "2026-05-27",
+      "published_at": "2026-11-27",
+      "recorded_at": "2026-11-27",
+      "updated_at": "2026-11-27",
+      "topic": "quantum",
+      "status": "confirms",
+      "title": "Espectroscopia do anti-hidrogênio alcança precisão de quatro partes por milhão",
+      "summary": "A colaboração ALPHA mediu a separação hiperfina do anti-hidrogênio com incerteza relativa de quatro ppm, cerca de cem vezes menor que a anterior. Não demonstrou violação CPT.",
+      "impact": "Avanço em metrologia e infraestrutura de tecnologias quânticas para física fundamental; não demonstra computação quântica escalável, aplicação energética ou propulsão. Preserva as previsões vigentes.",
+      "timeline": [
+        "2026 — Demonstração experimental revisada por pares",
+        "2027–2030 — Monitorar precisão, controle coerente e infraestrutura distribuída"
+      ],
+      "maturity": "Experimento revisado por pares; reprodução independente não confirmada.",
+      "source": {
+        "name": "Nature — artigo original",
+        "url": "https://doi.org/10.1038/s41586-026-10556-x"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "evt-2026-05-biological-neural-network-3d",
+      "date": "2026-05",
+      "event_date": "2026-05",
+      "published_at": "2026-05",
+      "recorded_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "topic": "neuro-alt-compute",
+      "status": "confirms",
+      "title": "Rede neural viva tridimensional integra microeletrônica distribuída",
+      "summary": "Trabalho da edição de maio de 2026 da Nature Electronics descreve uma malha microeletrônica tridimensional integrada a dezenas de milhares de neurônios vivos, com acompanhamento por mais de seis meses e discriminação de padrões espaciais e temporais de estimulação. A divulgação de novembro motivou o registro retrospectivo.",
+      "impact": "Confirma avanços na interface distribuída entre redes neurais vivas e eletrônica. Não demonstra inteligência generalista, autonomia cognitiva ou vantagem energética integral.",
+      "maturity": "Demonstração experimental revisada por pares; registro retrospectivo; data diária de publicação não confirmada.",
+      "source": {
+        "name": "Nature Electronics — A three-dimensional micro-instrumented neural network device",
+        "url": "https://doi.org/10.1038/s41928-026-01608-1"
+      },
+      "timeline": [
+        "2027–2030 — Computação biológica e sistemas híbridos bio-silício"
+      ],
       "related_sources": []
     },
     {
