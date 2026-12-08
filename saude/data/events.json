@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "events": [
+    {
+      "id": "2026-11-13-homeostase-cerebral-glinfatica",
+      "title": "Engenharia da homeostase cerebral: depuração glinfática, restauração linfática e preservação cognitiva",
+      "published_at": "2026-11-13",
+      "topic": "neuro",
+      "stage": "Síntese editorial · fisiologia humana e intervenções pré-clínicas",
+      "summary": "Bailes et al. (Nature Aging, 13/11/2026) compararam 31 adultos jovens (18–39 anos) e 41 idosos (60–84 anos) por EEG e fMRI durante o sono. O aumento da potência do sinal de fluxo liquórico do estado de vigília ao sono foi de 3,82 dB nos jovens e 1,15 dB nos idosos (p=0,002). Alterações neuronais e cerebrovasculares contribuíram para a redução. Kim et al. (Cell, 21/03/2025, https://pubmed.ncbi.nlm.nih.gov/40120575/) demonstraram em camundongos que a disfunção linfática meníngea altera a transmissão sináptica via micróglia e IL-6. Após quatro semanas de VEGF-C, animais idosos melhoraram em reconhecimento de objetos (11 tratados, 12 controles); o bloqueio da drenagem cervical anulou o benefício sináptico. Jin et al. (Nature, 04/06/2025, https://www.nature.com/articles/s41586-025-09052-5) observaram aumento de 2,81 vezes do marcador liquórico no linfonodo submandibular de camundongos idosos após estimulação mecânica controlada. Murdock et al. (Nature, 2024, https://doi.org/10.1038/s41586-024-07132-6) demonstraram em modelo murino de Alzheimer que estimulação multissensorial de 40 Hz favoreceu transporte glinfático e remoção de amiloide, efeito abolido ao inibir a função glinfática.",
+      "limitations": "O estudo humano não mediu diretamente eliminação de resíduos nem benefício cognitivo. Os estudos de intervenção são animais, com amostras pequenas e duração limitada; marcadores exógenos não equivalem à eliminação de proteínas endógenas. A estimulação mecânica não é tratamento validado para uso humano. A revisão de 2026 (https://pmc.ncbi.nlm.nih.gov/articles/PMC13643513/) registra evidência clínica ainda limitada e ausência de desfecho glinfático direto em ensaio de tACS, com melhora cognitiva imediata não sustentada aos três meses. Não há demonstração de prevenção de demência humana, recuperação de memória autobiográfica ou manutenção indefinida. A síntese não é revisão sistemática; intervenções adicionais não revalidadas foram excluídas.",
+      "barrier": "Deterioração da homeostase cerebral, transporte de resíduos, inflamação e disfunção sináptica durante o envelhecimento, ameaçando a continuidade funcional dos circuitos neuronais.",
+      "impact": "Favorável em nível mecanístico e pré-clínico: a reversibilidade parcial da disfunção linfática e sináptica sugere uma estratégia de manutenção dos circuitos existentes. A integração de monitoramento e intervenções neurovasculares, glinfáticas e linfáticas em malha fechada permanece hipotética. Não permite estimar probabilidade de imortalidade técnica.",
+      "source": {
+        "name": "Bailes et al., Nature Aging (13/11/2026); síntese com estudos primários de 2024–2025",
+        "url": "https://www.nature.com/articles/s43587-026-01270-4"
+      }
+    },
     {
       "id": "2026-11-28-microbioma-regulacao-multiorganica",
       "title": "O microbioma como sistema de regulação multiorgânica: da disbiose ao rejuvenescimento sistêmico",
