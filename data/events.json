@@ -2,6 +2,86 @@
   "updated": "2026-12-08",
   "events": [
     {
+      "id": "evt-2026-12-08-microtubules-quantum-consciousness",
+      "topic": "neuro-alt-compute",
+      "status": "under_review",
+      "title": "Microtúbulos e consciência quântica: evidências experimentais e limites da hipótese Orch OR",
+      "summary": "Experimentos de transporte de energia eletrônica e propriedades ópticas coletivas em microtúbulos, associados a estudos de anestesia em animais, motivam a investigação de possíveis funções quânticas neuronais. Os resultados farmacológicos dependem da substância e do protocolo. Não demonstram coerência quântica funcional em neurônios vivos nem causalidade quântica na consciência.",
+      "impact": "A investigação amplia as perspectivas sobre substratos biológicos da cognição, sem validar a Orch OR. A distinção entre efeitos clássicos e quânticos e a replicação independente são essenciais.",
+      "timeline": [
+        "2026 — Consolidação editorial de evidências biofísicas e anestésicas",
+        "2027–2030 — Acompanhar testes diretos de coerência e causalidade neuronal, sem previsão de sucesso"
+      ],
+      "maturity": "Evidências experimentais parciais; hipótese de consciência quântica não demonstrada.",
+      "source": {
+        "name": "Babcock et al. — Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures (2024)",
+        "url": "https://doi.org/10.1021/acs.jpcb.3c07936"
+      },
+      "related_sources": [
+        {
+          "name": "Revisão — Microtubules Under General Anesthesia: Beyond Classical Receptor Mechanisms",
+          "url": "https://doi.org/10.3389/fnmol.2026.2020093"
+        },
+        {
+          "name": "Penrose e Hameroff — entrevista e contexto da hipótese",
+          "url": "https://www.youtube.com/watch?v=js9Q337i6yI"
+        }
+      ],
+      "date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08",
+      "recorded_at": "2026-12-08",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "evt-2026-12-08-xenonnt-collapse-constraints",
+      "topic": "quantum",
+      "status": "context",
+      "title": "XENONnT restringe modelos de colapso quântico gravitacional",
+      "summary": "Resultados do XENONnT e sua reavaliação em outubro de 2026 restringem modelos de colapso espontâneo. Na formulação markoviana Diósi-Penrose analisada, o limite inferior do parâmetro de regularização espacial R₀ passa de 54 pm no experimento Gran Sasso para 450 pm. Isso não exclui genericamente todas as teorias de colapso gravitacional.",
+      "impact": "As restrições experimentais pressionam formulações específicas da redução objetiva e são relevantes para avaliar os fundamentos físicos da Orch OR. Não constituem uma demonstração da origem da consciência nem uma refutação universal da hipótese de Penrose.",
+      "timeline": [
+        "2026 — Consolidação dos limites experimentais e sua interpretação",
+        "2027–2030 — Acompanhar testes independentes de modelos de colapso"
+      ],
+      "maturity": "Resultado experimental restritivo; reavaliação teórica em preprint.",
+      "source": {
+        "name": "Curceanu et al. — Did the Gran Sasso Experiment Rule Out the Diósi-Penrose Theory?",
+        "url": "https://arxiv.org/abs/2610.35608"
+      },
+      "related_sources": [
+        {
+          "name": "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory (2022)",
+          "url": "https://doi.org/10.1016/j.plrev.2022.05.004"
+        }
+      ],
+      "date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08",
+      "recorded_at": "2026-12-08",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "evt-2026-12-04-penrose-consciousness-beyond-computation",
+      "topic": "agi",
+      "status": "context",
+      "title": "Roger Penrose: a consciência além da física computável",
+      "summary": "Em entrevista divulgada pela New Scientist em dezembro de 2026, gravada em 2022, o físico e prêmio Nobel Roger Penrose apresenta uma perspectiva singular sobre a natureza da consciência humana. Segundo Penrose, a compreensão consciente envolve processos que transcendem a computação algorítmica. Sua hipótese vai além da simples existência de fenômenos quânticos no cérebro: a consciência dependeria de aspectos da realidade física que a própria mecânica quântica contemporânea ainda não consegue explicar. Na teoria Orch OR, desenvolvida em colaboração com Stuart Hameroff, Penrose propõe que a consciência emerge de processos de redução objetiva de estados quânticos, associados à gravidade, nos microtúbulos neuronais.",
+      "impact": "Embora controversa e ainda não comprovada experimentalmente, essa perspectiva suscita uma questão fundamental para o futuro da inteligência artificial: seria possível reproduzir a consciência humana por meio de sistemas exclusivamente computacionais ou sua emergência dependeria de propriedades físicas que ainda desconhecemos? Esta pergunta é uma reflexão editorial, não uma previsão atribuída a Penrose.",
+      "timeline": [],
+      "maturity": "Perspectiva científica histórica retomada em entrevista; não constitui nova descoberta experimental nem altera previsões de AGI.",
+      "source": {
+        "name": "New Scientist — entrevista de Roger Penrose",
+        "url": "https://www.youtube.com/watch?v=js9Q337i6yI"
+      },
+      "related_sources": [],
+      "date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "published_at": "2026-12-04",
+      "recorded_at": "2026-12-08",
+      "updated_at": "2026-12-08"
+    },
+    {
       "id": "evt-2026-12-03-robotic-contextual-memory",
       "date": "2026-12-03",
       "event_date": "2026-12-03",
