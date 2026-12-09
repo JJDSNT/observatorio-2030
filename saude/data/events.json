@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "events": [
+    {
+      "id": "2026-12-04-longevidade-enxertos-biologicos",
+      "title": "Engenharia da longevidade dos enxertos biológicos: senólise e manutenção funcional",
+      "published_at": "2026-12-04",
+      "topic": "organs",
+      "stage": "Síntese editorial · evidência pré-clínica funcional",
+      "summary": "Iwasaki et al. (Nature Metabolism, 04/12/2026) demonstraram contribuição da senescência de células beta para a disfunção de ilhotas transplantadas em modelos animais. A eliminação seletiva de células senescentes do enxerto melhorou secreção de insulina e tolerância à glicose; dasatinibe e quercetina retardaram a disfunção de enxertos de ilhotas humanas em animais. A hipóxia foi identificada como possível fator indutor. Em estudo cardíaco murino anterior (Nature Communications, 2020, https://www.nature.com/articles/s41467-020-18039-x), 80% dos enxertos de doadores idosos tratados com senolíticos permaneceram funcionais até 100 dias, sob imunossupressão experimental, contra 37 ± 12 dias nos controles idosos. Outro estudo (https://pubmed.ncbi.nlm.nih.gov/37913871/) observou propagação de senescência a tecidos distantes em receptores de corações idosos; o tratamento dos doadores atenuou a liberação de DNA mitocondrial e melhorou desempenho físico.",
+      "limitations": "Os resultados de senólise são pré-clínicos, inclusive quando utilizam células humanas. O resumo de Iwasaki foi revalidado, mas não o texto integral, impedindo confirmação de magnitudes e duração do efeito. Dois autores declaram interesses financeiros relacionados a patentes de senolíticos. Não há demonstração de segurança ou eficácia clínica de senólise para prolongar enxertos, nem de substituição indefinida de órgãos. Os 100 dias correspondem ao limite de observação.",
+      "barrier": "Deterioração funcional de enxertos, senescência induzida por estresse e potencial propagação sistêmica de inflamação e senescência.",
+      "impact": "Favorável em nível pré-clínico: a durabilidade dos enxertos pode ser modificável por intervenções dirigidas à senescência. Preparação pré-transplante e manutenção periódica são hipóteses de engenharia, não protocolos clínicos estabelecidos.",
+      "source": {
+        "name": "Iwasaki et al., Nature Metabolism (04/12/2026); síntese com estudos cardíacos anteriores",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139846/"
+      }
+    },
+    {
+      "id": "2026-11-23-engenharia-extracorporea-orgaos",
+      "title": "Engenharia extracorpórea de órgãos: perfusão terapêutica, reparação e compatibilidade imunológica",
+      "published_at": "2026-11-23",
+      "topic": "organs",
+      "stage": "Síntese editorial · demonstração clínica de perfusão e modificação genética pré-clínica",
+      "summary": "Chen et al. (JASN, 23/11/2026) utilizaram perfusão normotérmica de rins de ratos para silenciar B2m e Ciita, reduzindo expressão de MHC I e II. Com imunossupressão temporária, 75% dos enxertos tiveram sobrevivência prolongada; em receptores previamente imunizados contra o vetor, 63%. A distribuição do vetor ficou restrita aos rins nos testes relatados. Clavien et al. (Nature Biotechnology, 2022, https://pubmed.ncbi.nlm.nih.gov/35641829/) transplantaram um fígado humano antes recusado após três dias de perfusão, com função normal em um ano de acompanhamento. Revisão sistemática de Raza et al. (09/06/2026, https://pubmed.ncbi.nlm.nih.gov/42282275/) incluiu 21 estudos de intervenções durante perfusão de rins, fígados e corações: 95% relataram melhora molecular, 38% melhora funcional e 19% validação pós-transplante. Foram investigadas intervenções mitocondriais, imunológicas e celulares.",
+      "limitations": "O estudo genético foi realizado em ratos e revalidado pelo resumo, sem confirmação do tamanho dos grupos e duração exata do seguimento. Não demonstra eliminação da imunossupressão nem segurança genômica e oncológica prolongada; a redução de MHC exige avaliação de vigilância imunológica. O caso hepático humano é uma demonstração individual, não rejuvenescimento integral. A revisão apresenta heterogeneidade e risco de viés; seus percentuais são proporções de estudos, não taxas de sucesso clínico.",
+      "barrier": "Escassez de órgãos, lesão de preservação, rejeição imunológica e janela limitada para reparação pré-transplante.",
+      "impact": "Favorável: a perfusão pode servir como plataforma de intervenção localizada antes da implantação. A integração de reparação metabólica, senólise, modificação genética e validação funcional constitui uma perspectiva tecnológica, ainda não demonstrada como sistema completo de rejuvenescimento ou substituição indefinida.",
+      "source": {
+        "name": "Chen et al., JASN (23/11/2026); síntese com Clavien e Raza",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43071457/"
+      }
+    },
     {
       "id": "2026-11-13-homeostase-cerebral-glinfatica",
       "title": "Engenharia da homeostase cerebral: depuração glinfática, restauração linfática e preservação cognitiva",
