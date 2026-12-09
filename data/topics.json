@@ -65,6 +65,12 @@
       "name": "Micro & Nanorrobótica",
       "watch": "microrrobótica e milirrobótica médica, industrial e ambiental; nanorrobótica e nanomáquinas moleculares, incluindo motores moleculares, DNA origami e sistemas responsivos; navegação magnética, acústica, óptica e química; sensoriamento, manipulação, entrega localizada de fármacos, enxames, robôs bio-híbridos e materiais programáveis; diferenciar escala milimétrica, micrométrica, nanométrica e molecular; avaliar controle, autonomia real, rastreamento, biocompatibilidade, biodegradação, reprodutibilidade, segurança, eficácia, custo e maturidade: bancada, modelos anatômicos, animais, ensaios clínicos, autorização regulatória e uso efetivo. Não equiparar nanopartículas passivas a nanorrobôs nem confundir teleoperação com cognição autônoma.",
       "group": "science"
+    },
+    {
+      "id": "cosmology",
+      "name": "Cosmologia e Física Fundamental",
+      "watch": "Acompanhar medições independentes da constante de Hubble, BAO, CMB, supernovas, distribuição de matéria, vazios cósmicos, energia escura, matéria escura e testes de gravidade em grandes escalas; distinguir resultados observacionais, dependência de modelos, hipóteses e replicação independente; priorizar mudanças substanciais na compreensão cosmológica até 2030, sem presumir resolução das tensões.",
+      "group": "science"
     }
   ],
   "groups": [
