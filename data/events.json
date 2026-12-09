@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "events": [
+    {
+      "id": "evt-2026-12-09-kbc-local-void",
+      "topic": "cosmology",
+      "status": "under_review",
+      "title": "Supervazio KBC: novos testes mantêm hipótese em investigação",
+      "summary": "A hipótese de uma região local cerca de 20% menos densa até 300 Mpc recebeu apoio de ajustes BAO em 2025. Testes com distâncias CosmicFlows-4 favoreceram escalas inferiores a 70 Mpc para os perfis analisados. Em agosto de 2026, dados de redshift mais alto favoreceram ΛCDM sem contribuição gravitacional adicional, mas não excluíram a contribuição prevista pelo modelo de vazio.",
+      "impact": "O vazio não está confirmado como solução da tensão de Hubble. Mapas de densidade, velocidades peculiares e testes independentes poderão discriminar os modelos.",
+      "timeline": [
+        "2025–2026 — Evidências conflitantes e novos testes",
+        "2027–2030 — Acompanhar testes independentes de densidade e velocidade, sem presumir confirmação"
+      ],
+      "maturity": "Hipótese controversa; evidências dependentes de modelos.",
+      "source": {
+        "name": "Banik, Nájera e Desmond — Universe (2026)",
+        "url": "https://www.mdpi.com/2218-1997/12/8/235"
+      },
+      "related_sources": [
+        {
+          "name": "Banik e Kalaitzidis — MNRAS (2025)",
+          "url": "https://doi.org/10.1093/mnras/staf781"
+        },
+        {
+          "name": "Stiskalek et al. — distâncias diretas",
+          "url": "https://arxiv.org/abs/2506.10518"
+        },
+        {
+          "name": "Banik et al. — perspectiva de fevereiro de 2026",
+          "url": "https://arxiv.org/abs/2602.03928"
+        }
+      ],
+      "event_date": "2026-08-06",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09",
+      "recorded_at": "2026-12-09",
+      "updated_at": "2026-12-09"
+    },
+    {
+      "id": "evt-2026-12-09-hubble-tension-precision",
+      "topic": "cosmology",
+      "status": "context",
+      "title": "Tensão de Hubble persiste após medições com precisão de aproximadamente 1%",
+      "summary": "A colaboração H0DN obteve em abril de 2026 H₀ = 73,50 ± 0,81 km/s/Mpc, discrepância de 7,1σ em relação a 67,24 ± 0,35 inferido do Universo primordial sob ΛCDM. Uma atualização de setembro com supernovas corrigidas encontrou valores de 72,99 a 73,26 e tensões de 6,42 a 6,85σ nas variantes reportadas.",
+      "impact": "Reforça a necessidade de testar sistemáticas observacionais e explicações cosmológicas; não identifica a causa da discrepância nem demonstra nova física.",
+      "timeline": [
+        "2026 — Medições e revisão de sistemáticas",
+        "2027–2030 — Acompanhar estimativas independentes e testes de modelos, sem prazo garantido de resolução"
+      ],
+      "maturity": "Resultados observacionais publicados; interpretação física em aberto.",
+      "source": {
+        "name": "H0DN — Astronomy & Astrophysics (2026)",
+        "url": "https://doi.org/10.1051/0004-6361/202557993"
+      },
+      "related_sources": [
+        {
+          "name": "Atualização de setembro — Astrophysical Journal Letters",
+          "url": "https://doi.org/10.3847/2041-8213/ae9d80"
+        }
+      ],
+      "event_date": "2026-09-10",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09",
+      "recorded_at": "2026-12-09",
+      "updated_at": "2026-12-09"
+    },
     {
       "id": "evt-2026-12-08-microtubules-quantum-consciousness",
       "topic": "neuro-alt-compute",
