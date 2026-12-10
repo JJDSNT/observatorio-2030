@@ -1,6 +1,73 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "events": [
+    {
+      "id": "evt-2026-12-09-global-quantum-infrastructure",
+      "date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "published_at": "2026-12-10",
+      "recorded_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "topic": "quantum",
+      "status": "confirms",
+      "title": "A institucionalização da computação quântica: MIT, Google e a formação de uma infraestrutura científica global",
+      "summary": "Em 9 de dezembro de 2026, MIT e Google Quantum AI anunciaram o primeiro contrato comercial da Google para acesso dedicado a um computador quântico instalado nas dependências de um cliente. A instalação começa em 2027, com operação prevista para 2028 no Quantum Systems Laboratory (QSL), em obras desde setembro de 2026. O laboratório compartilhado pretende conectar fisicamente processadores, sensores e periféricos quânticos, uma ambição ainda não demonstrada. O anúncio integra uma transformação internacional: nos EUA, IBM já possui instalações universitárias e de pesquisa aplicada; no Japão, RIKEN opera o Reimei da Quantinuum e desenvolve integração com Fugaku; no Reino Unido, NQCC implantou sete plataformas experimentais de cinco modalidades; na União Europeia, EuroHPC concedeu 1.142 horas de QPU a 47 projetos nas duas primeiras rodadas de 2026. A Finlândia merece destaque próprio: sua estratégia nacional 2025–2035 articula VTT, IQM, Aalto, CSC e cadeia industrial, incluindo criogenia. O computador VTT de 150 qubits físicos entrou em uso em dezembro de 2026; o sistema de 300 qubits e o LUMI-IQ de 150 qubits são previstos para 2027, com atualizações do LUMI-IQ em 2028–2029. A estratégia finlandesa visa dezenas de qubits lógicos ou milhares de qubits físicos com correção de erros até 2030. A IBM, por sua vez, projeta Starling para 2029, com 200 qubits lógicos e 100 milhões de operações, distinto do Nighthawk de qubits físicos. Ver também o marco IBM de 11/11/2026. O panorama é representativo, não um inventário mundial exaustivo.",
+      "impact": "Confirma a institucionalização da infraestrutura quântica compartilhada e a convergência com HPC, IA e instrumentação científica. A Finlândia exemplifica a transformação da pesquisa em política industrial e capacidade de fabricação nacional. O acesso dedicado, a implantação de equipamentos e a concessão de horas de QPU não demonstram vantagem prática, retorno econômico ou tolerância a falhas em escala. Acompanhar resultados científicos, utilização efetiva, fidelidade lógica, integração coerente entre dispositivos, custo e comparação clássica. As metas de 2027–2030 permanecem condicionais.",
+      "timeline": [
+        "2026 — Contrato MIT–Google, obras do QSL, VTT de 150 qubits em uso e acesso piloto EuroHPC",
+        "2027 — Instalação Google no MIT; VTT de 300 qubits e LUMI-IQ previstos",
+        "2028 — Abertura prevista do QSL e atualização LUMI-IQ para correção de erros",
+        "2029 — Starling e atualização LUMI-IQ H5: metas de fabricantes",
+        "2030 — Meta finlandesa de dezenas de qubits lógicos ou milhares de físicos corrigidos; avaliar resultados e utilidade real"
+      ],
+      "maturity": "Infraestrutura operacional e acesso concedido em alguns centros; QSL em construção e contrato firmado; sistemas futuros e integração quântica coerente ainda não demonstrados.",
+      "source": {
+        "name": "MIT News — parceria com Google Quantum AI (9 dez 2026)",
+        "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"
+      },
+      "related_sources": [
+        {
+          "name": "Google Quantum AI — contrato comercial",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+        },
+        {
+          "name": "MIT — QSL",
+          "url": "https://research.mit.edu/research-infrastructure/quantum-systems-laboratory"
+        },
+        {
+          "name": "Finlândia — estratégia nacional 2025–2035",
+          "url": "https://julkaisut.valtioneuvosto.fi/items/86bf7237-c1ee-47ad-bda6-7ffd71e9941d"
+        },
+        {
+          "name": "CSC — infraestrutura finlandesa e LUMI-IQ",
+          "url": "https://csc.fi/en/our-expertise/quantum-computing/"
+        },
+        {
+          "name": "VTT — computador de 150 qubits",
+          "url": "https://www.vttresearch.com/en/news-and-ideas/vtt-and-iqms-quantum-journey-shows-europe-how-world-class-research-can-drive-growth"
+        },
+        {
+          "name": "EuroHPC — acesso piloto",
+          "url": "https://www.eurohpc-ju.europa.eu/eurohpc-ju-opens-access-its-quantum-computers-2026-06-25_en"
+        },
+        {
+          "name": "EuroHPC — resultados iniciais",
+          "url": "https://www.eurohpc-ju.europa.eu/document/download/af5965fa-2803-4a03-b69e-d9dd6c0393fd_en?filename=PLENARY+-+Accessing+EuroHPC+Quantum+Computing+Resources.pdf"
+        },
+        {
+          "name": "RIKEN — infraestrutura híbrida",
+          "url": "https://www.riken.jp/en/about/president/message20260401/index.html"
+        },
+        {
+          "name": "NQCC — plataformas experimentais",
+          "url": "https://www.nqcc.ac.uk/quantum-computing-testbeds-in-the-uk/"
+        },
+        {
+          "name": "IBM — caminho para Starling",
+          "url": "https://www.ibm.com/quantum/blog/path-to-ibm-quantum-starling"
+        }
+      ]
+    },
     {
       "id": "evt-2026-12-09-kbc-local-void",
       "topic": "cosmology",
