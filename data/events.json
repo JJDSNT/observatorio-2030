@@ -2,6 +2,50 @@
   "updated": "2026-12-10",
   "events": [
     {
+      "id": "evt-2026-10-09-artificial-life-neural-evolution",
+      "date": "2026-12-10",
+      "event_date": "2026-10-09",
+      "published_at": "2026-12-10",
+      "recorded_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "topic": "neuro-alt-compute",
+      "status": "under_review",
+      "title": "Vida artificial e inteligência emergente: a evolução digital como caminho alternativo para a construção da inteligência",
+      "summary": "Em 9 de outubro de 2026, Jain, Reimers e Nichele publicaram no Journal of Imaging um estudo de autômatos celulares neurais autorreplicantes. Cada posição da grade possui uma rede de 44 parâmetros, com herança por cópia e mutação. Em 1.680 execuções menores e 24 configurações prolongadas de 1.000 gerações em grades de 200 × 200, 20 das 24 configurações prolongadas apresentaram persistência e automanutenção. Os autores propõem métricas de diversidade fenotípica e genotípica e identificam uma relação de compromisso entre ambas. Código e animações estão disponíveis. O trabalho integra uma tradição de evolução digital, incluindo DISHTINY (2022), que investiga transições de individualidade e comportamentos multicelulares, e Self-Organizing Intelligent Matter (2021), proposta de emergência de organismos a partir de elementos neurais locais. Em dezembro de 2026, uma demonstração divulgada por Fraser Price nas redes sociais relatou evolução de três milhões de agentes neurais e estruturas semelhantes a organismos; escala e resultados permanecem declarações não verificadas independentemente, sem código confirmado. A demonstração é motivação contextual, não fundamento da evidência científica.",
+      "impact": "A evolução digital oferece uma via complementar à engenharia de arquiteturas e ao treinamento de modelos: seleção e organização emergente. O estudo de 2026 fortalece a capacidade de medir ecossistemas neurais evolutivos, mas não demonstra evolução aberta sustentada, cognição coletiva, origem da vida ou AGI. O substrato é computacional simulado, não tecido biológico ou hardware neuromórfico. Acompanhar reprodução independente, especialização funcional, reprodução coletiva, adaptação e crescimento sustentado de complexidade. Relação transversal com AGI apenas como hipótese de pesquisa.",
+      "timeline": [
+        "2026 — Métricas de diversidade e persistência experimental em autômatos neurais autorreplicantes",
+        "2027–2030 — Indicadores de acompanhamento: reprodução independente, transições de individualidade, aprendizagem individual combinada à evolução e adaptação coletiva; sem previsão de datas de realização"
+      ],
+      "maturity": "Artigo revisado por pares com código disponibilizado; reprodução independente não confirmada. Demonstração de Price não validada.",
+      "source": {
+        "name": "Jain, Reimers e Nichele — Journal of Imaging (9 out 2026)",
+        "url": "https://www.mdpi.com/2313-433X/12/10/496"
+      },
+      "related_sources": [
+        {
+          "name": "Código dos autores",
+          "url": "https://github.com/s4nyam/Self-Replicating-NCA"
+        },
+        {
+          "name": "Portal experimental dos autores",
+          "url": "https://s4nyam.github.io/sonca/"
+        },
+        {
+          "name": "Moreno e Ofria — DISHTINY (2022)",
+          "url": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.750837/full"
+        },
+        {
+          "name": "Gregor e Besse — Self-Organizing Intelligent Matter (2021)",
+          "url": "https://arxiv.org/abs/2101.07627"
+        },
+        {
+          "name": "Fraser Price — demonstração relatada em rede social, não verificada",
+          "url": "https://x.com/fraserpricee/status/2129943442667262031"
+        }
+      ]
+    },
+    {
       "id": "evt-2026-12-09-global-quantum-infrastructure",
       "date": "2026-12-09",
       "event_date": "2026-12-09",
