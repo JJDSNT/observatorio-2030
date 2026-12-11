@@ -585,17 +585,17 @@
     },
     {
       "id": "2026-01-09-rejuvenescimento-regulatorio-seletivo",
-      "title": "Engenharia do rejuvenescimento regulatório seletivo: identificação de alvos individuais",
+      "title": "Engenharia do rejuvenescimento regulatório seletivo: EZH2, reprogramação química e edição epigenética",
       "published_at": "2026-01-09",
       "topic": "epigenetics",
       "stage": "Síntese editorial · pesquisa pré-clínica",
-      "summary": "Sengstack et al. (PNAS, 2026) investigaram intervenções em reguladores transcricionais individuais para rejuvenescimento celular e tecidual. A abordagem representa uma alternativa experimental à reprogramação por conjuntos de fatores de pluripotência. Em conjunto com pesquisas de reprogramação parcial, oferece uma direção para identificar intervenções específicas por tecido e função.",
-      "limitations": "A referência e o título do artigo foram confirmados no PubMed, mas o texto integral e os resultados quantitativos não foram revalidados nesta rodada. Não se afirma eficácia clínica, segurança oncológica ou extensão de vida. Reprogramação química e edição epigenética de precisão são linhas complementares que exigem verificação própria antes de inclusão de resultados específicos.",
+      "summary": "Sengstack et al. (PNAS, 09/01/2026, DOI 10.1073/pnas.2515183123) combinaram predição computacional e Perturb-seq para investigar 200 reguladores. A elevação de E2F3 ou EZH2 e a repressão de STAT3 ou ZFX melhoraram características de fibroblastos humanos envelhecidos. Em camundongos idosos, três semanas de expressão hepática de EZH2 reduziram esteatose e fibrose a pelo menos metade dos níveis dos controles idosos e melhoraram a tolerância à glicose (histologia n=4–5/grupo; tolerância n=10/grupo). Schoenfeldt et al. (EMBO Molecular Medicine, 30/06/2025, https://doi.org/10.1038/s44321-025-00265-9) demonstraram que duas pequenas moléculas melhoraram características de envelhecimento em células humanas cultivadas e prolongaram vida e capacidade funcional em C. elegans. Em teste de estresse oxidativo, a sobrevivência mediana passou de 17 para 25 horas, não equivalendo à extensão de vida em condições normais. Liesenfelder et al. (Nature Aging, 24/03/2025, https://doi.org/10.1038/s43587-025-00841-1) demonstraram que edição epigenética guiada por CRISPR em sítios CpG associados à idade induz alterações reproduzíveis em outras regiões do genoma, associadas a interações espaciais da cromatina.",
+      "limitations": "EZH2: estudo animal curto, amostras pequenas; ausência de lesão hepática ou assinatura transcriptômica tumoral no período avaliado não estabelece segurança oncológica prolongada. Reprogramação química: resultados humanos apenas in vitro e longevidade demonstrada em nematódeos, não mamíferos. Edição epigenética: efeitos distribuídos podem ser indesejados; não demonstrou recuperação funcional de órgãos ou longevidade. Nenhuma dessas intervenções estabelece rejuvenescimento sistêmico humano, preservação de memória ou repetição indefinida.",
       "barrier": "Dificuldade de restaurar programas celulares de maneira seletiva sem desdiferenciação ou efeitos sistêmicos indesejados.",
-      "impact": "Direção promissora de engenharia da informação biológica; a manutenção coordenada de múltiplas camadas regulatórias permanece hipotética.",
+      "impact": "Favorável em nível pré-clínico: convergência entre identificação computacional de alvos, recuperação funcional de tecido envelhecido, modulação química e edição epigenética direcionada. A manutenção seletiva e coordenada da informação biológica é uma hipótese de engenharia, não uma terapia integrada demonstrada.",
       "source": {
-        "name": "Sengstack et al., PNAS (09/01/2026)",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41512022/"
+        "name": "Sengstack et al., PNAS (2026); fontes complementares no resumo",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799168/"
       }
     },
     {
