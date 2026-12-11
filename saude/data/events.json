@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "events": [
     {
       "id": "2026-12-04-longevidade-enxertos-biologicos",
@@ -17,36 +17,6 @@
       }
     },
     {
-      "id": "2026-11-23-engenharia-extracorporea-orgaos",
-      "title": "Engenharia extracorpórea de órgãos: perfusão terapêutica, reparação e compatibilidade imunológica",
-      "published_at": "2026-11-23",
-      "topic": "organs",
-      "stage": "Síntese editorial · demonstração clínica de perfusão e modificação genética pré-clínica",
-      "summary": "Chen et al. (JASN, 23/11/2026) utilizaram perfusão normotérmica de rins de ratos para silenciar B2m e Ciita, reduzindo expressão de MHC I e II. Com imunossupressão temporária, 75% dos enxertos tiveram sobrevivência prolongada; em receptores previamente imunizados contra o vetor, 63%. A distribuição do vetor ficou restrita aos rins nos testes relatados. Clavien et al. (Nature Biotechnology, 2022, https://pubmed.ncbi.nlm.nih.gov/35641829/) transplantaram um fígado humano antes recusado após três dias de perfusão, com função normal em um ano de acompanhamento. Revisão sistemática de Raza et al. (09/06/2026, https://pubmed.ncbi.nlm.nih.gov/42282275/) incluiu 21 estudos de intervenções durante perfusão de rins, fígados e corações: 95% relataram melhora molecular, 38% melhora funcional e 19% validação pós-transplante. Foram investigadas intervenções mitocondriais, imunológicas e celulares.",
-      "limitations": "O estudo genético foi realizado em ratos e revalidado pelo resumo, sem confirmação do tamanho dos grupos e duração exata do seguimento. Não demonstra eliminação da imunossupressão nem segurança genômica e oncológica prolongada; a redução de MHC exige avaliação de vigilância imunológica. O caso hepático humano é uma demonstração individual, não rejuvenescimento integral. A revisão apresenta heterogeneidade e risco de viés; seus percentuais são proporções de estudos, não taxas de sucesso clínico.",
-      "barrier": "Escassez de órgãos, lesão de preservação, rejeição imunológica e janela limitada para reparação pré-transplante.",
-      "impact": "Favorável: a perfusão pode servir como plataforma de intervenção localizada antes da implantação. A integração de reparação metabólica, senólise, modificação genética e validação funcional constitui uma perspectiva tecnológica, ainda não demonstrada como sistema completo de rejuvenescimento ou substituição indefinida.",
-      "source": {
-        "name": "Chen et al., JASN (23/11/2026); síntese com Clavien e Raza",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43071457/"
-      }
-    },
-    {
-      "id": "2026-11-13-homeostase-cerebral-glinfatica",
-      "title": "Engenharia da homeostase cerebral: depuração glinfática, restauração linfática e preservação cognitiva",
-      "published_at": "2026-11-13",
-      "topic": "neuro",
-      "stage": "Síntese editorial · fisiologia humana e intervenções pré-clínicas",
-      "summary": "Bailes et al. (Nature Aging, 13/11/2026) compararam 31 adultos jovens (18–39 anos) e 41 idosos (60–84 anos) por EEG e fMRI durante o sono. O aumento da potência do sinal de fluxo liquórico do estado de vigília ao sono foi de 3,82 dB nos jovens e 1,15 dB nos idosos (p=0,002). Alterações neuronais e cerebrovasculares contribuíram para a redução. Kim et al. (Cell, 21/03/2025, https://pubmed.ncbi.nlm.nih.gov/40120575/) demonstraram em camundongos que a disfunção linfática meníngea altera a transmissão sináptica via micróglia e IL-6. Após quatro semanas de VEGF-C, animais idosos melhoraram em reconhecimento de objetos (11 tratados, 12 controles); o bloqueio da drenagem cervical anulou o benefício sináptico. Jin et al. (Nature, 04/06/2025, https://www.nature.com/articles/s41586-025-09052-5) observaram aumento de 2,81 vezes do marcador liquórico no linfonodo submandibular de camundongos idosos após estimulação mecânica controlada. Murdock et al. (Nature, 2024, https://doi.org/10.1038/s41586-024-07132-6) demonstraram em modelo murino de Alzheimer que estimulação multissensorial de 40 Hz favoreceu transporte glinfático e remoção de amiloide, efeito abolido ao inibir a função glinfática.",
-      "limitations": "O estudo humano não mediu diretamente eliminação de resíduos nem benefício cognitivo. Os estudos de intervenção são animais, com amostras pequenas e duração limitada; marcadores exógenos não equivalem à eliminação de proteínas endógenas. A estimulação mecânica não é tratamento validado para uso humano. A revisão de 2026 (https://pmc.ncbi.nlm.nih.gov/articles/PMC13643513/) registra evidência clínica ainda limitada e ausência de desfecho glinfático direto em ensaio de tACS, com melhora cognitiva imediata não sustentada aos três meses. Não há demonstração de prevenção de demência humana, recuperação de memória autobiográfica ou manutenção indefinida. A síntese não é revisão sistemática; intervenções adicionais não revalidadas foram excluídas.",
-      "barrier": "Deterioração da homeostase cerebral, transporte de resíduos, inflamação e disfunção sináptica durante o envelhecimento, ameaçando a continuidade funcional dos circuitos neuronais.",
-      "impact": "Favorável em nível mecanístico e pré-clínico: a reversibilidade parcial da disfunção linfática e sináptica sugere uma estratégia de manutenção dos circuitos existentes. A integração de monitoramento e intervenções neurovasculares, glinfáticas e linfáticas em malha fechada permanece hipotética. Não permite estimar probabilidade de imortalidade técnica.",
-      "source": {
-        "name": "Bailes et al., Nature Aging (13/11/2026); síntese com estudos primários de 2024–2025",
-        "url": "https://www.nature.com/articles/s43587-026-01270-4"
-      }
-    },
-    {
       "id": "2026-11-28-microbioma-regulacao-multiorganica",
       "title": "O microbioma como sistema de regulação multiorgânica: da disbiose ao rejuvenescimento sistêmico",
       "published_at": "2026-11-28",
@@ -59,6 +29,35 @@
       "source": {
         "name": "Zhang et al., Cellular and Molecular Life Sciences (2026), revisão da comunicação multiorgânica no envelhecimento; referências específicas no resumo",
         "url": "https://doi.org/10.1007/s00018-026-06129-w"
+      }
+    },
+    {
+      "id": "2026-11-25-mitodart-computacao-molecular",
+      "title": "Computação molecular por DNA combina intervenção mitocondrial seletiva e monitoramento da resposta celular",
+      "published_at": "2026-11-25",
+      "stage": "Evidência experimental pré-clínica",
+      "summary": "Yuan e colaboradores desenvolveram Mito-DART, sistema de montagem intracelular de DNA direcionado às mitocôndrias. Uma operação lógica AND responde à endonuclease APE1 e a microRNAs tumorais, desencadeando montagem de DNA, disfunção mitocondrial e respostas associadas à apoptose. O dispositivo também permite detectar a liberação de citocromo c em até uma hora após a intervenção mitocondrial.",
+      "barrier": "Combinar reconhecimento seletivo de células, intervenção molecular e leitura precoce da resposta.",
+      "impact": "Oferece um componente experimental para sistemas programáveis de vigilância e intervenção celular, potencialmente relevantes ao controle do câncer e à manutenção biológica.",
+      "limitations": "Avaliação baseada no resumo científico original. Não demonstra cura do câncer, eficácia clínica, controle autônomo em malha fechada ou segurança de longo prazo.",
+      "source": {
+        "name": "Yuan et al., Angewandte Chemie International Edition (2026)",
+        "url": "https://doi.org/10.1002/anie.9226602"
+      }
+    },
+    {
+      "id": "2026-11-23-engenharia-extracorporea-orgaos",
+      "title": "Engenharia extracorpórea de órgãos: perfusão terapêutica, reparação e compatibilidade imunológica",
+      "published_at": "2026-11-23",
+      "topic": "organs",
+      "stage": "Síntese editorial · demonstração clínica de perfusão e modificação genética pré-clínica",
+      "summary": "Chen et al. (JASN, 23/11/2026) utilizaram perfusão normotérmica de rins de ratos para silenciar B2m e Ciita, reduzindo expressão de MHC I e II. Com imunossupressão temporária, 75% dos enxertos tiveram sobrevivência prolongada; em receptores previamente imunizados contra o vetor, 63%. A distribuição do vetor ficou restrita aos rins nos testes relatados. Clavien et al. (Nature Biotechnology, 2022, https://pubmed.ncbi.nlm.nih.gov/35641829/) transplantaram um fígado humano antes recusado após três dias de perfusão, com função normal em um ano de acompanhamento. Revisão sistemática de Raza et al. (09/06/2026, https://pubmed.ncbi.nlm.nih.gov/42282275/) incluiu 21 estudos de intervenções durante perfusão de rins, fígados e corações: 95% relataram melhora molecular, 38% melhora funcional e 19% validação pós-transplante. Foram investigadas intervenções mitocondriais, imunológicas e celulares.",
+      "limitations": "O estudo genético foi realizado em ratos e revalidado pelo resumo, sem confirmação do tamanho dos grupos e duração exata do seguimento. Não demonstra eliminação da imunossupressão nem segurança genômica e oncológica prolongada; a redução de MHC exige avaliação de vigilância imunológica. O caso hepático humano é uma demonstração individual, não rejuvenescimento integral. A revisão apresenta heterogeneidade e risco de viés; seus percentuais são proporções de estudos, não taxas de sucesso clínico.",
+      "barrier": "Escassez de órgãos, lesão de preservação, rejeição imunológica e janela limitada para reparação pré-transplante.",
+      "impact": "Favorável: a perfusão pode servir como plataforma de intervenção localizada antes da implantação. A integração de reparação metabólica, senólise, modificação genética e validação funcional constitui uma perspectiva tecnológica, ainda não demonstrada como sistema completo de rejuvenescimento ou substituição indefinida.",
+      "source": {
+        "name": "Chen et al., JASN (23/11/2026); síntese com Clavien e Raza",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43071457/"
       }
     },
     {
@@ -92,6 +91,20 @@
       }
     },
     {
+      "id": "2026-11-20-atpnbot-recuperacao-bioenergetica",
+      "title": "Nanorrobôs biohíbridos produzem ATP intracelular e recuperam função cardíaca em camundongos",
+      "published_at": "2026-11-20",
+      "stage": "Evidência pré-clínica in vivo",
+      "summary": "Yue e colaboradores desenvolveram ATPNbots com ATP sintase bacteriana integrada a membranas lipídicas e ativação por luz infravermelha próxima. Em laboratório, a síntese de ATP persistiu por pelo menos 60 minutos, com taxa máxima de 0,57 µM/min. Em camundongos com cardiotoxicidade induzida por doxorrubicina, observaram melhora da função contrátil, sinal de acúmulo cardíaco 2,4 vezes superior ao controle passivo e área de fibrose de 5,85%.",
+      "barrier": "Suplementação energética localizada em células com disfunção mitocondrial.",
+      "impact": "Demonstra a possibilidade de complementar artificialmente o metabolismo energético de células existentes, componente potencial de futuras estratégias de manutenção intracelular.",
+      "limitations": "Modelo de lesão induzida, não de envelhecimento natural; avaliações cardíacas com três animais por grupo. Depende de iluminação externa. Segurança prolongada, eficácia humana e manutenção contínua não demonstradas.",
+      "source": {
+        "name": "Yue et al., Science Advances (2026)",
+        "url": "https://doi.org/10.1126/sciadv.aej7353"
+      }
+    },
+    {
       "id": "2026-11-18-bdnf-mrna-intranasal-cognicao",
       "title": "Terapia intranasal de mRNA-BDNF melhora cognição em camundongos idosos e em modelo de Alzheimer",
       "published_at": "2026-11-18",
@@ -104,6 +117,21 @@
       "source": {
         "name": "Bergamasco et al., Advanced Science (artigo original, 18/11/2026)",
         "url": "https://doi.org/10.1002/advs.78225"
+      }
+    },
+    {
+      "id": "2026-11-13-homeostase-cerebral-glinfatica",
+      "title": "Engenharia da homeostase cerebral: depuração glinfática, restauração linfática e preservação cognitiva",
+      "published_at": "2026-11-13",
+      "topic": "neuro",
+      "stage": "Síntese editorial · fisiologia humana e intervenções pré-clínicas",
+      "summary": "Bailes et al. (Nature Aging, 13/11/2026) compararam 31 adultos jovens (18–39 anos) e 41 idosos (60–84 anos) por EEG e fMRI durante o sono. O aumento da potência do sinal de fluxo liquórico do estado de vigília ao sono foi de 3,82 dB nos jovens e 1,15 dB nos idosos (p=0,002). Alterações neuronais e cerebrovasculares contribuíram para a redução. Kim et al. (Cell, 21/03/2025, https://pubmed.ncbi.nlm.nih.gov/40120575/) demonstraram em camundongos que a disfunção linfática meníngea altera a transmissão sináptica via micróglia e IL-6. Após quatro semanas de VEGF-C, animais idosos melhoraram em reconhecimento de objetos (11 tratados, 12 controles); o bloqueio da drenagem cervical anulou o benefício sináptico. Jin et al. (Nature, 04/06/2025, https://www.nature.com/articles/s41586-025-09052-5) observaram aumento de 2,81 vezes do marcador liquórico no linfonodo submandibular de camundongos idosos após estimulação mecânica controlada. Murdock et al. (Nature, 2024, https://doi.org/10.1038/s41586-024-07132-6) demonstraram em modelo murino de Alzheimer que estimulação multissensorial de 40 Hz favoreceu transporte glinfático e remoção de amiloide, efeito abolido ao inibir a função glinfática.",
+      "limitations": "O estudo humano não mediu diretamente eliminação de resíduos nem benefício cognitivo. Os estudos de intervenção são animais, com amostras pequenas e duração limitada; marcadores exógenos não equivalem à eliminação de proteínas endógenas. A estimulação mecânica não é tratamento validado para uso humano. A revisão de 2026 (https://pmc.ncbi.nlm.nih.gov/articles/PMC13643513/) registra evidência clínica ainda limitada e ausência de desfecho glinfático direto em ensaio de tACS, com melhora cognitiva imediata não sustentada aos três meses. Não há demonstração de prevenção de demência humana, recuperação de memória autobiográfica ou manutenção indefinida. A síntese não é revisão sistemática; intervenções adicionais não revalidadas foram excluídas.",
+      "barrier": "Deterioração da homeostase cerebral, transporte de resíduos, inflamação e disfunção sináptica durante o envelhecimento, ameaçando a continuidade funcional dos circuitos neuronais.",
+      "impact": "Favorável em nível mecanístico e pré-clínico: a reversibilidade parcial da disfunção linfática e sináptica sugere uma estratégia de manutenção dos circuitos existentes. A integração de monitoramento e intervenções neurovasculares, glinfáticas e linfáticas em malha fechada permanece hipotética. Não permite estimar probabilidade de imortalidade técnica.",
+      "source": {
+        "name": "Bailes et al., Nature Aging (13/11/2026); síntese com estudos primários de 2024–2025",
+        "url": "https://www.nature.com/articles/s43587-026-01270-4"
       }
     },
     {
@@ -224,6 +252,21 @@
       "source": {
         "name": "Vicidomini et al., Nature Neuroscience (artigo original; correção em 18/11/2026)",
         "url": "https://doi.org/10.1038/s41593-026-02465-z"
+      }
+    },
+    {
+      "id": "2026-10-14-srsf1-rejuvenescimento",
+      "title": "SRSF1: rejuvenescimento transcriptômico e extensão de vida em camundongos",
+      "published_at": "2026-10-14",
+      "topic": "epigenetics",
+      "stage": "Pré-clínico · artigo revisado por pares",
+      "summary": "Plesa et al. identificaram SRSF1, regulador do processamento de RNA, mediante triagem computacional e experimental de fibroblastos humanos. A indução produziu assinaturas transcriptômicas juvenis sem perda observada da identidade dos fibroblastos. Em camundongos idosos, a expressão induzível reduziu a progressão da fragilidade em 44% e associou-se a aumento de 14% na mediana de vida (9–10 animais por grupo). A administração de mRNA reduziu atividade de beta-galactosidase associada à senescência, mas não melhorou significativamente a atividade proteassômica. Dados públicos: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325735 .",
+      "limitations": "Amostra animal pequena, ausência de confirmação independente nesta pesquisa e segurança oncológica prolongada não estabelecida. SRSF1 tem funções dependentes do contexto e potencial oncogênico. Alterações de relógios transcriptômicos não equivalem a anos de vida recuperados. Não há eficácia clínica humana demonstrada nem evidência de preservação da memória.",
+      "barrier": "Desregulação do processamento de RNA, fragilidade e dificuldade de dissociar rejuvenescimento de perda da especialização celular.",
+      "impact": "Favorável em nível pré-clínico: amplia os alvos de manutenção regulatória além dos fatores de Yamanaka.",
+      "source": {
+        "name": "Plesa et al., Nature Aging (14/10/2026)",
+        "url": "https://www.nature.com/articles/s43587-026-01234-8"
       }
     },
     {
@@ -497,6 +540,20 @@
       }
     },
     {
+      "id": "2026-02-25-motor-molecular-rna",
+      "title": "Motor molecular programável alimentado por RNA realiza ciclos mecânicos autônomos",
+      "published_at": "2026-02-25",
+      "stage": "Engenharia molecular experimental in vitro",
+      "summary": "Wang e colaboradores construíram um atuador de origami de DNA que movimenta uma partícula de 500 nm. A hibridização com RNA promove a mudança conformacional e a RNase H permite reiniciar o ciclo. Em condições otimizadas, observaram ciclos de aproximadamente 10 segundos; a seleção por sequência permite endereçar diferentes atuadores.",
+      "barrier": "Conversão controlada de energia química em trabalho mecânico e atuação molecular seletiva.",
+      "impact": "Estabelece um componente experimental para futuras máquinas de manutenção intracelular programável, sem demonstrar reparação biológica ou extensão da vida.",
+      "limitations": "Sistema ancorado em substrato experimental, dependente de reagentes disponíveis; não demonstrado dentro de células vivas. Durabilidade, integração e segurança biológica permanecem em aberto.",
+      "source": {
+        "name": "Wang et al., Nature Communications (2026)",
+        "url": "https://doi.org/10.1038/s41467-026-69521-x"
+      }
+    },
+    {
       "id": "2026-02-13-bci-neurofeedback-avc-cronico",
       "title": "Neurofeedback em malha fechada recruta circuitos cerebrais preservados após AVC crônico",
       "published_at": "2026-02-13",
@@ -527,6 +584,21 @@
       }
     },
     {
+      "id": "2026-01-09-rejuvenescimento-regulatorio-seletivo",
+      "title": "Engenharia do rejuvenescimento regulatório seletivo: identificação de alvos individuais",
+      "published_at": "2026-01-09",
+      "topic": "epigenetics",
+      "stage": "Síntese editorial · pesquisa pré-clínica",
+      "summary": "Sengstack et al. (PNAS, 2026) investigaram intervenções em reguladores transcricionais individuais para rejuvenescimento celular e tecidual. A abordagem representa uma alternativa experimental à reprogramação por conjuntos de fatores de pluripotência. Em conjunto com pesquisas de reprogramação parcial, oferece uma direção para identificar intervenções específicas por tecido e função.",
+      "limitations": "A referência e o título do artigo foram confirmados no PubMed, mas o texto integral e os resultados quantitativos não foram revalidados nesta rodada. Não se afirma eficácia clínica, segurança oncológica ou extensão de vida. Reprogramação química e edição epigenética de precisão são linhas complementares que exigem verificação própria antes de inclusão de resultados específicos.",
+      "barrier": "Dificuldade de restaurar programas celulares de maneira seletiva sem desdiferenciação ou efeitos sistêmicos indesejados.",
+      "impact": "Direção promissora de engenharia da informação biológica; a manutenção coordenada de múltiplas camadas regulatórias permanece hipotética.",
+      "source": {
+        "name": "Sengstack et al., PNAS (09/01/2026)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41512022/"
+      }
+    },
+    {
       "id": "2025-07-17-microbiota-programavel",
       "title": "Colonização intestinal humana com bactérias geneticamente modificadas",
       "published_at": "2025-07-17",
@@ -542,45 +614,18 @@
       }
     },
     {
-      "id": "2026-02-25-motor-molecular-rna",
-      "title": "Motor molecular programável alimentado por RNA realiza ciclos mecânicos autônomos",
-      "published_at": "2026-02-25",
-      "stage": "Engenharia molecular experimental in vitro",
-      "summary": "Wang e colaboradores construíram um atuador de origami de DNA que movimenta uma partícula de 500 nm. A hibridização com RNA promove a mudança conformacional e a RNase H permite reiniciar o ciclo. Em condições otimizadas, observaram ciclos de aproximadamente 10 segundos; a seleção por sequência permite endereçar diferentes atuadores.",
-      "barrier": "Conversão controlada de energia química em trabalho mecânico e atuação molecular seletiva.",
-      "impact": "Estabelece um componente experimental para futuras máquinas de manutenção intracelular programável, sem demonstrar reparação biológica ou extensão da vida.",
-      "limitations": "Sistema ancorado em substrato experimental, dependente de reagentes disponíveis; não demonstrado dentro de células vivas. Durabilidade, integração e segurança biológica permanecem em aberto.",
+      "id": "2023-01-12-teoria-informacao-epigenetica",
+      "title": "Teoria da informação epigenética do envelhecimento: causalidade e reversibilidade",
+      "published_at": "2023-01-12",
+      "topic": "epigenetics",
+      "stage": "Síntese editorial · evidência experimental em animais",
+      "summary": "Yang et al. (Cell, 2023) utilizaram o modelo ICE para induzir quebras de DNA e estudar as consequências da reparação sobre a cromatina. Os animais apresentaram alterações fisiológicas, cognitivas e moleculares associadas ao envelhecimento. A reprogramação com OCT4, SOX2 e KLF4 reverteu parte das alterações epigenéticas. O trabalho sustenta a hipótese de que a perda de organização epigenética pode contribuir causalmente para o envelhecimento.",
+      "limitations": "O modelo experimental não demonstra que a perda epigenética seja a causa exclusiva do envelhecimento natural. Reversão de marcadores não equivale à recuperação integral de funções, memória ou longevidade. A publicação possui errata de 2024 (https://pubmed.ncbi.nlm.nih.gov/38428398/), cujo conteúdo integral não foi conferido nesta rodada. Não há demonstração de rejuvenescimento sistêmico humano seguro ou repetição indefinida.",
+      "barrier": "Deterioração dos programas regulatórios que sustentam a identidade e função celular.",
+      "impact": "Favorável como fundamento mecanístico para investigar manutenção epigenética periódica, sem comprovar a tese de imortalidade técnica.",
       "source": {
-        "name": "Wang et al., Nature Communications (2026)",
-        "url": "https://doi.org/10.1038/s41467-026-69521-x"
-      }
-    },
-    {
-      "id": "2026-11-20-atpnbot-recuperacao-bioenergetica",
-      "title": "Nanorrobôs biohíbridos produzem ATP intracelular e recuperam função cardíaca em camundongos",
-      "published_at": "2026-11-20",
-      "stage": "Evidência pré-clínica in vivo",
-      "summary": "Yue e colaboradores desenvolveram ATPNbots com ATP sintase bacteriana integrada a membranas lipídicas e ativação por luz infravermelha próxima. Em laboratório, a síntese de ATP persistiu por pelo menos 60 minutos, com taxa máxima de 0,57 µM/min. Em camundongos com cardiotoxicidade induzida por doxorrubicina, observaram melhora da função contrátil, sinal de acúmulo cardíaco 2,4 vezes superior ao controle passivo e área de fibrose de 5,85%.",
-      "barrier": "Suplementação energética localizada em células com disfunção mitocondrial.",
-      "impact": "Demonstra a possibilidade de complementar artificialmente o metabolismo energético de células existentes, componente potencial de futuras estratégias de manutenção intracelular.",
-      "limitations": "Modelo de lesão induzida, não de envelhecimento natural; avaliações cardíacas com três animais por grupo. Depende de iluminação externa. Segurança prolongada, eficácia humana e manutenção contínua não demonstradas.",
-      "source": {
-        "name": "Yue et al., Science Advances (2026)",
-        "url": "https://doi.org/10.1126/sciadv.aej7353"
-      }
-    },
-    {
-      "id": "2026-11-25-mitodart-computacao-molecular",
-      "title": "Computação molecular por DNA combina intervenção mitocondrial seletiva e monitoramento da resposta celular",
-      "published_at": "2026-11-25",
-      "stage": "Evidência experimental pré-clínica",
-      "summary": "Yuan e colaboradores desenvolveram Mito-DART, sistema de montagem intracelular de DNA direcionado às mitocôndrias. Uma operação lógica AND responde à endonuclease APE1 e a microRNAs tumorais, desencadeando montagem de DNA, disfunção mitocondrial e respostas associadas à apoptose. O dispositivo também permite detectar a liberação de citocromo c em até uma hora após a intervenção mitocondrial.",
-      "barrier": "Combinar reconhecimento seletivo de células, intervenção molecular e leitura precoce da resposta.",
-      "impact": "Oferece um componente experimental para sistemas programáveis de vigilância e intervenção celular, potencialmente relevantes ao controle do câncer e à manutenção biológica.",
-      "limitations": "Avaliação baseada no resumo científico original. Não demonstra cura do câncer, eficácia clínica, controle autônomo em malha fechada ou segurança de longo prazo.",
-      "source": {
-        "name": "Yuan et al., Angewandte Chemie International Edition (2026)",
-        "url": "https://doi.org/10.1002/anie.9226602"
+        "name": "Yang et al., Cell (2023)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36638792/"
       }
     }
   ]
