@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "events": [
+    {
+      "id": "2025-08-22-retrosox-retroklf",
+      "title": "IA projeta fatores de reprogramação celular com atividade ampliada",
+      "published_at": "2025-08-22",
+      "topic": "epigenetics",
+      "stage": "Prova de conceito in vitro · divulgação institucional",
+      "summary": "OpenAI e Retro Biosciences relataram que o GPT-4b micro gerou variantes de SOX2 e KLF4 que, combinadas com outros fatores de Yamanaka, elevaram em mais de 50 vezes a expressão de marcadores de reprogramação em relação aos controles naturais. Foram relatadas pluripotência, estabilidade genômica das linhagens derivadas e redução do sinal de γ-H2AX após estresse genotóxico.",
+      "limitations": "O aumento de marcadores não equivale a rejuvenescimento de mesma magnitude. O sinal de γ-H2AX não comprova reparação integral do genoma. Não há demonstração clínica ou de extensão de vida; a fonte é institucional e Sam Altman é investidor da Retro.",
+      "barrier": "Baixa eficiência da reprogramação e dificuldade de controlar identidade celular e segurança.",
+      "impact": "Favorável como prova de conceito de engenharia proteica. A administração direta e repetida de fatores como proteínas é uma linha de pesquisa anunciada pela Retro (https://www.retro.bio/science), não uma terapia validada.",
+      "source": {
+        "name": "OpenAI e Retro Biosciences, 22/08/2025",
+        "url": "https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences/"
+      }
+    },
+    {
+      "id": "2026-07-17-retro-hsc-rejuvenescimento",
+      "title": "Células-tronco hematopoéticas derivadas de iPSCs mantêm características epigenéticas jovens após transplantes",
+      "published_at": "2026-07-17",
+      "topic": "regeneration",
+      "stage": "Pré-clínico · preprint",
+      "summary": "Jain et al. produziram células-tronco hematopoéticas humanas a partir de iPSCs de doadores adultos. A idade estimada por metilação do DNA permaneceu abaixo de sete anos durante diferenciação e transplantes seriados em camundongos; características epigenéticas jovens também persistiram em descendentes celulares.",
+      "limitations": "Preprint sem revisão por pares confirmada; todos os autores declararam vínculo empregatício e participação acionária na Retro Biosciences. Relógios epigenéticos não medem integralmente a função biológica. Não demonstra rejuvenescimento sistêmico humano nem uso de RetroSOX ou RetroKLF.",
+      "barrier": "Envelhecimento hematopoético e manutenção duradoura da função de enxertos celulares.",
+      "impact": "Favorável em nível pré-clínico para reposição de células sanguíneas com características jovens persistentes; não demonstra manutenção indefinida.",
+      "source": {
+        "name": "Jain et al., bioRxiv, 17/07/2026",
+        "url": "https://doi.org/10.64898/2026.07.15.732710"
+      }
+    },
     {
       "id": "2026-12-04-longevidade-enxertos-biologicos",
       "title": "Engenharia da longevidade dos enxertos biológicos: senólise e manutenção funcional",
