@@ -687,6 +687,36 @@
         "name": "Yang et al., Cell (2023)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36638792/"
       }
+    },
+    {
+      "id": "2026-11-03-regeneracao-capilar-nicho",
+      "title": "Regeneração capilar: reativação e reparação do nicho folicular",
+      "published_at": "2026-11-03",
+      "topic": "regeneration",
+      "stage": "Pré-clínico · síntese de artigos primários",
+      "summary": "Liu et al. desenvolveram Detangle, dispositivo bioeletrônico que combina estimulação elétrica, administração de plasmídeo VEGFA e siRNA contra SRD5A2. Em camundongos jovens com alopecia induzida por testosterona, a recuperação capilar aproximou-se de 100% em um mês, contra cerca de 70% com minoxidil tópico; a internalização molecular aumentou até 3,4 vezes. Estudo complementar sobre SEMA3C analisou dados de 27 doadores e demonstrou crescimento de folículos humanos cultivados durante seis dias, inclusive sob exposição à testosterona (https://doi.org/10.3389/fmed.2026.2023760). Zhong et al. investigaram microagulhas criogênicas contendo células-tronco foliculares, com viabilidade celular de 91,08 ± 7,96% e crescimento capilar em camundongos depilados (https://doi.org/10.1016/j.mtbio.2026.103881).",
+      "limitations": "Resultados animais não equivalem à recuperação de cabelos em pacientes com calvície crônica. SEMA3C foi avaliada ex vivo, em folículos humanos de região não calva. Não há comprovação de eficácia clínica dessas intervenções, segurança prolongada ou extensão de vida. Terapias senolíticas e ensaios clínicos complementares não foram incluídos por falta de revalidação direta nesta rodada.",
+      "barrier": "Perda de atividade regenerativa e deterioração do nicho folicular.",
+      "impact": "Relevante diretamente para recuperação da aparência e qualidade de vida, e indiretamente como modelo de manutenção regenerativa de tecidos adultos.",
+      "source": {
+        "name": "Liu et al., Nature Communications (2026)",
+        "url": "https://www.nature.com/articles/s41467-026-79122-3"
+      }
+    },
+    {
+      "id": "2026-07-09-reconstrucao-capilar-organoides",
+      "title": "Reconstrução capilar: fabricação e implantação de novos folículos",
+      "published_at": "2026-07-09",
+      "topic": "regeneration",
+      "stage": "Pré-clínico · síntese de artigos primários",
+      "summary": "Xiao et al. desenvolveram microagulhas criopreservadas biodegradáveis contendo organoides foliculares, com canais para nutrição e emergência dos fios. Em camundongos imunodeficientes, obtiveram unidades foliculares organizadas com controle de direção e espaçamento. Wang et al. relataram emergência de fios através da pele em aproximadamente 15 dias, com sucesso experimental superior a 86% (https://doi.org/10.1016/j.mtbio.2026.102997). Cao et al. demonstraram produção microfluídica de organoides e formação de folículos maduros após implantação animal (https://doi.org/10.1002/advs.75961). A revisão de Ahmed e Shafiee contextualiza organoides, bioimpressão e plataformas hair-on-a-chip (https://doi.org/10.1039/d6lc00095a).",
+      "limitations": "A taxa de emergência de fios não representa sucesso clínico humano. Não foi estabelecida reconstrução capilar humana em larga escala, segurança oncológica, integração vascular e neural duradoura ou manutenção de múltiplos ciclos capilares. A criopreservação de organoides não demonstra criopreservação reversível de organismos.",
+      "barrier": "Perda definitiva de estruturas foliculares e limitação da disponibilidade de folículos doadores.",
+      "impact": "Favorável como demonstração pré-clínica de reconstrução de miniórgãos e integração de biofabricação, criopreservação e implantação. A recuperação capilar tem valor próprio mesmo sem efeito demonstrado sobre longevidade.",
+      "source": {
+        "name": "Xiao et al., Bioactive Materials (2026)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42472089/"
+      }
     }
   ]
 }
