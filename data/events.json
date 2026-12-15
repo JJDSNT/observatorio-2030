@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "events": [
+    {
+      "id": "evt-2026-12-04-infinitesimal-computing",
+      "date": "2026-12-15",
+      "event_date": "2026-12-04",
+      "published_at": "2026-12-15",
+      "recorded_at": "2026-12-15",
+      "updated_at": "2026-12-15",
+      "topic": "micro-nanorobotics",
+      "status": "under_review",
+      "title": "Computação infinitesimal: rumo a sistemas distribuídos de robôs microscópicos",
+      "summary": "O programa NSF Mikros propõe integrar microeletrônica de ultrabaixo consumo, microrrobótica, linguagens e programação coletiva. Trabalhos experimentais de 2022, 2024 e 2025 investigam controle digital embarcado, coordenação local e robôs microscópicos reprogramáveis. O novo programa busca integrar essas capacidades sob restrições severas de energia, memória e comunicação.",
+      "impact": "Fortalece a plausibilidade de sistemas microrrobóticos distribuídos até 2030, sem demonstrar uma plataforma integrada, inteligência coletiva generalista ou aplicação clínica. Acompanhar tolerância a falhas, energia integral, fabricação, segurança e validação independente.",
+      "timeline": [
+        "2026 — Fundamentação experimental e programa de pesquisa",
+        "2027–2030 — Acompanhar integração, programação coletiva e validação funcional, sem datas garantidas"
+      ],
+      "maturity": "Protótipos experimentais anteriores; programa integrado em pesquisa e desenvolvimento; reprodução independente da plataforma não estabelecida.",
+      "source": {
+        "name": "Science Robotics — Microscopic robots with onboard digital control (2022)",
+        "url": "https://doi.org/10.1126/scirobotics.abq2296"
+      },
+      "related_sources": [
+        {
+          "name": "Science Robotics — coordenação de micromáquinas (2024)",
+          "url": "https://doi.org/10.1126/scirobotics.adn8067"
+        },
+        {
+          "name": "Science Robotics — microrrobôs programáveis (2025)",
+          "url": "https://doi.org/10.1126/scirobotics.adu8009"
+        },
+        {
+          "name": "Inovação Tecnológica — Computação infinitesimal (14 dez 2026)",
+          "url": "https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=computacao-infinitesimal&id=010150261214"
+        }
+      ]
+    },
     {
       "id": "evt-2026-10-09-artificial-life-neural-evolution",
       "date": "2026-12-10",
