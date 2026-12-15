@@ -1,34 +1,19 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "events": [
     {
-      "id": "2025-08-22-retrosox-retroklf",
-      "title": "IA projeta fatores de reprogramação celular com atividade ampliada",
-      "published_at": "2025-08-22",
-      "topic": "epigenetics",
-      "stage": "Prova de conceito in vitro · divulgação institucional",
-      "summary": "OpenAI e Retro Biosciences relataram que o GPT-4b micro gerou variantes de SOX2 e KLF4 que, combinadas com outros fatores de Yamanaka, elevaram em mais de 50 vezes a expressão de marcadores de reprogramação em relação aos controles naturais. Foram relatadas pluripotência, estabilidade genômica das linhagens derivadas e redução do sinal de γ-H2AX após estresse genotóxico.",
-      "limitations": "O aumento de marcadores não equivale a rejuvenescimento de mesma magnitude. O sinal de γ-H2AX não comprova reparação integral do genoma. Não há demonstração clínica ou de extensão de vida; a fonte é institucional e Sam Altman é investidor da Retro.",
-      "barrier": "Baixa eficiência da reprogramação e dificuldade de controlar identidade celular e segurança.",
-      "impact": "Favorável como prova de conceito de engenharia proteica. A administração direta e repetida de fatores como proteínas é uma linha de pesquisa anunciada pela Retro (https://www.retro.bio/science), não uma terapia validada.",
+      "id": "2026-12-14-microbioma-informacao-cerebral",
+      "title": "Metabólitos do microbioma e regulação da informação biológica cerebral",
+      "published_at": "2026-12-14",
+      "topic": "microbiome",
+      "stage": "Pré-clínico · artigo revisado por pares",
+      "summary": "Chakraborty et al. selecionaram 30 metabólitos associados à idade e à microbiota usando dados humanos e triagem celular. Em exposição aguda de camundongos adultos, TMAO alterou a expressão de 2.305 genes e 44 eventos de splicing após filtragem conservadora. GDCA alterou 179 genes e reduziu a acessibilidade de 203 das 207 regiões diferencialmente acessíveis. GDCA reduziu a locomoção em machos, mas não em fêmeas.",
+      "limitations": "Exposição aguda, análise molecular de tecido cerebral em conjunto e poder estatístico limitado. Associação humana não estabelece causalidade clínica. Não demonstrou declínio cognitivo crônico, reversão terapêutica ou longevidade. A participação do receptor de andrógenos permanece hipotética; efeitos dos metabólitos dependem do contexto.",
+      "barrier": "Influência do ambiente metabólico sistêmico sobre a regulação celular cerebral.",
+      "impact": "Identifica mecanismos moleculares relevantes para investigar manutenção epigenética e transcriptômica; a integração com terapias de rejuvenescimento permanece hipotética.",
       "source": {
-        "name": "OpenAI e Retro Biosciences, 22/08/2025",
-        "url": "https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences/"
-      }
-    },
-    {
-      "id": "2026-07-17-retro-hsc-rejuvenescimento",
-      "title": "Células-tronco hematopoéticas derivadas de iPSCs mantêm características epigenéticas jovens após transplantes",
-      "published_at": "2026-07-17",
-      "topic": "regeneration",
-      "stage": "Pré-clínico · preprint",
-      "summary": "Jain et al. produziram células-tronco hematopoéticas humanas a partir de iPSCs de doadores adultos. A idade estimada por metilação do DNA permaneceu abaixo de sete anos durante diferenciação e transplantes seriados em camundongos; características epigenéticas jovens também persistiram em descendentes celulares.",
-      "limitations": "Preprint sem revisão por pares confirmada; todos os autores declararam vínculo empregatício e participação acionária na Retro Biosciences. Relógios epigenéticos não medem integralmente a função biológica. Não demonstra rejuvenescimento sistêmico humano nem uso de RetroSOX ou RetroKLF.",
-      "barrier": "Envelhecimento hematopoético e manutenção duradoura da função de enxertos celulares.",
-      "impact": "Favorável em nível pré-clínico para reposição de células sanguíneas com características jovens persistentes; não demonstra manutenção indefinida.",
-      "source": {
-        "name": "Jain et al., bioRxiv, 17/07/2026",
-        "url": "https://doi.org/10.64898/2026.07.15.732710"
+        "name": "Chakraborty et al., Nature Microbiology (2026)",
+        "url": "https://doi.org/10.1038/s41564-026-02532-y"
       }
     },
     {
@@ -420,6 +405,21 @@
       }
     },
     {
+      "id": "2026-07-17-retro-hsc-rejuvenescimento",
+      "title": "Células-tronco hematopoéticas derivadas de iPSCs mantêm características epigenéticas jovens após transplantes",
+      "published_at": "2026-07-17",
+      "topic": "regeneration",
+      "stage": "Pré-clínico · preprint",
+      "summary": "Jain et al. produziram células-tronco hematopoéticas humanas a partir de iPSCs de doadores adultos. A idade estimada por metilação do DNA permaneceu abaixo de sete anos durante diferenciação e transplantes seriados em camundongos; características epigenéticas jovens também persistiram em descendentes celulares.",
+      "limitations": "Preprint sem revisão por pares confirmada; todos os autores declararam vínculo empregatício e participação acionária na Retro Biosciences. Relógios epigenéticos não medem integralmente a função biológica. Não demonstra rejuvenescimento sistêmico humano nem uso de RetroSOX ou RetroKLF.",
+      "barrier": "Envelhecimento hematopoético e manutenção duradoura da função de enxertos celulares.",
+      "impact": "Favorável em nível pré-clínico para reposição de células sanguíneas com características jovens persistentes; não demonstra manutenção indefinida.",
+      "source": {
+        "name": "Jain et al., bioRxiv, 17/07/2026",
+        "url": "https://doi.org/10.64898/2026.07.15.732710"
+      }
+    },
+    {
       "id": "2026-07-16-chandrasekaran-neuroprotese-tetraplegia",
       "title": "Neuroprótese bidirecional permite preensão com a própria mão em um caso de tetraplegia",
       "published_at": "2026-07-16",
@@ -570,6 +570,21 @@
       }
     },
     {
+      "id": "2026-03-11-microbioma-vago-memoria",
+      "title": "Engenharia do eixo microbioma–nervo vago e recuperação cognitiva em camundongos idosos",
+      "published_at": "2026-03-11",
+      "topic": "microbiome",
+      "stage": "Pré-clínico · artigo revisado por pares",
+      "summary": "Cox et al. demonstraram que alterações da microbiota de camundongos idosos podem transmitir déficits de aprendizagem a jovens. Uma coorte longitudinal de 15 machos orientou a identificação de Parabacteroides goldsteinii. Ácidos graxos de cadeia média ativaram GPR84 em células mieloides periféricas, comprometendo a sinalização vagal e a resposta hipocampal. Intervenções sobre GPR84, citocinas e atividade sensorial recuperaram desempenho em testes de memória. O fago φPDS1 reduziu metabólitos intestinais e melhorou desempenho sem reduzir a abundância de P. goldsteinii.",
+      "limitations": "Não demonstra recuperação de memórias antigas, prevenção de demência humana ou durabilidade indefinida. O circuito polissináptico e o mecanismo do fago permanecem incompletamente esclarecidos. Não constitui recomendação de antibióticos, fagos ou neuroestimulação em humanos.",
+      "barrier": "Deterioração da comunicação intestino–cérebro e da capacidade de formar memórias.",
+      "impact": "Favorável em animais: identifica alvos periféricos potencialmente reversíveis para preservar a função de circuitos existentes.",
+      "source": {
+        "name": "Cox et al., Nature 652, 442–450 (2026)",
+        "url": "https://doi.org/10.1038/s41586-026-10191-6"
+      }
+    },
+    {
       "id": "2026-02-25-motor-molecular-rna",
       "title": "Motor molecular programável alimentado por RNA realiza ciclos mecânicos autônomos",
       "published_at": "2026-02-25",
@@ -626,6 +641,21 @@
       "source": {
         "name": "Sengstack et al., PNAS (2026); fontes complementares no resumo",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799168/"
+      }
+    },
+    {
+      "id": "2025-08-22-retrosox-retroklf",
+      "title": "IA projeta fatores de reprogramação celular com atividade ampliada",
+      "published_at": "2025-08-22",
+      "topic": "epigenetics",
+      "stage": "Prova de conceito in vitro · divulgação institucional",
+      "summary": "OpenAI e Retro Biosciences relataram que o GPT-4b micro gerou variantes de SOX2 e KLF4 que, combinadas com outros fatores de Yamanaka, elevaram em mais de 50 vezes a expressão de marcadores de reprogramação em relação aos controles naturais. Foram relatadas pluripotência, estabilidade genômica das linhagens derivadas e redução do sinal de γ-H2AX após estresse genotóxico.",
+      "limitations": "O aumento de marcadores não equivale a rejuvenescimento de mesma magnitude. O sinal de γ-H2AX não comprova reparação integral do genoma. Não há demonstração clínica ou de extensão de vida; a fonte é institucional e Sam Altman é investidor da Retro.",
+      "barrier": "Baixa eficiência da reprogramação e dificuldade de controlar identidade celular e segurança.",
+      "impact": "Favorável como prova de conceito de engenharia proteica. A administração direta e repetida de fatores como proteínas é uma linha de pesquisa anunciada pela Retro (https://www.retro.bio/science), não uma terapia validada.",
+      "source": {
+        "name": "OpenAI e Retro Biosciences, 22/08/2025",
+        "url": "https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences/"
       }
     },
     {
