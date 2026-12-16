@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "events": [
+    {
+      "id": "evt-2026-12-15-biomimetic-biohybrid-actuation",
+      "date": "2026-12-16",
+      "event_date": "2026-12-15",
+      "published_at": "2026-12-16",
+      "recorded_at": "2026-12-16",
+      "updated_at": "2026-12-16",
+      "topic": "robotics",
+      "status": "confirms",
+      "title": "Além dos motores: a diversificação dos sistemas de atuação física na robótica de próxima geração",
+      "summary": "Pesquisas de 2026 apontam trajetórias complementares de atuação biomimética: fibras eletrofluídicas com bombeamento integrado (MIT), músculos sintéticos CoilLCE com sensoriamento térmico e controle em malha fechada (Penn), otimização computacional de tecidos musculares (ETH Zürich), fortalecimento de músculos cultivados (Universidade de Tóquio) e modularidade de atuadores vivos (Carnegie Mellon). Complementa o registro de 2/12 sobre controle fisiológico de músculos vivos da Northwestern, sem contabilizá-lo como novo resultado.",
+      "impact": "Reforça a diversificação de atuadores e a possibilidade de arquiteturas híbridas especializadas. Não demonstra substituição generalizada de motores, autonomia metabólica prolongada ou viabilidade industrial. Acompanhar força, potência, velocidade, eficiência integral, fadiga, dissipação, manutenção, fabricação, sustentação metabólica e reprodução independente.",
+      "timeline": [
+        "2026 — Evidências experimentais complementares de integração, controle, projeto, força e modularidade",
+        "2027–2030 — Acompanhar durabilidade, integração funcional e aplicações especializadas, sem datas garantidas"
+      ],
+      "maturity": "Protótipos e estudos experimentais; integração em plataforma única, reprodução independente e escala industrial não estabelecidas.",
+      "source": {
+        "name": "Advanced Functional Materials — CoilLCE",
+        "url": "https://doi.org/10.1002/adfm.78054"
+      },
+      "related_sources": [
+        {
+          "name": "MIT — fibras musculares eletrofluídicas",
+          "url": "https://news.mit.edu/2026/new-type-electrically-driven-artificial-muscle-fiber-0409"
+        },
+        {
+          "name": "ETH Zürich — otimização de músculos vivos",
+          "url": "https://www.nature.com/articles/s41467-026-77655-1"
+        },
+        {
+          "name": "Science Advances — Universidade de Tóquio",
+          "url": "https://doi.org/10.1126/sciadv.aei9288"
+        },
+        {
+          "name": "Carnegie Mellon — músculos vivos modulares",
+          "url": "https://engineering.cmu.edu/news-events/news/2026/12/15-growing-living-muscle.html"
+        },
+        {
+          "name": "Northwestern — evidência anteriormente registrada",
+          "url": "https://doi.org/10.1016/j.matt.2026.103127"
+        }
+      ]
+    },
     {
       "id": "evt-2026-12-04-infinitesimal-computing",
       "date": "2026-12-15",
