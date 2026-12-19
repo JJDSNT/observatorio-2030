@@ -2,6 +2,21 @@
   "updated": "2026-12-19",
   "events": [
     {
+      "id": "2026-12-19-homeostase-energetica-neuronal",
+      "title": "Engenharia da homeostase energética neuronal: reparação, renovação e suplementação mitocondrial seletiva",
+      "published_at": "2026-12-19",
+      "topic": "neuro",
+      "stage": "Síntese conceitual · evidência pré-clínica",
+      "summary": "Um estudo de 2024 na Nature Communications descreveu organelas artificiais derivadas de células-tronco neurais humanas, com diâmetro de aproximadamente 100–120 nm e atividade dos cinco complexos da fosforilação oxidativa. Em células HT22, a suplementação aumentou a produção de ATP e, sob inibição mitocondrial por rotenona, aumentou o consumo de oxigênio e a síntese de ATP. Em neurônios humanos cultivados, reduziu lesões oxidativas e apoptose. O trabalho fundamenta uma arquitetura conceitual de quatro modalidades: reparação, renovação endógena, substituição e suplementação energética. Complementa a publicação do acervo sobre ATPNbots em cardiomiócitos (https://doi.org/10.1126/sciadv.aej7353).",
+      "limitations": "Evidência experimental, não clínica. Os ensaios celulares não demonstram rejuvenescimento de neurônios idosos nem preservação de memórias. A integração das quatro modalidades, autorregulação conforme demanda, segurança oncológica, distribuição intracelular e eficácia em ciclos prolongados permanecem questões abertas.",
+      "barrier": "Manter a infraestrutura energética de neurônios existentes preservando sua organização funcional e evitando benefícios metabólicos indevidos a células malignas.",
+      "impact": "Incremental. Demonstra um componente de suplementação bioenergética intracelular; a redundância energética seletiva e a manutenção contínua constituem hipóteses de engenharia, não resultados demonstrados.",
+      "source": {
+        "name": "Human neural stem cell-derived artificial organelles to improve oxidative phosphorylation, Nature Communications (2024)",
+        "url": "https://www.nature.com/articles/s41467-024-52171-2"
+      }
+    },
+    {
       "id": "2026-12-19-continuidade-informacional-cerebro",
       "title": "Continuidade informacional do cérebro: renovação molecular e preservação da memória durante o rejuvenescimento neuronal",
       "published_at": "2026-12-19",
