@@ -2,6 +2,21 @@
   "updated": "2026-12-19",
   "events": [
     {
+      "id": "2026-12-19-continuidade-informacional-cerebro",
+      "title": "Continuidade informacional do cérebro: renovação molecular e preservação da memória durante o rejuvenescimento neuronal",
+      "published_at": "2026-12-19",
+      "topic": "neuro",
+      "stage": "Síntese científica · pré-clínica",
+      "summary": "Berdugo-Vega et al. (Neuron, 18/03/2026) demonstraram que a reprogramação parcial OSK de neurônios de engramas em camundongos idosos e modelos de Alzheimer melhorou aprendizagem e memória, marcadores celulares, regulação epigenética e transcricional e excitabilidade neuronal. Coda et al. (Nature Genetics, 29/10/2025) demonstraram que a regulação epigenética direcionada ao promotor de Arc em engramas do giro denteado modula a expressão comportamental de memórias associativas, inclusive consolidadas, e que determinados efeitos são reversíveis no mesmo animal.",
+      "limitations": "Resultados em camundongos, tarefas comportamentais específicas e intervenções distintas. Reprogramação durante a aprendizagem não demonstra preservação de memórias antigas durante rejuvenescimento. Modulação da expressão da memória não equivale a recuperação integral de seu conteúdo; edição de Arc não demonstra rejuvenescimento. Não há validação de manutenção molecular integrada, ciclos seculares ou continuidade da identidade humana.",
+      "barrier": "Rejuvenescer neurônios existentes preservando a organização funcional e as informações previamente adquiridas.",
+      "impact": "Incremental. Fundamenta a hipótese de manutenção neuronal seletiva, com renovação molecular coordenada, regulação epigenética localizada, reversibilidade e verificação longitudinal das memórias. Referência complementar: https://doi.org/10.1038/s41588-025-02368-y .",
+      "source": {
+        "name": "Berdugo-Vega et al., Neuron (2026)",
+        "url": "https://doi.org/10.1016/j.neuron.2025.11.028"
+      }
+    },
+    {
       "id": "2026-12-19-seguranca-genomica-secular",
       "title": "Segurança genômica secular: manutenção da integridade genética e controle da evolução clonal",
       "published_at": "2026-12-19",
