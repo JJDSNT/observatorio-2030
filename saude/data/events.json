@@ -2,6 +2,21 @@
   "updated": "2026-12-19",
   "events": [
     {
+      "id": "2026-12-19-seguranca-genomica-secular",
+      "title": "Segurança genômica secular: manutenção da integridade genética e controle da evolução clonal",
+      "published_at": "2026-12-19",
+      "topic": "oncology",
+      "stage": "Síntese científica · evidência clínica e experimental",
+      "summary": "Chan et al. (Nature Genetics, 11/03/2026) analisaram amostras de quatro ensaios randomizados e observaram que trilaciclib atenuou a expansão de clones TP53 e PPM1D durante quimioterapia. A variação média mensal da frequência alélica foi de 0,06 ponto percentual com placebo e 0,03 com trilaciclib. O painel de nove genes detectou variantes até 0,1% de frequência alélica. Um estudo de sequenciamento com correção de erros (PLOS ONE, 2025) encontrou concordância entre bibliotecas duplicadas de 96% para variantes com frequência alélica de pelo menos 2%, contra 18% na faixa de 0,1–0,5%, em quatro pacientes com leucemia mieloide aguda.",
+      "limitations": "Análise de amostras de ensaios em pacientes oncológicos, acompanhamento mediano inferior a dois anos e ausência de demonstração de prevenção de neoplasias secundárias. Não extrapolar para indivíduos saudáveis ou intervenções de rejuvenescimento. A reprodutibilidade do sequenciamento depende da amostra, painel e protocolo; frequência alélica não equivale diretamente à fração de células mutantes. Não foi demonstrado um sistema integrado de manutenção genômica recorrente.",
+      "barrier": "Acúmulo de danos genômicos e seleção de clones potencialmente malignos durante intervenções biológicas repetidas.",
+      "impact": "Sustenta uma arquitetura hipotética de prevenção de danos, detecção confirmatória, diagnóstico funcional, controle clonal, preservação de células-tronco, restauração do nicho e vigilância longitudinal. Evidência incremental, sem demonstração de segurança secular ou extensão da longevidade humana. Referência complementar: https://doi.org/10.1371/journal.pone.0318300 .",
+      "source": {
+        "name": "Chan et al., Nature Genetics (2026)",
+        "url": "https://doi.org/10.1038/s41588-026-02526-w"
+      }
+    },
+    {
       "id": "2026-12-19-memoria-morfogenetica",
       "title": "A memória morfogenética dos tecidos: da informação posicional à engenharia da regeneração biológica",
       "published_at": "2026-12-19",
