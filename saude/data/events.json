@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "events": [
+    {
+      "id": "2026-12-19-memoria-morfogenetica",
+      "title": "A memória morfogenética dos tecidos: da informação posicional à engenharia da regeneração biológica",
+      "published_at": "2026-12-19",
+      "topic": "regeneration",
+      "stage": "Pré-clínico · artigos revisados por pares",
+      "summary": "McMann et al. (17/12/2026) identificaram assinaturas espaciais de expressão genética compartilhadas entre membros adultos de axolotes e camundongos, sobretudo no tecido conjuntivo. Otsuki et al. (2025) reprogramaram a identidade posicional de células do blastema de axolotes por sinalização transitória Shh e retroalimentação Hand2–Shh. Kawaguchi et al. (2024) identificaram marcas H3K27me3 específicas de segmentos. Um estudo de 19/12/2026 associou rigidez do blastema, proliferação e atividade YAP/TAZ à regulação do crescimento regenerativo.",
+      "limitations": "A conservação de assinaturas posicionais não demonstra regeneração integral de membros em mamíferos. A reprogramação Hand2–Shh foi demonstrada em células regenerativas, não em tecido intacto. A participação causal de YAP/TAZ no mecanismo completo ainda requer investigação. O artigo mecânico está em versão antecipada revisada por pares. Segurança oncológica, integração funcional e durabilidade em humanos não demonstradas.",
+      "barrier": "Reconstrução organizada e funcional de estruturas biológicas complexas sem perda da identidade anatômica.",
+      "impact": "Fundamenta a investigação da integridade morfogenética como requisito de manutenção biológica multiescalar. Contribuição incremental à plausibilidade da hipótese 2500, sem evidência de extensão da longevidade humana. Referências complementares: https://doi.org/10.1038/s41467-026-80154-y ; https://doi.org/10.1038/s41586-025-09036-5 ; https://doi.org/10.1016/j.devcel.2024.05.002 .",
+      "source": {
+        "name": "McMann et al., Nature Communications (2026)",
+        "url": "https://doi.org/10.1038/s41467-026-79708-x"
+      }
+    },
     {
       "id": "2026-12-14-microbioma-informacao-cerebral",
       "title": "Metabólitos do microbioma e regulação da informação biológica cerebral",
