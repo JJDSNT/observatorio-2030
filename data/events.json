@@ -1,6 +1,88 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-20",
   "events": [
+    {
+      "id": "evt-2026-12-16-matmul-free-neuromorphic-language-models",
+      "date": "2026-12-20",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-20",
+      "recorded_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "topic": "neuro-alt-compute",
+      "status": "confirms",
+      "title": "Além das GPUs: a emergência dos modelos de linguagem neuromórficos",
+      "summary": "Zhu et al. publicaram na Nature Computational Science um modelo de linguagem que substitui multiplicações matriciais convencionais por operações mais simples, com pesos ternários e recorrência. Nos testes de qualidade, modelos de até 2,7 bilhões de parâmetros foram comparados a Transformers pré-treinados. O resumo da versão revisada por pares informa geração 5 vezes mais rápida e consumo de energia 28 vezes menor que os Transformers de referência em GPUs de borda, em sistema neuromórfico multichip. A UCSC divulgou cerca de 100 tokens/s a 2,5 W no Loihi 2. O preprint anterior caracteriza em detalhe a implementação de 370 milhões de parâmetros e explicita a exclusão de embedding e un-embedding de parte dos benchmarks; não se deve atribuir automaticamente os números finais ao modelo de 2,7 bilhões.",
+      "impact": "Fortalece a hipótese de diversificação dos substratos computacionais da IA e de inferência de borda energeticamente eficiente. O ganho diz respeito ao cenário de comparação reportado, não à substituição universal de GPUs nem à eficiência de treinamento ou equivalência a modelos de fronteira. Acompanhar energia por token e por tarefa com qualidade equivalente, prefill versus geração, consumo integral incluindo host, memória e I/O, tamanho do modelo realmente executado, contexto, concorrência, integração de software e reprodução independente. A metodologia integral da versão final não pôde ser verificada nesta revisão; os números do resumo e da divulgação institucional têm escopos distintos.",
+      "timeline": [
+        "2026 — Publicação revisada por pares consolida evidências anteriores de inferência neuromórfica de linguagem.",
+        "2027 — Reforça a projeção de ampliação da computação neuromórfica em edge AI, sem antecipar implantação comercial.",
+        "2030 — Evidência favorável à diversificação de substratos da infraestrutura cognitiva, sem revisão de prazo."
+      ],
+      "maturity": "Artigo revisado por pares; demonstração experimental em hardware neuromórfico multichip. Escala dos modelos avaliados em software não equivale à escala confirmada em hardware. Reprodução independente e aplicação comercial ampla não demonstradas.",
+      "source": {
+        "name": "Nature Computational Science — Zhu et al. (16/12/2026)",
+        "url": "https://www.nature.com/articles/s43588-026-01089-4"
+      },
+      "related_sources": [
+        {
+          "name": "UC Santa Cruz — divulgação dos resultados (18/12/2026)",
+          "url": "https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips/"
+        },
+        {
+          "name": "arXiv — versão 7 do preprint (25/07/2025)",
+          "url": "https://arxiv.org/html/2406.02528v7"
+        },
+        {
+          "name": "ICLR 2025 SCOPE — antecedente em Intel Loihi 2",
+          "url": "https://openreview.net/pdf?id=qaDM1R2nlm"
+        },
+        {
+          "name": "Código dos autores",
+          "url": "https://github.com/ridgerchu/matmulfreellm"
+        },
+        {
+          "name": "Zenodo — dados de escalabilidade",
+          "url": "https://doi.org/10.5281/zenodo.23008169"
+        }
+      ]
+    },
+    {
+      "id": "evt-2026-12-15-genetically-encoded-quantum-sensing",
+      "date": "2026-12-20",
+      "event_date": "2026-12-15",
+      "published_at": "2026-12-20",
+      "recorded_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "topic": "quantum",
+      "status": "confirms",
+      "title": "Sensores quânticos geneticamente programáveis em células vivas",
+      "summary": "Lew et al. relatam em preprint controle coerente de spins eletrônicos em pares de radicais da proteína fluorescente engenheirada MagLOV2, à temperatura ambiente. A técnica QSCA converte a dinâmica de spin ultrarrápida em alterações acumuladas de um intermediário químico de vida mais longa, permitindo leitura óptica. Em solução proteica, os autores estimaram T2* de aproximadamente 10 ns e T2 de aproximadamente 100 ns por eco de Hahn; em células humanas U2OS vivas que expressavam a proteína, observaram oscilações de Rabi e interferometria de Ramsey, com desdobramento de 31 ± 5 MHz em quatro células, associado à interação intramolecular. Trabalhos publicados em Nature em janeiro e março de 2026 já demonstravam ressonância magnética em proteínas projetadas e dinâmica de pares de radicais in vivo; o novo trabalho acrescenta controle coerente com leitura fluorescente à temperatura ambiente.",
+      "impact": "Abre uma via experimental para posicionar sensores quânticos em estruturas celulares específicas por engenharia genética e investigar mecanismos moleculares. Reforça a trajetória instrumental da biologia quântica, sem demonstrar que organismos explorem espontaneamente coerência para funções biológicas, sem demonstrar sensoriamento de moléculas externas à proteína com resolução nanométrica e sem estabelecer computação quântica biológica. A próxima etapa deverá avaliar coerência, sensibilidade, especificidade, fototoxicidade, resolução efetiva, sensoriamento externo e replicação. O estudo complementar mtMagLOV2 em mitocôndrias (bioRxiv, julho de 2026) permanece preprint e não constitui reprodução independente da QSCA.",
+      "timeline": [
+        "2026 — Demonstração experimental relatada de controle coerente e leitura óptica em proteína engenheirada expressa em células humanas cultivadas.",
+        "2027–2030 — Acompanhar replicação, revisão por pares e validação de sensoriamento molecular localizado.",
+        "2029 — Sinal favorável ao desenvolvimento de ferramentas para investigar mecanismos quânticos em sistemas vivos; não confirma mecanismos endógenos nem altera a previsão-base."
+      ],
+      "maturity": "Preprint arXiv v1 (15/12/2026), ainda sem revisão por pares identificada; experimentos in vitro e em células humanas cultivadas. Antecedentes de sensoriamento e ressonância publicados com revisão por pares; não são validação independente do novo protocolo.",
+      "source": {
+        "name": "arXiv — Lew et al., 2612.25583v1",
+        "url": "https://arxiv.org/abs/2612.25583v1"
+      },
+      "related_sources": [
+        {
+          "name": "Nature — Quantum spin resonance in engineered proteins for multimodal sensing",
+          "url": "https://doi.org/10.1038/s41586-025-09971-3"
+        },
+        {
+          "name": "Nature — Magnetic resonance control of spin-correlated radical pair dynamics in vivo",
+          "url": "https://doi.org/10.1038/s41586-026-10282-4"
+        },
+        {
+          "name": "bioRxiv — A quantum interface with mitochondrial bioenergetics (preprint)",
+          "url": "https://doi.org/10.64898/2026.07.03.736226"
+        }
+      ]
+    },
     {
       "id": "evt-2026-12-15-biomimetic-biohybrid-actuation",
       "date": "2026-12-16",
