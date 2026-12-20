@@ -2,6 +2,81 @@
   "updated": "2026-12-20",
   "events": [
     {
+      "id": "evt-2026-12-20-ai-verifiable-mathematical-discovery",
+      "date": "2026-12-20",
+      "event_date": "2026-12-20",
+      "published_at": "2026-12-20",
+      "recorded_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "topic": "ai",
+      "status": "confirms",
+      "title": "A emergência da descoberta matemática verificável por inteligência artificial",
+      "summary": "Entre 4 e 20 de dezembro de 2026, auditorias independentes de Andrew Sutherland (MIT), com Claude Code, documentaram uma sequência de resultados matemáticos de fronteira produzidos com IA. Em 15/12, as verificações da conjectura de Beal, na forma de máximo divisor comum e com enunciado compatível com Formal Conjectures, e de uma nova demonstração de Fermat derivada dela foram aprovadas; o artigo associado utiliza uma prova diferente da formalização. Em 20/12, seis desafios relativos à família 386 da OpenAI passaram por 48 verificações: incluem a igualdade dos postos analítico e algébrico de curvas elípticas sobre os racionais (formulação fraca de Birch–Swinnerton-Dyer, correspondente ao Problema do Milênio), finitude de grupos de Tate–Shafarevich e resultados sobre corpos de funções e curvas elípticas. A fórmula refinada do coeficiente principal sobre os racionais permanece em aberto no caso geral; a hipótese de Riemann para potências simétricas e a extensão ampla da conjectura de Tate estão fora do escopo formalizado. Em outra linha, desenvolvimentos Lean de OpenAI e Anthropic sem código compartilhado foram verificados para contraexemplos à conjectura suave de Poincaré em dimensão quatro, distinta do problema tridimensional resolvido por Perelman. Auditorias de dezembro também aprovaram enunciados específicos ligados a abc, Schanuel, Vojta, Zilber–Pink e à hipótese de Riemann estendida para funções zeta de Dedekind. Esses avanços complementam, sem recontabilizar como novos, os registros anteriores de Navier–Stokes e da hipótese clássica de Riemann.",
+      "impact": "O marco não é o valor monetário dos prêmios nem o volume bruto de manuscritos, mas a repetição de descobertas em problemas abertos acompanhadas de artefatos formais auditáveis, inclusive entre laboratórios distintos. A auditoria de Birch–Swinnerton-Dyer abrangeu 19.775 módulos e cerca de 2,27 milhões de linhas de código não vazio/não comentado, excluindo Mathlib e a biblioteca de Lean; não somar os módulos de cada desafio, pois suas dependências se sobrepõem. Cada desafio foi compilado e confrontado com seu enunciado em ambientes isolados, com múltiplos verificadores e apenas os três axiomas usuais de Lean. Isso fortalece a hipótese de uma fase já observável de descoberta matemática assistida por IA em 2026, anterior à previsão de IA pesquisadora de 2029. Contudo, verificação formal de enunciados definidos não mede originalidade, compreensão humana, produtividade causal líquida, escolha autônoma de agendas ou transferência para ciência experimental. As auditorias adicionais de Schanuel e Zilber–Pink tiveram verificações de desafios aprovadas, mas replays integrais suplementares não concluídos em um dos verificadores. O reconhecimento institucional e a atribuição dos resultados são etapas distintas; em 20/12, o Clay ainda lista BSD como Unsolved e Navier–Stokes e Riemann como Active. Não há fundamento para declarar AGI ou antecipar os marcos gerais de descoberta científica em 2029. Acompanhar formalizações revisadas, reprodutibilidade independente, correspondência exata dos enunciados, retratações, dependências compartilhadas, inteligibilidade, custos de verificação, resultados por unidade de esforço humano e transferência entre disciplinas.",
+      "timeline": [
+        "4–8 dez 2026 — Duas implementações sem código compartilhado da conjectura suave de Poincaré 4D passam por verificação; equivalência dos enunciados analisada pelo auditor.",
+        "12–19 dez 2026 — Auditorias de outros enunciados de teoria dos números e geometria aritmética; em 15/12 passam os desafios de Beal e Fermat.",
+        "19–20 dez 2026 — Divulgação da família Birch–Swinnerton-Dyer e verificação independente de seis desafios (48/48).",
+        "2027–2028 — Acompanhar auditorias independentes adicionais, exposição dos argumentos, reprodução e custo total do ciclo de descoberta.",
+        "2029 — Reforça a previsão de agentes pesquisadores acelerando ciclos científicos, sem alterar datas ou confundir matemática formal com pesquisa generalista."
+      ],
+      "maturity": "Manuscritos públicos e provas formais com verificação independente dos enunciados descritos; não equivale a revisão por pares de todos os manuscritos, reconhecimento do Clay ou da AMS, nem a reprodução do processo generativo do modelo interno. As verificações de dezembro são heterogêneas e possuem limites explícitos de escopo.",
+      "source": {
+        "name": "Andrew Sutherland (MIT) — Lean exports of OpenAI’s proofs of weak BSD and related results, 20/12/2026",
+        "url": "https://math.mit.edu/~drew/openai-bsd/"
+      },
+      "related_sources": [
+        {
+          "name": "OpenAI — histórico das famílias 381–386",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        },
+        {
+          "name": "OpenAI — escopo formalizado de BSD (família 386)",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/386.md"
+        },
+        {
+          "name": "MIT — Beal e Fermat, verificação independente",
+          "url": "https://math.mit.edu/~drew/beal/"
+        },
+        {
+          "name": "MIT — duas provas formais sobre Poincaré suave 4D",
+          "url": "https://math.mit.edu/~drew/exotic4sphere/"
+        },
+        {
+          "name": "MIT — verificação da conjectura abc",
+          "url": "https://math.mit.edu/~drew/abc/"
+        },
+        {
+          "name": "MIT — verificação de Schanuel",
+          "url": "https://math.mit.edu/~drew/schanuel/"
+        },
+        {
+          "name": "MIT — verificação de enunciados de Vojta",
+          "url": "https://math.mit.edu/~drew/vojta/"
+        },
+        {
+          "name": "MIT — verificação de Zilber–Pink em variedades de Shimura mistas",
+          "url": "https://math.mit.edu/~drew/zilber-pink/"
+        },
+        {
+          "name": "MIT — hipótese de Riemann estendida",
+          "url": "https://math.mit.edu/~drew/erh/"
+        },
+        {
+          "name": "Clay — atualização institucional de 04/12/2026",
+          "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
+        },
+        {
+          "name": "Clay — estado da conjectura de Birch–Swinnerton-Dyer",
+          "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/"
+        },
+        {
+          "name": "Clay — regras do Prêmio do Milênio",
+          "url": "https://www.claymath.org/millennium-problems/rules/"
+        }
+      ]
+    },
+    {
       "id": "evt-2026-12-16-matmul-free-neuromorphic-language-models",
       "date": "2026-12-20",
       "event_date": "2026-12-16",
@@ -892,7 +967,7 @@
       "event_date": "2026-11-20",
       "published_at": "2026-11-20",
       "recorded_at": "2026-11-21",
-      "updated_at": "2026-11-22",
+      "updated_at": "2026-12-20",
       "topic": "ai",
       "status": "confirms",
       "title": "Hipótese de Riemann: Lean e Mathlib certificam a prova formal de Alpöge com Claude",
@@ -901,10 +976,11 @@
       "timeline": [
         "20 nov 2026: Alpöge divulga a demonstração desenvolvida com Claude.",
         "21 nov 2026: Lean e Mathlib certificam o caso clássico. A auditoria de Andrew Sutherland confirma separadamente os enunciados sobre funções L de Dirichlet.",
+        "4 dez 2026: Instituto Clay reconhece a importância histórica da formalização e enfatiza a necessidade de compreensão matemática e escrutínio.",
         "2027–2028: Acompanhar a exposição matemática do argumento e a avaliação pela comunidade.",
         "2029: Reavaliar a previsão de IA pesquisadora à luz de resultados matemáticos originais e reproduzíveis."
       ],
-      "maturity": "Prova formal do caso clássico certificada por Lean e Mathlib. Extensão para funções L de Dirichlet verificada separadamente. O Instituto Clay ainda lista a hipótese clássica como em aberto; seu processo para o Prêmio do Milênio é separado da certificação.",
+      "maturity": "Prova formal do caso clássico certificada por Lean e Mathlib. Extensão para funções L de Dirichlet verificada separadamente. Em 04/12/2026 o Instituto Clay reconheceu a importância histórica da verificação; em 20/12 a página oficial classifica a hipótese como Active, não como resolvida para o prêmio. O processo de reconhecimento institucional permanece separado da certificação formal.",
       "source": {
         "name": "Lean e Mathlib — Comunicado conjunto de certificação (21 nov 2026)",
         "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
@@ -925,6 +1001,10 @@
         {
           "name": "Levent Alpöge — Nota original (20 nov 2026)",
           "url": "https://alpo.ge/remark.pdf"
+        },
+        {
+          "name": "Instituto Clay — comunicado de 4 dez 2026",
+          "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
         }
       ]
     },
@@ -2027,7 +2107,7 @@
       "event_date": "2026-09-05",
       "published_at": "2026-09-08",
       "recorded_at": "2026-10-10",
-      "updated_at": "2026-10-10",
+      "updated_at": "2026-12-20",
       "topic": "ai",
       "status": "under_review",
       "title": "IA propõe prova para Navier–Stokes: validação científica e escopo em debate",
@@ -2040,7 +2120,17 @@
         "name": "OpenAI — Navier–Stokes (8 set 2026)",
         "url": "https://openai.com/pt-BR/index/navier-stokes-solution/"
       },
-      "maturity": "Proposta pública de prova com formalização; reconhecimento independente pendente"
+      "maturity": "Proposta pública de prova com formalização. O Instituto Clay publicou comunicado em 11/09/2026 sobre a aparente resolução e, consultado em 20/12, classifica o problema como Active. Aceitação científica ampla e reconhecimento para o prêmio permanecem pendentes.",
+      "related_sources": [
+        {
+          "name": "Instituto Clay — comunicado de 11 set 2026",
+          "url": "https://www.claymath.org/news/navier-stokes-announcement/"
+        },
+        {
+          "name": "Instituto Clay — situação do problema",
+          "url": "https://www.claymath.org/millennium/navier-stokes-equation/"
+        }
+      ]
     },
     {
       "id": "evt-2026-08-24-fegp-online-motor-learning",
