@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "events": [
+    {
+      "id": "2026-12-20-manutencao-genomica-coordenada",
+      "title": "O paradoxo da reparação genômica: coordenação entre reparo do DNA, silenciamento de retrotransposons e imunidade",
+      "published_at": "2026-12-20",
+      "topic": "molecular",
+      "stage": "Síntese científica · evidência pré-clínica e mecanística",
+      "summary": "Zhang et al. (PLOS Biology, 15/12/2026; preprint de 06/02/2026) observaram que a variante fosfomimética SIRT6 S10E acelera a resolução de danos ao DNA após irradiação, mas aumenta a expressão de LINE-1 sob estresse. Nos machos, a mediana de vida foi 10% menor que nos controles selvagens (n=74; S10E, n=75) e 14% menor que nos S10A (n=103); não houve diferença significativa de longevidade entre os grupos de fêmeas. Roichman et al. (2021, https://doi.org/10.1038/s41467-021-23545-7) haviam observado aumento mediano de 27% nos machos e 15% nas fêmeas com superexpressão de SIRT6. Simon et al. (2022, https://pubmed.ncbi.nlm.nih.gov/36215696/) identificaram uma variante humana rara (centSIRT6) que melhorou simultaneamente o reparo de quebras de dupla fita e a supressão de LINE-1 em células. Martinez et al. (Nature Aging, 25/08/2026, https://doi.org/10.1038/s43587-026-01206-y) observaram que eliminar cGAS reduziu a mediana de sobrevida de 2,01 para 1,64 anos (controles, n=99; knockout, n=76; redução significativa no subgrupo de fêmeas), prejudicando a organização da heterocromatina e o controle de LINE-1, função nuclear distinta da sinalização inflamatória citoplasmática. Em contraste, Lee et al. (Nature, 09/12/2026, https://doi.org/10.1038/s41586-026-11362-1) demonstraram que inibir STING em camundongos idosos com patologia amiloide melhorou a memória espacial, reduziu placas e recuperou programas fagocíticos microgliais dependentes de MEF2; observaram alterações correspondentes em micróglia humana e dependência de MEF2C em micróglia humana derivada de iPSC.",
+      "limitations": "O estudo de SIRT6 não demonstrou que desrepressão de LINE-1 causou a menor longevidade; a expressão de RNA não comprova retrotransposição funcional nem inflamação (Pabis et al., 2024, https://pmc.ncbi.nlm.nih.gov/articles/PMC10990488/). Não houve diferença significativa de idade epigenética hepática aos 24 meses, apesar da diferença de sobrevivência masculina. A variante centSIRT6 não se associou significativamente à condição de centenário na amostra humana. Estudos de SIRT6 e cGAS compartilham pesquisadores e não são replicações independentes. Eliminação constitutiva de cGAS não equivale à inibição farmacológica de STING; resultados em animais e células não comprovam eficácia cognitiva humana, segurança oncológica ou benefício duradouro de intervenções combinadas.",
+      "barrier": "Evitar que a otimização de uma função de manutenção genômica ou o bloqueio indiscriminado de uma via inflamatória comprometam outras funções protetoras, a vigilância imune e a preservação neuronal.",
+      "impact": "Evidência incremental e restritiva à tese 2500: fundamenta a hipótese de manutenção multivariável e dependente do contexto, complementar à segurança genômica secular e ao rejuvenescimento regulatório seletivo. Propõe avaliar simultaneamente fidelidade de reparo, integridade da heterocromatina, RNA, proteínas e cDNA de LINE-1, inserções somáticas, defesa imunológica, evolução clonal e desfechos funcionais e de sobrevida. Testes comparativos de modulação seletiva, reversível e temporalmente controlada devem demonstrar benefício líquido sem sacrificar funções protetoras; a coordenação em malha fechada ainda é uma hipótese de engenharia, não uma tecnologia comprovada.",
+      "source": {
+        "name": "Zhang et al., PLOS Biology (15/12/2026); síntese com estudos primários complementares",
+        "url": "https://doi.org/10.1371/journal.pbio.3003812"
+      }
+    },
     {
       "id": "2026-12-19-homeostase-energetica-neuronal",
       "title": "Engenharia da homeostase energética neuronal: reparação, renovação e suplementação mitocondrial seletiva",
