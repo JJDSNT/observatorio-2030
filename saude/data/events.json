@@ -2,6 +2,21 @@
   "updated": "2026-12-21",
   "events": [
     {
+      "id": "2026-12-21-drenagem-cervical-evidencia-negativa",
+      "title": "Reconstrução linfática cervical no Alzheimer: ausência de benefício cognitivo sustentado em coorte de 12 meses",
+      "published_at": "2026-12-21",
+      "topic": "neuro",
+      "stage": "Clínico observacional · evidência negativa e inconclusiva",
+      "summary": "Journal of Clinical Medicine (dezembro de 2026; https://www.mdpi.com/2077-0383/15/24/9889) acompanhou 63 pacientes com Alzheimer moderado a grave após anastomose linfonodo-venosa cervical profunda. Melhoras iniciais de MMSE e ADL não foram sustentadas; aos 12 meses MMSE estava numericamente abaixo do basal sem diferença ajustada significativa, ADL indicava maior dependência, MoCA melhorou significativamente apenas no primeiro mês e CDR-SB não apresentou melhora ajustada significativa. Reduções de PET amiloide são de interpretação incerta. CLEAN-AD (https://clinicaltrials.gov/study/NCT07073066) prevê 376 participantes em 30 centros, randomização 1:1, avaliação cega de desfechos e CDR-SB aos 12 meses, ainda sem resultados identificados.",
+      "limitations": "Coorte sem controle contemporâneo ou cirurgia simulada; não permite atribuir deterioração ou melhora à intervenção nem estimar efeito relativo à história natural. PET amiloide sujeito a atrofia e volume parcial; comparabilidade de PET tau comprometida por mudança de precursor. Segurança e durabilidade não estabelecidas. CLEAN-AD é aberto e não tem cirurgia simulada. Revisão crítica publicada online em 15/10/2026 (https://doi.org/10.1016/j.jocn.2026.112349) questiona a existência de gargalo cervical corrigível e destaca incertezas de fluxo e patência.",
+      "barrier": "Preservar a homeostase cerebral e a função cognitiva mediante eliminação efetiva de resíduos sem causar danos adicionais.",
+      "impact": "Reduz a confiança na eficácia sustentada da cirurgia específica, sem refutar o papel biológico das vias linfáticas. Distinguir correção anatômica, transporte de fluidos, eliminação de proteínas endógenas e benefício cognitivo duradouro. Priorizar ensaios controlados, segurança e demonstração de mecanismo. Não constitui recomendação clínica.",
+      "source": {
+        "name": "Deep Cervical Lymph Node–Venous Anastomosis for Moderate-to-Severe Alzheimer’s Disease: A Prospective Observational Cohort Study with 1-Year Follow-Up, Journal of Clinical Medicine (2026)",
+        "url": "https://www.mdpi.com/2077-0383/15/24/9889"
+      }
+    },
+    {
       "id": "2026-12-21-governanca-molecular",
       "title": "Segurança e governança molecular: contenção, estabilidade evolutiva e desativação funcional",
       "published_at": "2026-12-21",
