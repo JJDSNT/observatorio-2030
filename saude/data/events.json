@@ -2,6 +2,21 @@
   "updated": "2026-12-21",
   "events": [
     {
+      "id": "2026-12-21-homeostase-neurovascular-aqp4",
+      "title": "Restauração da homeostase neurovascular: neuromodulação, polarização AQP4 e transporte glinfático",
+      "published_at": "2026-12-21",
+      "topic": "neuro",
+      "stage": "Síntese retrospectiva · pré-clínico",
+      "summary": "Liu et al. (Science Advances, 16/10/2026, https://doi.org/10.1126/sciadv.aeh8870) relataram aumento do transporte glinfático em camundongos saudáveis em dez minutos de exposição a ondas ultracurtas de 40,68 MHz, associado à sincronização delta e polarização perivascular AQP4. O silenciamento neuronal e o bloqueio farmacológico AQP4 impediram o efeito; houve melhora cognitiva em modelo murino de Alzheimer. Chen et al. (Alzheimer's & Dementia, março de 2026, https://doi.org/10.1002/alz.71290) relacionaram hipoperfusão crônica a despolarização AQP4, alterações VEGF e acúmulo de amiloide e p-tau217 em camundongos. A restauração farmacológica do tônus vascular melhorou transporte glinfático e função cognitiva.",
+      "limitations": "Estudos animais distintos, sem demonstração de terapia combinada, eficácia humana ou segurança crônica. Transporte de traçadores não equivale automaticamente à eliminação de proteínas endógenas. Magnitudes dos efeitos cognitivos e replicação independente não verificadas nesta rodada, baseada nos resumos primários.",
+      "barrier": "Preservar a homeostase cerebral e a função de redes neuronais existentes mediante coordenação da atividade neuronal, função vascular e transporte de fluidos.",
+      "impact": "Favorável e incremental: evidências mecanísticas sustentam a investigação de intervenções não cirúrgicas e a extensão multiescalar da MBP-2500. Não estabelece prevenção ou reversão de demência humana. Síntese retrospectiva, não descoberta inédita de dezembro.",
+      "source": {
+        "name": "Liu et al., Science Advances (16/10/2026), Noninvasive ultrashort wave neuromodulation enhances glymphatic clearance to alleviate traumatic brain edema and Alzheimer's pathology",
+        "url": "https://doi.org/10.1126/sciadv.aeh8870"
+      }
+    },
+    {
       "id": "2026-12-21-drenagem-cervical-evidencia-negativa",
       "title": "Reconstrução linfática cervical no Alzheimer: ausência de benefício cognitivo sustentado em coorte de 12 meses",
       "published_at": "2026-12-21",
