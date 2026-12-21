@@ -2,6 +2,21 @@
   "updated": "2026-12-21",
   "events": [
     {
+      "id": "2026-12-21-reciclagem-molecular-automanutencao",
+      "title": "Engenharia da reciclagem molecular e automanutenção: lisossomos e peroxissomos artificiais",
+      "published_at": "2026-12-21",
+      "topic": "molecular",
+      "stage": "Síntese científica · experimental in vitro e biologia celular",
+      "summary": "Síntese retrospectiva de estudos primários. Advanced Science (19/04/2023; https://doi.org/10.1002/advs.202207214) demonstrou polímerossomos com tripsina e permeabilidade dependente de pH, com aproximadamente 45% de degradação de mioglobina e 34% de HRP em condições de pH 6,5. Yao et al. (Nature Communications, 14/12/2022; https://doi.org/10.1038/s41467-022-35472-2) demonstraram montagem intracelular de peroxissomos artificiais de DNA e céria, com redução de estresse oxidativo e proteção funcional em células vivas. Yang et al. (Nature Communications, 16/09/2026; https://doi.org/10.1038/s41467-026-77423-1) identificaram transporte de colesterol mediado por PI4P e OSBP que mantém acidez e integridade lisossomal durante degradação mitocondrial, seguido de reciclagem lipídica. A revisão https://doi.org/10.1038/s41580-025-00873-w contextualiza reparação, lisofagia e biogênese lisossomal.",
+      "limitations": "Os estudos de 2022 e 2023 são antecedentes, não descobertas de dezembro de 2026. Digestão de proteínas modelo não comprova reciclagem metabólica completa. Peroxissomos artificiais não demonstram manutenção neuronal prolongada nem segurança crônica. O mecanismo natural de 2026 não foi reproduzido em organelas artificiais. Não há sistema integrado autorrenovável, replicação independente verificada nesta rodada, nem evidência clínica de longevidade.",
+      "barrier": "Evitar acúmulo de resíduos e perda de funcionalidade dos próprios dispositivos de manutenção, preservando o metabolismo e a organização das células hospedeiras.",
+      "impact": "Favorável e incremental: estabelece referências experimentais distintas para digestão, desintoxicação intracelular e preservação da capacidade degradativa natural. Propõe manutenção recursiva por detecção, reparação, reciclagem e renovação segura dos dispositivos, sem exigir sua permanência física indefinida. A integração artificial e a preservação neuronal contínua permanecem hipóteses. Critérios futuros: balanço de massa e energia, destino dos resíduos, seletividade, repetibilidade, renovação, segurança e desfechos funcionais duradouros.",
+      "source": {
+        "name": "Yang et al., Nature Communications (16/09/2026), Cholesterol maintains the degradative capacity of lysosomes during clearance and recycling of dysfunctional mitochondria",
+        "url": "https://doi.org/10.1038/s41467-026-77423-1"
+      }
+    },
+    {
       "id": "2026-12-21-logistica-molecular-exocitose",
       "title": "Engenharia da logística molecular: exocitose sintética e integração de organelas artificiais de manutenção",
       "published_at": "2026-12-21",
