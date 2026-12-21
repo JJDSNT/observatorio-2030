@@ -2,6 +2,21 @@
   "updated": "2026-12-21",
   "events": [
     {
+      "id": "2026-12-21-barreira-hematoencefalica",
+      "title": "Engenharia da barreira hematoencefálica: reposição de pericitos e restauração da seletividade vascular",
+      "published_at": "2026-12-21",
+      "topic": "neuro",
+      "stage": "Síntese científica · pré-clínica com fundamentação observacional humana",
+      "summary": "Nature Neuroscience (dezembro de 2026; https://doi.org/10.1038/s41593-026-02518-3) demonstrou que pericitos derivados de iPSCs humanas se integram a capilares de camundongos deficientes em pericitos, formam microvasos híbridos, reduzem vazamentos e protegem contra perda neuronal. Remoção de amiloide e tau foi demonstrada em fatias cerebrais ex vivo, não longitudinalmente in vivo. Neuron (publicação online 01/07/2026; https://doi.org/10.1016/j.neuron.2026.06.003) identificou sinalização TGF-β1 associada à redução de MFSD2A e aumento de transcitose caveolar inespecífica durante envelhecimento murino; restauração de Mfsd2a reduziu vazamentos e bloqueio de TGF-β atenuou déficits cognitivos. Nature (29/04/2020; https://doi.org/10.1038/s41586-020-2247-3) associou disfunção da barreira e marcadores de lesão pericítica a declínio cognitivo posterior em portadores de APOE4, independentemente dos indicadores amiloide/tau avaliados.",
+      "limitations": "Estudos de intervenção em animais e tecidos ex vivo; associação humana não comprova eficácia terapêutica. Durabilidade do enxerto, imunogenicidade, segurança oncológica, preservação do transporte fisiológico e efeitos sistêmicos da modulação TGF-β permanecem questões abertas. Magnitudes quantitativas e replicação independente não verificadas nesta rodada.",
+      "barrier": "Preservar a unidade neurovascular e a seletividade da interface sangue-cérebro, protegendo neurônios existentes sem impedir trocas fisiológicas necessárias.",
+      "impact": "Favorável e incremental: sustenta manutenção da infraestrutura celular de apoio e restauração seletiva da função endotelial como componentes complementares da MBP-2500. Não demonstra rejuvenescimento cerebral humano, prevenção de demência ou integração de sistemas de manutenção. Síntese com estudo recente de dezembro e antecedentes.",
+      "source": {
+        "name": "Molecular signature and functional properties of human pluripotent stem cell-derived brain pericytes, Nature Neuroscience (2026)",
+        "url": "https://doi.org/10.1038/s41593-026-02518-3"
+      }
+    },
+    {
       "id": "2026-12-21-homeostase-neurovascular-aqp4",
       "title": "Restauração da homeostase neurovascular: neuromodulação, polarização AQP4 e transporte glinfático",
       "published_at": "2026-12-21",
