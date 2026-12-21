@@ -2,6 +2,21 @@
   "updated": "2026-12-21",
   "events": [
     {
+      "id": "2026-12-21-logistica-molecular-exocitose",
+      "title": "Engenharia da logística molecular: exocitose sintética e integração de organelas artificiais de manutenção",
+      "published_at": "2026-12-21",
+      "topic": "molecular",
+      "stage": "Experimental · sistemas sintéticos e comunicação celular in vitro",
+      "summary": "Trabalho publicado em Advanced Materials (16/12/2026, https://doi.org/10.1002/adma.76163) demonstrou exportação de condensados de polímeros produzidos em compartimentos artificiais por alterações de estado físico, sem lise integral do compartimento, e dissolução enzimática da carga após liberação. Foram analisados 20 condensados com áreas projetadas de 9,5 a 18 µm². Trabalhos complementares demonstraram produção de ATP acionada por luz e acoplada à polimerização de actina em protocélulas (https://doi.org/10.1002/adma.75111), e comunicação de células sintéticas com células HeLa por liberação de ATP e histamina, com ruptura da membrana artificial (https://doi.org/10.1002/cbic.70469).",
+      "limitations": "A exportação de polímeros não comprova transporte seletivo de proteínas terapêuticas ou ácidos nucleicos funcionais. Não há demonstração de ciclos repetidos duradouros, integração desses três sistemas, funcionamento intracelular em neurônios vivos, autonomia energética, segurança imunológica ou oncológica, nem preservação cognitiva. As dimensões medidas são dos condensados, não evidência de miniaturização compatível com organelas neuronais.",
+      "barrier": "Distribuir cargas moleculares produzidas em compartimentos artificiais sem destruir o dispositivo nem comprometer a célula hospedeira.",
+      "impact": "Favorável e incremental à hipótese 2500: acrescenta um componente experimental de logística à arquitetura de manutenção molecular, complementar à produção de ATP e à computação molecular já catalogadas. Próximos critérios de validação incluem seletividade de carga, integridade funcional após exportação, repetibilidade, balanço energético, destino dos resíduos, biocompatibilidade e função duradoura em células vivas. A integração em sistemas de manutenção neuronal contínua permanece hipotética.",
+      "source": {
+        "name": "Advanced Materials (16/12/2026), estudo de exocitose sintética",
+        "url": "https://doi.org/10.1002/adma.76163"
+      }
+    },
+    {
       "id": "2026-12-21-pet-senescencia",
       "title": "Monitoramento não invasivo da senescência celular: PET e perspectivas de manutenção biológica em malha fechada",
       "published_at": "2026-12-21",
