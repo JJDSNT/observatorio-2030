@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "events": [
+    {
+      "id": "2026-12-21-pet-senescencia",
+      "title": "Monitoramento não invasivo da senescência celular: PET e perspectivas de manutenção biológica em malha fechada",
+      "published_at": "2026-12-21",
+      "topic": "senescence",
+      "stage": "Clínico inicial · análise intermediária de fase I/II",
+      "summary": "Cotton et al. (Cell, dezembro de 2026; divulgação institucional em 18/12) desenvolveram o radiotraçador [18F]FPyGal, substrato da beta-galactosidase associada à senescência. Após caracterização in vitro e em modelos animais, a análise intermediária do ensaio EudraCT 2019-002846-19 mostrou correlação significativa entre sinal PET e marcadores histológicos de senescência em pacientes oncológicos, além de heterogeneidade intratumoral após terapia. A equipe propõe desenvolver agentes teranósticos para eliminação seletiva, ainda sem eficácia clínica demonstrada.",
+      "limitations": "O resumo primário acessível não informa tamanho amostral, coeficientes de correlação ou desempenho diagnóstico completo. Atividade de beta-galactosidase não é exclusiva da senescência; faltam validação em tecidos naturalmente envelhecidos, calibração quantitativa, avaliação de repetibilidade, dosimetria longitudinal e replicação independente. Não demonstra benefício de senolíticos, redução de recorrência, rejuvenescimento ou extensão da vida. Revisão contextual: https://pubmed.ncbi.nlm.nih.gov/43073499/.",
+      "barrier": "Localizar e acompanhar alterações celulares em organismos vivos para orientar intervenções seletivas e verificar sua resposta, preservando funções benéficas da senescência.",
+      "impact": "Favorável e instrumental: estabelece uma etapa clínica inicial de monitoramento espacial da senescência tumoral. Uma futura malha fechada exigiria validar especificidade por tecido, comparar imagens com marcadores ortogonais, demonstrar resposta funcional e segurança em ensaios controlados e distinguir redução do sinal de eliminação celular efetiva. A integração diagnóstica e terapêutica permanece hipotética.",
+      "source": {
+        "name": "Cotton et al., Cell (2026), First-in-class positron emission tomography tracer for in vivo imaging of senescence",
+        "url": "https://doi.org/10.1016/j.cell.2026.11.032"
+      }
+    },
     {
       "id": "2026-12-20-manutencao-genomica-coordenada",
       "title": "O paradoxo da reparação genômica: coordenação entre reparo do DNA, silenciamento de retrotransposons e imunidade",
