@@ -2,6 +2,21 @@
   "updated": "2026-12-21",
   "events": [
     {
+      "id": "2026-12-21-governanca-molecular",
+      "title": "Segurança e governança molecular: contenção, estabilidade evolutiva e desativação funcional",
+      "published_at": "2026-12-21",
+      "topic": "molecular",
+      "stage": "Síntese científica · experimental microbiana e pré-clínica",
+      "summary": "Nature Communications (dezembro de 2026; https://doi.org/10.1038/s41467-026-79986-5) relata avaliação de cerca de 4.000 alterações em 397 proteínas essenciais de levedura e frequência de escape de 7,5 × 10⁻¹¹ por unidade formadora de colônia após dez dias em sistema de contenção combinado. Science Advances (02/07/2021; https://doi.org/10.1126/sciadv.eabf5851) relata ausência de escape detectável em três populações bacterianas após 100 dias de evolução experimental. ACS Synthetic Biology (21/04/2026; https://doi.org/10.1021/acssynbio.5c00940) documenta perda de controle em menos de dez gerações em outro sistema de cocultura. iScience (15/08/2025; https://doi.org/10.1016/j.isci.2025.113027) demonstra interrupção de atividade programada em probióticos no intestino de camundongos sem exigir morte das bactérias.",
+      "limitations": "Resultados de sistemas distintos, não diretamente comparáveis. Frequência de escape não equivale a risco clínico individual nem a probabilidade anual. Ausência de escape detectável não significa risco zero. Não há demonstração de contenção secular, segurança em neurônios, integração com organelas artificiais ou benefício clínico. Replicação independente não verificada; avaliação baseada nos resumos primários.",
+      "barrier": "Impedir que sistemas auxiliares de manutenção percam controle funcional, evoluam de maneira indesejada ou comprometam a célula hospedeira.",
+      "impact": "Favorável e condicionado: estabelece referências experimentais de contenção e desativação, mas também evidencia fragilidade dependente do contexto. A arquitetura conceitual prioriza dispositivos não proliferativos quando suficientes, reversibilidade, monitoramento independente, contenção em múltiplas camadas e preservação da célula hospedeira. Não constitui protocolo experimental nem demonstra segurança de sistemas integrados.",
+      "source": {
+        "name": "Genome-wide engineering for synthetic auxotrophy biocontainment in yeast, Nature Communications (dezembro de 2026)",
+        "url": "https://doi.org/10.1038/s41467-026-79986-5"
+      }
+    },
+    {
       "id": "2026-12-21-autorrenovacao-molecular",
       "title": "Autorrenovação molecular controlada: regeneração proteica, biossíntese de membranas e continuidade informacional",
       "published_at": "2026-12-21",
