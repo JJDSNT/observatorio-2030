@@ -2,6 +2,21 @@
   "updated": "2026-12-21",
   "events": [
     {
+      "id": "2026-12-21-autorrenovacao-molecular",
+      "title": "Autorrenovação molecular controlada: regeneração proteica, biossíntese de membranas e continuidade informacional",
+      "published_at": "2026-12-21",
+      "topic": "molecular",
+      "stage": "Síntese científica retrospectiva · experimental in vitro",
+      "summary": "Mottaghi e Maerkl (Nature Communications, 22/05/2026; https://doi.org/10.1038/s41467-026-73337-0) sintetizaram simultaneamente as 36 proteínas não ribossomais do sistema PURE e reconstituíram, após purificação, um sistema funcional de segunda geração. Restrepo Sierra et al. (Nature Communications, 13/02/2026; https://doi.org/10.1038/s41467-026-69531-9) integraram expressão gênica, replicação de DNA e biossíntese de fosfolipídios em vesículas, elevando a proporção funcional de cerca de 8% para 30%. Yamagishi et al. (Nucleic Acids Research, publicação online 06/07/2026, edição 22/07; https://doi.org/10.1093/nar/gkag663) demonstraram replicação recursiva de um módulo genético de 53 kb que codifica 26 proteínas, com aproximadamente 28 duplicações acumuladas em cinco rodadas de transferência serial.",
+      "limitations": "PURE depende de purificação externa e não demonstrou regeneração ribossomal integral. A produção lipídica inferior a 7% do total não sustentou expansão física das vesículas. PRIMES depende de maquinaria PURE fornecida externamente, substratos e novas misturas de reação; foram detectadas alterações em duas posições da origem de replicação. Os trabalhos não demonstram integração entre si, autorreparação completa, funcionamento em neurônios vivos, segurança crônica ou longevidade humana. Replicação independente não verificada.",
+      "barrier": "Preservar a função dos dispositivos de manutenção por renovação de componentes e reposição controlada, evitando degradação progressiva e perda de fidelidade informacional.",
+      "impact": "Favorável e incremental: demonstra módulos distintos de regeneração proteica, síntese de membrana e continuidade genética. A arquitetura IMORTAIS 2500 distingue autorrenovação de proliferação irrestrita e exige contenção, controle de qualidade, desativação e preservação da célula hospedeira. A manutenção intracelular contínua integrada permanece hipotética. Trata-se de síntese retrospectiva, não de descoberta inédita de dezembro.",
+      "source": {
+        "name": "Mottaghi e Maerkl, Nature Communications (22/05/2026), PURE makes PURE: reconstitution of the PURE cell-free system from self-synthesized proteins",
+        "url": "https://doi.org/10.1038/s41467-026-73337-0"
+      }
+    },
+    {
       "id": "2026-12-21-reciclagem-molecular-automanutencao",
       "title": "Engenharia da reciclagem molecular e automanutenção: lisossomos e peroxissomos artificiais",
       "published_at": "2026-12-21",
