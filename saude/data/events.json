@@ -2,6 +2,21 @@
   "updated": "2026-12-21",
   "events": [
     {
+      "id": "2026-12-21-transporte-molecular-cerebral",
+      "title": "Transporte molecular seletivo através da barreira hematoencefálica: plataformas de transcitose e evidência clínica",
+      "published_at": "2026-12-21",
+      "topic": "neuro",
+      "stage": "Síntese científica · clínica inicial e pré-clínica",
+      "summary": "Alzheimer's & Dementia (18/12/2026; https://doi.org/10.1002/alz71969_002863 e https://doi.org/10.1002/alz71969_002864) divulgou dados intermediários da extensão Brainshuttle AD com trontinemab, transportado via TfR1: 126 participantes, duração mediana de tratamento de 252–254 dias, redução de amiloide por PET observada até dia 337 e ARIA-E inferior a 5% em cada grupo. Dados coletados até 05/09/2025. Nature Chemical Biology (26/08/2026; https://doi.org/10.1038/s41589-026-02294-y) apresentou BrainCAB, plataforma CA-IV com ligação de anticorpos, nanocorpos e oligonucleotídeos em ensaios celulares e distribuição de anticorpos em camundongos e primatas não humanos. Kurashiki et al. (07/12/2026; https://doi.org/10.1021/acs.molpharmaceut.6c00376) demonstraram maior exposição cerebral de anticorpos associados a peptídeo SLS em camundongos. Revisão de 563 transportadores (https://pubmed.ncbi.nlm.nih.gov/43011777/) identificou somente 39 de 356 registros originalmente classificados com evidência quantitativa in vivo ou entrega funcional ao SNC.",
+      "limitations": "Resultados clínicos intermediários de extensão aberta divulgados em resumo de congresso; redução de amiloide não comprova benefício cognitivo. Plataformas pré-clínicas não demonstram entrega universal, seletividade neuronal, liberação citosólica ou segurança crônica. Replicação independente não verificada. Não extrapolar transporte de anticorpos para organelas artificiais.",
+      "barrier": "Transportar agentes de manutenção ao cérebro preservando a seletividade vascular e alcançar o compartimento celular apropriado.",
+      "impact": "Favorável e incremental: transcitose mediada por receptores constitui via plausível de acesso terapêutico sem depender de abertura inespecífica da barreira. A MBP-2500 deve distinguir exposição cerebral, acesso ao parênquima, seletividade celular, entrega subcelular e efeito funcional. Não demonstra manutenção cerebral integrada ou imortalidade.",
+      "source": {
+        "name": "Long-term safety and amyloid removal with trontinemab: Interim data from the open-label extension of the Phase Ib/IIa Brainshuttle AD study, Alzheimer's & Dementia (2026)",
+        "url": "https://doi.org/10.1002/alz71969_002863"
+      }
+    },
+    {
       "id": "2026-12-21-barreira-hematoencefalica",
       "title": "Engenharia da barreira hematoencefálica: reposição de pericitos e restauração da seletividade vascular",
       "published_at": "2026-12-21",
