@@ -2,6 +2,21 @@
   "updated": "2026-12-21",
   "events": [
     {
+      "id": "2026-12-21-logistica-intracelular",
+      "title": "Logística molecular intracelular: entrega funcional de proteínas e preservação das defesas endolisossomais",
+      "published_at": "2026-12-21",
+      "topic": "molecular",
+      "stage": "Síntese científica · experimental e pré-clínica",
+      "summary": "Kwon et al. (Nature Communications, 14/08/2026; https://doi.org/10.1038/s41467-026-76849-x) demonstraram encapsulamento de proteínas até 482 kDa e entrega citosólica funcional de uma carga citotóxica em HeLa. Nature Communications (09/06/2026; https://doi.org/10.1038/s41467-026-74247-x) relatou entrega funcional de ferramentas de edição genética e anticorpos por nanocápsulas de ferritina em modelos murinos. Li et al. (Nature Cell Biology, online 20/11/2026, edição dezembro; https://doi.org/10.1038/s41556-026-02119-z) identificaram condensados intraluminais reversíveis após dano endolisossomal que restringem vazamento citosólico e aprisionam oligonucleotídeos terapêuticos.",
+      "limitations": "Encapsulamento de 482 kDa não demonstra entrega citosólica funcional de proteínas desse tamanho. Estudos não demonstram seletividade neuronal, travessia da barreira hematoencefálica, reparação neuronal ou segurança crônica. A função protetora dos condensados exige avaliação antes de qualquer intervenção. Replicação independente não verificada.",
+      "barrier": "Entregar cargas intactas e funcionais ao compartimento intracelular adequado sem comprometer a integridade e as defesas naturais da célula.",
+      "impact": "Favorável e condicionado: amplia evidências de entrega proteica funcional e identifica um conflito entre liberação terapêutica e proteção endolisossomal. MBP-2500 deve distinguir internalização, localização, integridade, atividade e recuperação celular. Não demonstra manutenção integrada ou longevidade humana.",
+      "source": {
+        "name": "Li et al., Endolysosomal damage promotes intraluminal protein condensate formation that limits cytosolic leakage, Nature Cell Biology (2026)",
+        "url": "https://doi.org/10.1038/s41556-026-02119-z"
+      }
+    },
+    {
       "id": "2026-12-21-transporte-molecular-cerebral",
       "title": "Transporte molecular seletivo através da barreira hematoencefálica: plataformas de transcitose e evidência clínica",
       "published_at": "2026-12-21",
