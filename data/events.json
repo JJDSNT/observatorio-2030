@@ -2,6 +2,47 @@
   "updated": "2026-12-22",
   "events": [
     {
+      "id": "evt-2026-12-22-starship-flight16-full-recovery",
+      "date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22",
+      "recorded_at": "2026-12-22",
+      "updated_at": "2026-12-22",
+      "topic": "cislunar",
+      "status": "confirms",
+      "title": "Starship alcança a recuperação integral: a corrida mundial pela reutilização de lançadores orbitais",
+      "summary": "Em 21–22/12/2026, o Flight 16 da Starship recuperou separadamente os dois estágios na mesma missão orbital, primeiro o Super Heavy V3 e depois a Ship 43, após cerca de 22 horas em órbita e implantação de 24 satélites Starlink V3. Reuters e Associated Press confirmaram a dupla captura. A China também avançou: em 10/07, o Long March 10B recuperou o primeiro estágio em plataforma marítima com rede; em 19/08, o Zhuque-3 Y2 recuperou o primeiro estágio em terra e colocou o Honghu-03 em órbita. Não foi identificada nas fontes consultadas demonstração chinesa equivalente de recuperação dos dois estágios na mesma missão.",
+      "impact": "Confirma substancialmente a trajetória de desenvolvimento de transporte orbital reutilizável, potencial habilitador de estações comerciais, manufatura em microgravidade, computação orbital e logística cislunar. Recuperação integral não equivale a reutilização integral: ainda é necessário demonstrar novo voo de ambos os estágios recuperados, manutenção, cadência, confiabilidade e custos. Transferência criogênica orbital entre veículos permanece um marco separado a acompanhar. A concorrência chinesa reforça a natureza internacional da tendência. Não há fundamento para antecipar os prazos da timeline.",
+      "timeline": [
+        "2026 — Recuperação dos dois estágios em uma missão orbital; China demonstra recuperação de primeiros estágios.",
+        "2027 — Acompanhar inspeções, novos voos de hardware recuperado, cadência e transferência de propelente.",
+        "2028–2030 — Avaliar reutilização recorrente, custos efetivos e aplicações orbitais e cislunares."
+      ],
+      "maturity": "Demonstração experimental em escala real confirmada por cobertura jornalística independente; relatório técnico pós-voo não analisado. Reutilização integral recorrente e viabilidade econômica ainda não demonstradas pelas fontes consultadas.",
+      "source": {
+        "name": "Reuters — primeira recuperação integral de lançador orbital (22/12/2026)",
+        "url": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/"
+      },
+      "related_sources": [
+        {
+          "name": "Associated Press — dupla captura da Starship",
+          "url": "https://apnews.com/article/40de4c4b968b6d17f1c874b0c1ea680d"
+        },
+        {
+          "name": "Space.com — lançamento, recuperação do Super Heavy e implantação de satélites",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+        },
+        {
+          "name": "Xinhua / SCIO — recuperação do Zhuque-3 e precedente Long March 10B",
+          "url": "https://english.scio.gov.cn/chinavoices/2026-08/19/content_118654353.html"
+        },
+        {
+          "name": "Associated Press — recuperação chinesa",
+          "url": "https://apnews.com/article/7280ab07f29771e2034a917ff679e1a6"
+        }
+      ]
+    },
+    {
       "id": "evt-2026-12-15-commercial-space-stations",
       "date": "2026-12-22",
       "event_date": "2026-12-15",
