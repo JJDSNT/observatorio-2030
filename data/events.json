@@ -2,6 +2,43 @@
   "updated": "2026-12-22",
   "events": [
     {
+      "id": "evt-2026-12-15-commercial-space-stations",
+      "date": "2026-12-22",
+      "event_date": "2026-12-15",
+      "published_at": "2026-12-22",
+      "recorded_at": "2026-12-22",
+      "updated_at": "2026-12-22",
+      "topic": "cislunar",
+      "status": "confirms",
+      "title": "Da ISS à economia orbital: a emergência das estações espaciais comerciais",
+      "summary": "Em 15/12/2026, a Vast apresentou sua proposta Haven Station ao programa Commercial LEO Destinations da NASA e divulgou avanços de integração da Haven-1: mais de 300 tubulações instaladas, subsistemas pressurizados de suporte à vida integrados e aguardando testes de conjunto, integração térmica e verificação de software de voo em andamento. A missão precursora Haven Demo validou subsistemas em órbita e encerrou-se em fevereiro de 2026. A meta de lançamento da Haven-1 em 2027 já havia sido divulgada em janeiro; a novidade é o progresso industrial e a proposta de módulos padronizados. A NASA também apoia o desenvolvimento de Axiom Station, Starlab e Orbital Reef, por diferentes mecanismos.",
+      "impact": "O avanço reforça a perspectiva de transição da infraestrutura orbital estatal para serviços comerciais contratáveis, complementando os registros de manufatura em microgravidade e computação orbital. A padronização modular e a validação incremental podem reduzir riscos e custos, mas ainda não demonstram sustentabilidade econômica. Acompanhar qualificação integrada, lançamento, missões tripuladas, segurança, ocupação contínua, contratos efetivos e continuidade pós-ISS. A proposta da Vast não equivale à seleção pela NASA; memorandos e cartas de intenção não equivalem a receita contratada. Não há fundamento para antecipar a timeline.",
+      "timeline": [
+        "2026 — Integração de hardware e proposta comercial à NASA.",
+        "2027 — Meta de lançamento da Haven-1; acompanhar qualificação e operação tripulada.",
+        "2028–2030 — Acompanhar expansão modular, certificação e continuidade de serviços após a ISS; sem revisão de prazos."
+      ],
+      "maturity": "Hardware em integração terrestre e subsistemas precursores demonstrados em órbita; estação tripulada ainda não operacional. Cronogramas empresariais e sustentabilidade comercial não comprovados.",
+      "source": {
+        "name": "Vast — proposta ao Commercial LEO Destinations e progresso da Haven-1 (15/12/2026)",
+        "url": "https://www.vastspace.com/updates/vast-submits-proposal-to-nasas-commercial-leo-destinations-cld-program"
+      },
+      "related_sources": [
+        {
+          "name": "NASA — Commercial Space Stations",
+          "url": "https://www.nasa.gov/humans-in-space/commercial-space/commercial-space-stations/"
+        },
+        {
+          "name": "Vast — início da integração e cronograma original (20/01/2026)",
+          "url": "https://www.vastspace.com/updates/vast-advances-haven-1-into-integration-phase"
+        },
+        {
+          "name": "Exame — previsão de lançamento em 2027",
+          "url": "https://exame.com/ciencia/a-primeira-estacao-espacial-privada-do-mundo-deve-ser-lancada-em-2027/"
+        }
+      ]
+    },
+    {
       "id": "evt-2026-12-16-axiom-kepler-orbital-live-migration",
       "date": "2026-12-22",
       "event_date": "2026-12-16",
