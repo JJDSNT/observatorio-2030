@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "events": [
+    {
+      "id": "evt-2026-12-21-frontier-models-physical-intelligence",
+      "date": "2026-12-22",
+      "event_date": "2026-12-21",
+      "published_at": "2026-12-22",
+      "recorded_at": "2026-12-22",
+      "updated_at": "2026-12-22",
+      "topic": "agi",
+      "status": "confirms",
+      "title": "Da inteligência linguística à inteligência física: a convergência entre modelos generalistas, modelos de mundo e robótica",
+      "summary": "A Anthropic apresentou Claude Opus 5.6 e Sonnet 5.6 em 21/12. Nos testes divulgados, Opus 5.6 passou de 65,3% para 91,4% no BenchCAD 2.1 com ferramentas e de 39,4% para 82,2% no RoboDojo Sim em relação ao Opus 5.5. No mesmo relatório, Astra 6.3 e Gemini 4 Neon obtiveram 75,5% e 44,2% no RoboDojo Sim, respectivamente, em execuções da própria Anthropic com diferenças metodológicas. O novo Opus resolveu um quebra-cabeça digital em cinco de cinco tentativas contra zero do antecessor e obteve aprovação automatizada em três de cinco projetos de placa que funciona como motor elétrico; as placas não foram fabricadas. A geração de modelos 3D e simuladores por software e a operação visual do Blender ilustram competências espaciais em tarefas distintas, sem comprovar um modelo físico interno.",
+      "impact": "A evolução fortalece a previsão de automação cognitiva digital em 2027 e de convergência entre IA e robótica em 2030. Duas estratégias complementares merecem acompanhamento: competências espaciais de modelos generalistas, capazes de operar ferramentas e formular projetos, e modelos de mundo especializados, como Genie, voltados à previsão de estados e ao planejamento. Uma arquitetura híbrida que integre percepção, previsão, ação, verificação e aprendizagem é hipótese tecnológica, não resultado demonstrado. Avaliar separadamente geometria, movimento, física, causalidade e controle sensório-motor; exigir testes independentes, generalização fora da distribuição, transferência para robôs reais, segurança e aprendizagem contínua. Não há base para antecipar AGI ou alterar a timeline.",
+      "timeline": [
+        "2026 — Evidência experimental de progresso em raciocínio espacial digital e robótica simulada.",
+        "2027 — Reforça a perspectiva de automação cognitiva e agentes de engenharia digital.",
+        "2028–2029 — Acompanhar validação física independente e transferência entre tarefas e disciplinas.",
+        "2030 — Reforça a hipótese de convergência entre inteligência digital e ação física, sem revisão de prazo."
+      ],
+      "maturity": "Avaliações e demonstrações do fabricante, com ferramentas digitais e simulação; não constituem validação independente comparável, fabricação física, implantação robótica ou demonstração de AGI.",
+      "source": {
+        "name": "Anthropic — Claude Opus 5.6 and Claude Sonnet 5.6 (21/12/2026)",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      "related_sources": [
+        {
+          "name": "UOL — atualização dos modelos Claude e ferramenta 3D (22/12/2026)",
+          "url": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/22/anthropic-atualiza-modelos-claude-e-adiciona-ferramenta-para-criar-objetos-3d.ghtm"
+        }
+      ]
+    },
     {
       "id": "evt-2026-12-20-ai-verifiable-mathematical-discovery",
       "date": "2026-12-20",
