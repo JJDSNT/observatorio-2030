@@ -2,6 +2,35 @@
   "updated": "2026-12-22",
   "events": [
     {
+      "id": "evt-2026-12-16-axiom-kepler-orbital-live-migration",
+      "date": "2026-12-22",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-22",
+      "recorded_at": "2026-12-22",
+      "updated_at": "2026-12-22",
+      "topic": "cislunar",
+      "status": "confirms",
+      "title": "A emergência da nuvem orbital: da computação embarcada à infraestrutura distribuída no espaço",
+      "summary": "Em 16/12/2026, a Axiom Space anunciou a migração em órbita de uma carga computacional ativa e criptografada entre dois satélites da rede óptica da Kepler Communications, sem interrupção reportada. O software de orquestração e criptografia pós-quântica opera sobre infraestrutura já lançada. O experimento sucede a validação de comunicação entre nós e a demonstração terrestre de criptografia de outubro. Segundo a empresa, os satélites estabelecem chaves diretamente, sem depender de estação terrestre durante a transferência. O marco complementa os registros anteriores de inferência orbital e infraestrutura computacional, acrescentando mobilidade de cargas entre nós.",
+      "impact": "A demonstração fortalece a hipótese de infraestrutura computacional orbital distribuída: cargas poderão ser realocadas conforme energia, temperatura e conectividade. A Axiom pretende oferecer serviços a clientes em 2027 e ampliar a malha para outras constelações. São metas, não serviços comprovados. Acompanhar latência e volume de migração, continuidade efetiva, desempenho, consumo integral, radiadores, radiação, segurança, algoritmos criptográficos, custos de lançamento e operação, manutenção, detritos e reprodução independente. Não comprova treinamento distribuído de modelos de fronteira, datacenters de megawatts ou competitividade econômica terrestre. Linha transversal orbital-computing-infrastructure, também relevante para IA.",
+      "timeline": [
+        "2026 — Demonstração orbital de migração ativa entre satélites, segundo os desenvolvedores.",
+        "2027 — Meta empresarial de oferta comercial de comunicação e orquestração criptografadas; acompanhar contratos executados e métricas operacionais.",
+        "2028–2030 — Avaliar expansão entre constelações, resiliência, escala e viabilidade econômica; reforça a trajetória sem revisão de prazos."
+      ],
+      "maturity": "Demonstração experimental em órbita reportada pelos desenvolvedores; métricas detalhadas, auditoria externa de segurança, reprodução independente e serviço comercial recorrente não estabelecidos pelas fontes consultadas.",
+      "source": {
+        "name": "Axiom Space — demonstração orbital de migração ativa e criptografia pós-quântica (16/12/2026)",
+        "url": "https://www.axiomspace.com/release/axiom-space-demonstrates-post-quantum-encrypted-ai-workload-orchestration-and-live-migration-on-kepler-satellites"
+      },
+      "related_sources": [
+        {
+          "name": "Axiom Space — validação anterior dos nós orbitais",
+          "url": "https://www.axiomspace.com/release/axiom-space-kepler-ready-orbital-computing-for-quantum-era"
+        }
+      ]
+    },
+    {
       "id": "evt-2026-12-21-frontier-models-physical-intelligence",
       "date": "2026-12-22",
       "event_date": "2026-12-21",
