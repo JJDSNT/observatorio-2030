@@ -2,6 +2,43 @@
   "updated": "2026-12-22",
   "events": [
     {
+      "id": "evt-2026-11-10-embodied-neuromorphic-intelligence",
+      "date": "2026-12-22",
+      "event_date": "2026-11-10",
+      "published_at": "2026-12-22",
+      "recorded_at": "2026-12-22",
+      "updated_at": "2026-12-22",
+      "topic": "robotics",
+      "status": "confirms",
+      "title": "Inteligência corporal artificial: a convergência entre cognição, computação neuromórfica e morfologia robótica",
+      "summary": "Em novembro de 2026, Alexander A. Wolf apresentou em preprint unidades de processamento oscilatório (OPUs), com operações lógicas, memória associativa e decisões em malha fechada com pesos sinápticos fixos. Em abril, Eames et al. demonstraram a orquestração neural de múltiplos componentes no Loihi 2, incluindo atenção, memória e controle visual, com potência dinâmica de 0,67 W e latência média de 88 ms por etapa. O direcionamento visual em simulação teve 68% de sucesso em 250 ensaios; a inserção física teve 70% de sucesso com componentes simulados e Loihi 1, não com a integração completa do Loihi 2. Em março, D’Angelo et al. propuseram uma plataforma aberta para avaliação de agentes neuromórficos incorporados e robótica flexível.",
+      "impact": "A síntese complementa as publicações anteriores sobre modelos de mundo, memória robótica, substratos neuromórficos e atuação bioinspirada. Propõe como hipótese quatro dimensões complementares: cognição deliberativa, previsão física, controle sensório-motor neuromórfico e inteligência morfológica. Acompanhar integração física, energia do sistema completo, latência, robustez, generalização, plasticidade persistente e benchmarks reproduzíveis. Memória dinâmica com pesos fixos não comprova aquisição autônoma de competências. Linhas existentes: continual-learning-neuromorphic-intelligence, world-models-physical-ai e biomimetic-biohybrid-actuation. Reforça a trajetória sem revisão de prazos.",
+      "timeline": [
+        "2026 — Demonstrações experimentais de componentes neuromórficos e proposta de benchmarks físicos.",
+        "2027–2028 — Acompanhar integração completa com robôs físicos e comparação energética em tarefas equivalentes.",
+        "2029–2030 — Avaliar convergência de cognição, previsão, controle adaptativo e morfologia em sistemas de propósito geral."
+      ],
+      "maturity": "Artigos revisados por pares sobre orquestração e proposta de benchmark; OPUs em preprint, cujo resumo foi consultado. A integração das quatro dimensões é hipótese editorial, não resultado experimental. Não há demonstração de aprendizagem contínua generalizada nem de economia energética do robô completo.",
+      "source": {
+        "name": "Wolf — Oscillatory Processing Units as a computing substrate for biomimetic intelligence (10/11/2026)",
+        "url": "https://arxiv.org/abs/2611.13840"
+      },
+      "related_sources": [
+        {
+          "name": "Eames et al. — The more the merrier: running multiple neuromorphic components on-chip for robotic control",
+          "url": "https://doi.org/10.1088/2634-4386/ae4a47"
+        },
+        {
+          "name": "D’Angelo et al. — A benchmarking framework for embodied neuromorphic agents",
+          "url": "https://doi.org/10.1038/s42256-026-01197-w"
+        },
+        {
+          "name": "ActiveBraid — plataforma aberta",
+          "url": "https://github.com/ActiveBraid/ActiveBraidCrawler"
+        }
+      ]
+    },
+    {
       "id": "evt-2026-12-22-starship-flight16-full-recovery",
       "date": "2026-12-22",
       "event_date": "2026-12-22",
