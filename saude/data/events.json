@@ -2,6 +2,21 @@
   "updated": "2026-12-23",
   "events": [
     {
+      "id": "2026-12-23-bioquantica-spin",
+      "title": "Biologia quântica experimental: sensoriamento e controle molecular por dinâmica de spin",
+      "published_at": "2026-12-23",
+      "topic": "molecular",
+      "stage": "Síntese científica · biologia quântica fundamental",
+      "summary": "Nature (2026, https://doi.org/10.1038/s41586-026-10282-4) demonstrou modulação por campos magnéticos estáticos e radiofrequência da fluorescência de proteínas em C. elegans transgênicos, com coerência de pares de radicais inferida superior a 4 ns. Nature (21/01/2026, https://doi.org/10.1038/s41586-025-09971-3) demonstrou ressonância magnética detectada opticamente em bactérias vivas expressando MagLOV, à temperatura ambiente e com resolução de célula individual. Meng et al. (Nature Biotechnology, 29/05/2026, https://doi.org/10.1038/s41587-026-03158-5) demonstraram manipulação por radiofrequência de pares de radicais em flavoproteínas e modulação espacial de fotoluminescência.",
+      "limitations": "Síntese retrospectiva de trabalhos de 2026, não notícia desta semana. Coerência inferida não equivale a demonstração de emaranhamento persistente. Não demonstram rejuvenescimento, reparação neuronal, controle terapêutico de expressão gênica ou consciência quântica. Magnitudes de modulação, segurança crônica e replicação independente específica não auditadas.",
+      "barrier": "Observar e modular processos moleculares seletivamente em ambientes biológicos vivos.",
+      "impact": "Favorável como avanço fundamental e habilitador de instrumentação; não constitui evidência direta de extensão da vida. Investigar sensores e atuadores dependentes de spin como alternativas candidatas às camadas de observação e atuação da MBP-2500, exigindo comparação com técnicas clássicas, seletividade, segurança e desfechos funcionais.",
+      "source": {
+        "name": "Magnetic resonance control of spin-correlated radical pair dynamics in vivo, Nature (2026)",
+        "url": "https://doi.org/10.1038/s41586-026-10282-4"
+      }
+    },
+    {
       "id": "2026-12-23-edicao-genoma-mitocondrial",
       "title": "Manutenção do genoma mitocondrial: edição seletiva e recuperação funcional neuronal",
       "published_at": "2026-12-23",
