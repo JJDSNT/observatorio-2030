@@ -2,6 +2,21 @@
   "updated": "2026-12-23",
   "events": [
     {
+      "id": "2026-12-23-renovacao-mitocondrial-sucessiva",
+      "title": "Renovação mitocondrial sucessiva: persistência funcional, heteroplasmia e segurança cumulativa",
+      "published_at": "2026-12-23",
+      "topic": "molecular",
+      "stage": "Síntese científica · experimental e análise crítica",
+      "summary": "Scientific Reports (2026, https://doi.org/10.1038/s41598-026-51402-4) investigou PN-101 em fibroblastos derivados de pacientes com mutação mitocondrial m.1555A>G. A alteração favorável da proporção de DNA mitocondrial normal após uma administração foi transitória; administrações repetidas mantiveram e ampliaram a alteração em cultura. A análise After delivery (https://doi.org/10.1002/ctm2.70857) distingue suporte energético transitório de correção genética duradoura. Recomendações de consenso (https://doi.org/10.1038/s42255-024-01200-x) reconhecem que benefícios podem decorrer de mitofagia e biogênese endógenas, sem integração permanente. Análise crítica recente (https://pmc.ncbi.nlm.nih.gov/articles/PMC13781119/) questiona a suficiência quantitativa e a persistência do enxerto in vivo.",
+      "limitations": "Resultados de doses repetidas em cultura não demonstram manutenção neuronal ou eficácia clínica. Magnitudes e intervalos exatos não auditados nesta rodada. Segurança imunológica cumulativa, compatibilidade mitonuclear, heteroplasmia, destino das organelas e replicação independente permanecem em aberto. As análises críticas não constituem demonstração de ineficácia universal.",
+      "barrier": "Manter função mitocondrial por intervenções sucessivas sem deterioração genética, energética ou imunológica cumulativa.",
+      "impact": "Condicionado: demonstra possibilidade de modulação repetida em cultura, mas evidencia que persistência funcional e segurança precisam ser verificadas separadamente. Para Q01 e Q05, comparar reparação endógena, suplementação transitória e substituição seletiva; exigir benefício funcional longitudinal e controles de dano cumulativo. Não demonstra manutenção indefinida.",
+      "source": {
+        "name": "Therapeutic potential of mitochondrial transfer in reversing mutant-to-wild-type mtDNA ratio and improving mitochondrial dysfunction in 1555A>G mtDNA mutation-associated hearing loss, Scientific Reports (2026)",
+        "url": "https://doi.org/10.1038/s41598-026-51402-4"
+      }
+    },
+    {
       "id": "2026-12-23-transplante-mitocondrial-seletivo",
       "title": "Transplante mitocondrial seletivo e preservação de neurônios existentes",
       "published_at": "2026-12-23",
