@@ -2,6 +2,21 @@
   "updated": "2026-12-23",
   "events": [
     {
+      "id": "2026-12-23-transplante-mitocondrial-seletivo",
+      "title": "Transplante mitocondrial seletivo e preservação de neurônios existentes",
+      "published_at": "2026-12-23",
+      "topic": "molecular",
+      "stage": "Síntese científica · pré-clínica",
+      "summary": "Ayupov et al. (Nature, 15/04/2026, https://doi.org/10.1038/s41586-026-10391-0) demonstraram direcionamento de mitocôndrias por ligantes proteicos. Em neurônios humanos induzidos, 91% apresentaram sinal do doador contra 11% no controle. Em células ganglionares retinianas murinas, 81,9% contra 7,7%; dez dias após lesão do nervo óptico, a sobrevivência celular foi 46,8% maior em relação ao controle com tampão, com maior densidade de células responsivas à luz. Ashok et al. (Free Radical Biology and Medicine, online 06/04/2026, edição 01/08/2026, https://doi.org/10.1016/j.freeradbiomed.2026.03.069) observaram preservação neuronal, respostas eletrofisiológicas e regeneração axonal em modelo murino após transplante mitocondrial, com evidência de participação da fusão mitocondrial.",
+      "limitations": "Síntese retrospectiva, não notícia de dezembro. Modelos de lesão ocular e células cultivadas não demonstram eficácia em demências, preservação de memória, recuperação visual comportamental ou manutenção secular. Sinal do doador não equivale isoladamente a integração funcional. Durabilidade, destino do DNA mitocondrial, segurança de doses repetidas e acesso ao cérebro permanecem em aberto. O segundo estudo oferece convergência independente, não replicação específica do MitoCatch.",
+      "barrier": "Restaurar capacidade energética e função de neurônios existentes sem substituí-los.",
+      "impact": "Favorável e condicionado: reforça a viabilidade pré-clínica da suplementação mitocondrial seletiva, complementando Q01 e Q05 da metodologia e a camada energética da MBP-2500. A hipótese própria de manutenção repetida exige avaliação longitudinal de função, integração, imunidade e dano cumulativo; não foi demonstrada.",
+      "source": {
+        "name": "Ayupov et al., Cell-type-targeted mitochondrial transplantation rescues cell degeneration, Nature (2026)",
+        "url": "https://doi.org/10.1038/s41586-026-10391-0"
+      }
+    },
+    {
       "id": "2026-12-23-evolucao-metodologica",
       "title": "IMORTAIS 2500: da observação científica à engenharia conceitual da longevidade",
       "published_at": "2026-12-23",
