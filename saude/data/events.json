@@ -2,6 +2,21 @@
   "updated": "2026-12-23",
   "events": [
     {
+      "id": "2026-12-23-persistencia-memoria",
+      "title": "Limites da continuidade informacional: persistência, inacessibilidade e perda de memória",
+      "published_at": "2026-12-23",
+      "topic": "neuro",
+      "stage": "Síntese crítica · neurociência experimental",
+      "summary": "Tsokas et al. (Science Advances, 26/06/2024, https://doi.org/10.1126/sciadv.adl0030) demonstraram manutenção de memória espacial de um mês apesar da renovação de PKMζ, dependente de sua interação com KIBRA; antagonistas dessa interação prejudicaram memória estabelecida sem alteração mensurável da transmissão sináptica basal. Kauwe et al. (JCI, 01/02/2024, https://doi.org/10.1172/JCI169064) restauraram plasticidade e desempenho de memória em camundongos com tau patológica por CT-KIBRA, sem impedir perda sináptica ou reduzir tau. Estudo de 2017 (https://pubmed.ncbi.nlm.nih.gov/29078397/) recuperou por optogenética memória experimental inacessível por pelo menos oito dias após indução de amnésia. Revisão crítica (2020, https://doi.org/10.1146/annurev-neuro-091319-024636) apresenta evidências de perda de armazenamento em outros modelos e limitações de testes comportamentais.",
+      "limitations": "Síntese retrospectiva, não notícia recente. Modelos animais de memória específica não demonstram preservação autobiográfica humana, recuperação de informação destruída ou continuidade subjetiva. Recuperação comportamental não prova conservação integral do conteúdo original. Replicação independente e segurança longitudinal não auditadas.",
+      "barrier": "O09/O13: preservar informação funcional durante renovação molecular e distinguir falha de acesso de perda de armazenamento.",
+      "impact": "Misto: a renovação molecular é compatível com persistência de certas memórias, mas a integridade neuronal basal não garante sua conservação. Hipótese conceitual: manutenção cerebral deve preservar relações funcionais e capacidade de aprendizagem, não congelar todas as sinapses ou impedir esquecimento fisiológico. Exigir testes longitudinais de memórias anteriores à intervenção, aprendizagem nova e efeitos cumulativos. Não demonstra reversibilidade universal da perda informacional.",
+      "source": {
+        "name": "Tsokas et al., KIBRA anchoring the action of PKMζ maintains the persistence of memory, Science Advances (2024)",
+        "url": "https://doi.org/10.1126/sciadv.adl0030"
+      }
+    },
+    {
       "id": "2026-12-23-limites-mutacoes-somaticas",
       "title": "Limites condicionais da longevidade: mutações somáticas e vulnerabilidade dos neurônios",
       "published_at": "2026-12-23",
