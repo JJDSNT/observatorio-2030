@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "events": [
+    {
+      "id": "2026-12-23-evolucao-metodologica",
+      "title": "IMORTAIS 2500: da observação científica à engenharia conceitual da longevidade",
+      "published_at": "2026-12-23",
+      "topic": "molecular",
+      "stage": "Editorial · evolução metodológica",
+      "summary": "O IMORTAIS 2500 nasceu com uma pergunta: seria possível alcançar a imortalidade técnica biologicamente contínua até 2500? Inicialmente, acompanhávamos descobertas científicas e avaliávamos sua contribuição para essa hipótese. Ao longo de 63 publicações, percebemos que pesquisas aparentemente independentes poderiam ser compreendidas como partes de um problema comum: manter um organismo funcional ao longo do tempo, preservando sua continuidade biológica e sua identidade. A regeneração de tecidos, o rejuvenescimento epigenético, a prevenção do câncer e a substituição de órgãos passaram a dialogar com a preservação da memória, a homeostase cerebral e a manutenção intracelular. Dessa convergência surgiu a arquitetura conceitual MBP-2500, que organiza capacidades de produção de energia, coordenação, observação, logística, reciclagem, autorrenovação e segurança. Não se trata de uma tecnologia existente, mas de uma maneira de formular perguntas sobre o que precisaria ser desenvolvido e validado. A partir deste marco, o projeto reconhece duas vertentes complementares: o monitoramento independente da ciência e a investigação conceitual própria. A primeira continuará a acompanhar resultados positivos, negativos e contraditórios, sem subordinar a seleção de evidências às nossas hipóteses. A segunda buscará integrar conhecimentos, explicitar lacunas, formular requisitos e hipóteses testáveis, inclusive quando isso exigir revisar ou abandonar propostas anteriores. A comunicação distinguirá descobertas publicadas por terceiros, sínteses interpretativas do projeto e proposições próprias. Não é uma mudança de objetivo, mas uma ampliação do método: além de perguntar se a imortalidade técnica poderá ser possível, passamos a perguntar quais condições seriam necessárias para torná-la possível.",
+      "limitations": "Este é um editorial metodológico, não um novo resultado científico. A arquitetura MBP-2500 não foi validada experimentalmente como sistema integrado. A originalidade mundial das proposições não foi estabelecida por revisão sistemática. O horizonte de 2500 é uma hipótese prospectiva, não uma previsão demonstrada. Evidências contrárias devem receber o mesmo escrutínio que evidências favoráveis.",
+      "barrier": "Transformar descobertas fragmentadas em questões de pesquisa coerentes, sem confundir integração conceitual com demonstração de viabilidade biológica.",
+      "impact": "Metodológico, não empírico: formaliza a coexistência de observação científica independente e engenharia conceitual. Não aumenta por si só a plausibilidade da tese 2500; estabelece critérios para investigá-la com maior rigor.",
+      "source": {
+        "name": "IMORTAIS 2500 — acervo científico e arquitetura conceitual MBP-2500",
+        "url": "https://github.com/JJDSNT/observatorio-2030/blob/main/saude/arquitetura-mbp-2500.md"
+      }
+    },
     {
       "id": "2026-12-21-logistica-intracelular",
       "title": "Logística molecular intracelular: entrega funcional de proteínas e preservação das defesas endolisossomais",
