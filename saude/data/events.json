@@ -2,6 +2,21 @@
   "updated": "2026-12-23",
   "events": [
     {
+      "id": "2026-12-23-automanutencao-mitocondrial",
+      "title": "Automanutenção mitocondrial: coordenação entre organelas, proteostase e estabilidade genética",
+      "published_at": "2026-12-23",
+      "topic": "molecular",
+      "stage": "Síntese científica · experimental e genômica humana",
+      "summary": "Hees et al. (Nature Communications, 20/11/2026, https://doi.org/10.1038/s41467-026-79754-5) identificaram a participação da chaperona DNAJB6 no transporte de PINK1 entre retículo endoplasmático e mitocôndrias neuronais; sua perda comprometeu a mitofagia. Frontiers in Aging Neuroscience (2026, https://doi.org/10.3389/fnagi.2026.1903701) observou eliminação incompleta de mitocôndrias danificadas em neurônios diretamente reprogramados de doadores de 11 a 91 anos. Nature Genetics (02/12/2026, https://doi.org/10.1038/s41588-026-02858-7) analisou 4.049 colônias hematopoéticas de 12 indivíduos e 3.831 genomas de outros tecidos; estimou replicação do mtDNA a cada 4–18 semanas em células-tronco sanguíneas adultas e acúmulo de cerca de 0,008 mutações pontuais por genoma por ano. Nature Communications (18/12/2026, https://doi.org/10.1038/s41467-026-81304-y) demonstrou em modelos celulares que erros de tradução mitocondrial induzem estresse, secreção de citocinas e alterações metabólicas, além da deficiência energética.",
+      "limitations": "Estudos de mecanismos celulares e genômica humana, não ensaios de rejuvenescimento. Não demonstram coordenação terapêutica integrada, reparação do mtDNA neuronal, segurança de intervenções repetidas ou preservação cognitiva. A inibição experimental da tradução mitocondrial não constitui recomendação terapêutica. Replicação independente e magnitudes dos desfechos celulares não auditadas. Revisão Nature Metabolism (https://doi.org/10.1038/s42255-026-01563-3) já descreve controle de qualidade integrado; não reivindicamos originalidade desse conceito.",
+      "barrier": "Preservar a capacidade endógena de renovar mitocôndrias funcionais sem acumular alterações genéticas, resíduos ou estresse proteotóxico.",
+      "impact": "Favorável e condicionado: fundamenta a investigação de gargalos específicos de manutenção em Q01 e Q05. A hipótese própria é que intervenções adaptadas ao gargalo funcional podem superar a estimulação isolada de uma via; requer comparação experimental com controles, medidas de fluxo de reciclagem, função energética, estabilidade genética e segurança. Não demonstra manutenção indefinida.",
+      "source": {
+        "name": "Hees et al., ER-associated biogenesis of PINK1 preprotein for neuronal mitophagy, Nature Communications (2026)",
+        "url": "https://doi.org/10.1038/s41467-026-79754-5"
+      }
+    },
+    {
       "id": "2026-12-23-renovacao-mitocondrial-sucessiva",
       "title": "Renovação mitocondrial sucessiva: persistência funcional, heteroplasmia e segurança cumulativa",
       "published_at": "2026-12-23",
