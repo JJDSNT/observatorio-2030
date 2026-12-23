@@ -2,6 +2,21 @@
   "updated": "2026-12-23",
   "events": [
     {
+      "id": "2026-12-23-edicao-genoma-mitocondrial",
+      "title": "Manutenção do genoma mitocondrial: edição seletiva e recuperação funcional neuronal",
+      "published_at": "2026-12-23",
+      "topic": "molecular",
+      "stage": "Síntese científica · experimental e pré-clínica",
+      "summary": "Kim et al. (Nature Communications, 23/11/2025, https://doi.org/10.1038/s41467-025-66600-3; correção editorial 26/10/2026) demonstraram correção da mutação MT-ND4 G11778A por TALEDs em modelo murino de neuropatia óptica hereditária de Leber, com recuperação de função visual, e correção em células derivadas de pacientes. Editores DddA11 apresentaram mutações fora do alvo e arresto embrionário durante geração do modelo. Nature Biotechnology (edições de 2026, publicação online em 2025, https://doi.org/10.1038/s41587-025-02685-x e https://doi.org/10.1038/s41587-025-02608-w) relatou edição de até 87% em células humanas, aumento médio de 3,2 vezes na edição seletiva de fita com editores aperfeiçoados e exploração do reparo por excisão de bases para melhorar especificidade. Revisão Nature Reviews Bioengineering (26/08/2026, https://doi.org/10.1038/s44222-026-00488-6) distingue eliminação seletiva de genomas mutantes e correção direta de bases.",
+      "limitations": "Síntese retrospectiva, não descoberta de dezembro. Não demonstra eficácia clínica, correção universal de mutações, manutenção neuronal repetida ou preservação de memória. Eficiência de edição não equivale a recuperação funcional. Efeitos fora do alvo, entrega ao SNC, estabilidade de heteroplasmia, segurança de doses repetidas e replicação independente permanecem em aberto. Magnitude da recuperação visual e conteúdo da correção editorial não auditados nesta rodada.",
+      "barrier": "Corrigir defeitos genéticos mitocondriais em células existentes sem comprometer sua função ou estabilidade genética.",
+      "impact": "Favorável e condicionado: demonstra correção genética com recuperação funcional em modelo animal de doença definida. Para Q01 e Q05, propõe comparar e coordenar edição, eliminação seletiva de genomas, renovação endógena e suplementação externa conforme o dano. Essa integração é hipótese conceitual, não resultado demonstrado.",
+      "source": {
+        "name": "Kim et al., In vivo mitochondrial base editing restores genotype and visual function in a mouse model of LHON, Nature Communications (2025)",
+        "url": "https://doi.org/10.1038/s41467-025-66600-3"
+      }
+    },
+    {
       "id": "2026-12-23-automanutencao-mitocondrial",
       "title": "Automanutenção mitocondrial: coordenação entre organelas, proteostase e estabilidade genética",
       "published_at": "2026-12-23",
