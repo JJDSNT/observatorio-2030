@@ -2,6 +2,21 @@
   "updated": "2026-12-23",
   "events": [
     {
+      "id": "2026-12-23-sustentabilidade-informacional",
+      "title": "Sustentabilidade informacional cerebral: estabilidade, plasticidade e aprendizagem contínua",
+      "published_at": "2026-12-23",
+      "topic": "neuro",
+      "stage": "Síntese crítica · neurociência experimental e modelagem",
+      "summary": "Nature Neuroscience (2025, https://doi.org/10.1038/s41593-025-01986-3) investiga representações hipocampais e o dilema estabilidade-plasticidade. Akers et al. (Science, 2014, https://doi.org/10.1126/science.1248903) demonstraram esquecimento induzido pelo aumento da neurogênese após aprendizagem em camundongos. Richards e Frankland (Neuron, 2017, https://doi.org/10.1016/j.neuron.2017.04.037) discutem o papel adaptativo do esquecimento. Scientific Reports (2022, https://doi.org/10.1038/s41598-022-16407-9) modela aprendizagem contínua e reativação estocástica, produzindo persistência de memórias superior à duração das alterações sinápticas individuais.",
+      "limitations": "Síntese retrospectiva, não descoberta recente. Modelagem não demonstra capacidade ilimitada nem aprendizagem secular humana. Resultados animais não estabelecem efeito equivalente da neurogênese humana. Não há estimativa validada de saturação cerebral secular.",
+      "barrier": "O09/O15: conciliar preservação de memória, plasticidade, reorganização e aprendizagem durante manutenção prolongada.",
+      "impact": "Hipótese conceitual: preservar capacidade de aprendizagem e continuidade autobiográfica funcional, sem exigir retenção integral de experiências ou congelamento sináptico. Testar retenção de memórias anteriores, aquisição de novas, interferência, generalização e flexibilidade após ciclos de manutenção. Revisar se regeneração ou estabilização causar deterioração cumulativa. Impacto indeterminado sobre viabilidade secular.",
+      "source": {
+        "name": "Formation of an expanding memory representation in the hippocampus, Nature Neuroscience (2025)",
+        "url": "https://doi.org/10.1038/s41593-025-01986-3"
+      }
+    },
+    {
       "id": "2026-12-23-persistencia-memoria",
       "title": "Limites da continuidade informacional: persistência, inacessibilidade e perda de memória",
       "published_at": "2026-12-23",
