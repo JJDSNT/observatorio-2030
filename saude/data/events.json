@@ -2,6 +2,21 @@
   "updated": "2026-12-23",
   "events": [
     {
+      "id": "2026-12-23-limites-mutacoes-somaticas",
+      "title": "Limites condicionais da longevidade: mutações somáticas e vulnerabilidade dos neurônios",
+      "published_at": "2026-12-23",
+      "topic": "molecular",
+      "stage": "Síntese crítica · modelagem teórica e genômica humana",
+      "summary": "Efimov et al. (npj Aging, 25/06/2026, https://doi.org/10.1038/s41514-026-00421-6) estimaram, em modelo que elimina outros mecanismos de envelhecimento mas mantém mutações somáticas, mediana de vida de 146–194 anos e máximo simulado de 210–557 anos conforme dependências entre órgãos. O modelo exclui transplantes e intervenções contra mutações. Nature (2025, https://doi.org/10.1038/s41586-025-09435-8) estimou acúmulo de 15,1 variantes somáticas de nucleotídeo único por neurônio por ano.",
+      "limitations": "Estimativas condicionais, não limites físicos universais nem observações de pessoas centenárias extremas. Modelo de quatro órgãos, limiares de falha inferidos, mortalidade basal fixa, sem expansão clonal ou efeitos subletais explícitos. A sensibilidade dos tempos de sobrevivência abrange ordens de magnitude. Não demonstra irreversibilidade de toda mutação nem impossibilidade de manutenção futura. Replicação independente do modelo não verificada.",
+      "barrier": "O01/O09/O13: prevenir deterioração genômica e perda funcional de células de longa duração sob manutenção repetida.",
+      "impact": "Desfavorável à suficiência do rejuvenescimento que ignore mutações somáticas; impacto indeterminado sobre a tese geral de manutenção técnica. Exige investigar prevenção, correção seletiva e preservação funcional neuronal, sem presumir que a arquitetura MBP-2500 resolva esses problemas. Síntese retrospectiva, não notícia de dezembro.",
+      "source": {
+        "name": "Efimov et al., Somatic mutations impose an entropic upper bound on human lifespan, npj Aging (2026)",
+        "url": "https://doi.org/10.1038/s41514-026-00421-6"
+      }
+    },
+    {
       "id": "2026-12-23-bioquantica-spin",
       "title": "Biologia quântica experimental: sensoriamento e controle molecular por dinâmica de spin",
       "published_at": "2026-12-23",
