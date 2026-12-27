@@ -1,6 +1,47 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "events": [
+    {
+      "id": "evt-2026-08-10-adaptive-cognitive-architectures",
+      "date": "2026-12-26",
+      "event_date": "2026-08-10",
+      "published_at": "2026-12-26",
+      "recorded_at": "2026-12-26",
+      "updated_at": "2026-12-26",
+      "topic": "agi",
+      "status": "confirms",
+      "title": "Da memória contextual à aprendizagem contínua: a emergência das arquiteturas cognitivas adaptativas",
+      "summary": "A Pathway apresentou em setembro de 2025 a arquitetura Dragon Hatchling (BDH), baseada em interações neurais locais, atividade esparsa e memória de trabalho inspirada na plasticidade hebbiana. Em agosto de 2026, o preprint BDH-CQ apresentou raciocínio iterativo latente e adaptação a exemplos por atualização da memória recorrente, mantendo fixos os parâmetros treinados. O modelo especializado de 150 milhões de parâmetros obteve 29,5% pass@2 no ARC-AGI-1 segundo os autores. Trabalhos complementares, como Titans, TTT e Nested Learning, investigam atualização de módulos de memória durante a execução e diferentes escalas temporais de aprendizagem.",
+      "impact": "Reforça a investigação de arquiteturas adaptativas como possível componente da AGI. Distinguir memória contextual, atualização neural durante inferência, consolidação entre sessões, aprendizagem contínua generalizada e autoaperfeiçoamento autônomo. Os primeiros mecanismos possuem evidência experimental, mas os resultados BDH-CQ não demonstram os três últimos. Acompanhar retenção, interferência entre tarefas, generalização, estabilidade, custo integral e reprodução independente. Complementa as pesquisas sobre inteligência corporal e computação neuromórfica na linha continual-learning-neuromorphic-intelligence, sem revisão da timeline.",
+      "timeline": [
+        "2025–2026 — Evidências experimentais de memória neural adaptativa e raciocínio recorrente.",
+        "2027–2028 — Acompanhar consolidação persistente e generalização entre tarefas.",
+        "2029–2030 — Avaliar aprendizagem contínua robusta e sua contribuição à IA pesquisadora, sem antecipar previsões."
+      ],
+      "maturity": "Preprints da Pathway e pesquisas acadêmicas complementares. O código público BDH é demonstrativo e não inclui os modelos avançados ou checkpoints necessários para reproduzir seus resultados. A avaliação independente por caixa-preta mencionada pela empresa não foi examinada diretamente. Não comprova AGI ou aprendizagem permanente.",
+      "source": {
+        "name": "Engdahl et al. — BDH-CQ: In-Context Learning with Recurrent Latent Reasoning",
+        "url": "https://arxiv.org/abs/2608.09888"
+      },
+      "related_sources": [
+        {
+          "name": "Kosowski et al. — The Dragon Hatchling",
+          "url": "https://arxiv.org/abs/2509.26507"
+        },
+        {
+          "name": "Pathway — código e limitações de reprodução",
+          "url": "https://github.com/pathwaycom/bdh"
+        },
+        {
+          "name": "Titans: Learning to Memorize at Test Time",
+          "url": "https://arxiv.org/abs/2501.00663"
+        },
+        {
+          "name": "Learning to (Learn at Test Time): RNNs with Expressive Hidden States",
+          "url": "https://arxiv.org/abs/2407.04620"
+        }
+      ]
+    },
     {
       "id": "evt-2026-11-10-embodied-neuromorphic-intelligence",
       "date": "2026-12-22",
