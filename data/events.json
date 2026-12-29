@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "events": [
     {
       "id": "evt-2026-08-10-adaptive-cognitive-architectures",
@@ -222,27 +222,54 @@
       "event_date": "2026-12-20",
       "published_at": "2026-12-20",
       "recorded_at": "2026-12-20",
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-29",
       "topic": "ai",
       "status": "confirms",
-      "title": "A emergência da descoberta matemática verificável por inteligência artificial",
-      "summary": "Entre 4 e 20 de dezembro de 2026, auditorias independentes de Andrew Sutherland (MIT), com Claude Code, documentaram uma sequência de resultados matemáticos de fronteira produzidos com IA. Em 15/12, as verificações da conjectura de Beal, na forma de máximo divisor comum e com enunciado compatível com Formal Conjectures, e de uma nova demonstração de Fermat derivada dela foram aprovadas; o artigo associado utiliza uma prova diferente da formalização. Em 20/12, seis desafios relativos à família 386 da OpenAI passaram por 48 verificações: incluem a igualdade dos postos analítico e algébrico de curvas elípticas sobre os racionais (formulação fraca de Birch–Swinnerton-Dyer, correspondente ao Problema do Milênio), finitude de grupos de Tate–Shafarevich e resultados sobre corpos de funções e curvas elípticas. A fórmula refinada do coeficiente principal sobre os racionais permanece em aberto no caso geral; a hipótese de Riemann para potências simétricas e a extensão ampla da conjectura de Tate estão fora do escopo formalizado. Em outra linha, desenvolvimentos Lean de OpenAI e Anthropic sem código compartilhado foram verificados para contraexemplos à conjectura suave de Poincaré em dimensão quatro, distinta do problema tridimensional resolvido por Perelman. Auditorias de dezembro também aprovaram enunciados específicos ligados a abc, Schanuel, Vojta, Zilber–Pink e à hipótese de Riemann estendida para funções zeta de Dedekind. Esses avanços complementam, sem recontabilizar como novos, os registros anteriores de Navier–Stokes e da hipótese clássica de Riemann.",
-      "impact": "O marco não é o valor monetário dos prêmios nem o volume bruto de manuscritos, mas a repetição de descobertas em problemas abertos acompanhadas de artefatos formais auditáveis, inclusive entre laboratórios distintos. A auditoria de Birch–Swinnerton-Dyer abrangeu 19.775 módulos e cerca de 2,27 milhões de linhas de código não vazio/não comentado, excluindo Mathlib e a biblioteca de Lean; não somar os módulos de cada desafio, pois suas dependências se sobrepõem. Cada desafio foi compilado e confrontado com seu enunciado em ambientes isolados, com múltiplos verificadores e apenas os três axiomas usuais de Lean. Isso fortalece a hipótese de uma fase já observável de descoberta matemática assistida por IA em 2026, anterior à previsão de IA pesquisadora de 2029. Contudo, verificação formal de enunciados definidos não mede originalidade, compreensão humana, produtividade causal líquida, escolha autônoma de agendas ou transferência para ciência experimental. As auditorias adicionais de Schanuel e Zilber–Pink tiveram verificações de desafios aprovadas, mas replays integrais suplementares não concluídos em um dos verificadores. O reconhecimento institucional e a atribuição dos resultados são etapas distintas; em 20/12, o Clay ainda lista BSD como Unsolved e Navier–Stokes e Riemann como Active. Não há fundamento para declarar AGI ou antecipar os marcos gerais de descoberta científica em 2029. Acompanhar formalizações revisadas, reprodutibilidade independente, correspondência exata dos enunciados, retratações, dependências compartilhadas, inteligibilidade, custos de verificação, resultados por unidade de esforço humano e transferência entre disciplinas.",
+      "title": "A consolidação da descoberta matemática verificável por inteligência artificial",
+      "summary": "Entre 4 e 29 de dezembro de 2026, auditorias independentes de Andrew Sutherland (MIT), com Claude Code, documentaram uma sequência de resultados matemáticos de fronteira produzidos com IA. Em 15/12, as verificações da conjectura de Beal, na forma de máximo divisor comum e com enunciado compatível com Formal Conjectures, e de uma nova demonstração de Fermat derivada dela foram aprovadas; o artigo associado utiliza uma prova diferente da formalização. Em 20/12, seis desafios relativos à família 386 da OpenAI passaram por 48 verificações: incluem a igualdade dos postos analítico e algébrico de curvas elípticas sobre os racionais (formulação fraca de Birch–Swinnerton-Dyer, correspondente ao Problema do Milênio), finitude de grupos de Tate–Shafarevich e resultados sobre corpos de funções e curvas elípticas. Naquele momento, a fórmula refinada do coeficiente principal sobre os racionais ainda não havia sido estabelecida no caso geral; a hipótese de Riemann para potências simétricas e a extensão ampla da conjectura de Tate estavam fora do escopo formalizado. Em 24/12, os 48 testes foram repetidos com isolamento mais estrito, novamente com aprovação integral. Em 27/12, a OpenAI publicou oito manuscritos datados de 25/12 e a formalização da família 387, que desenvolvem a cohomologia aritmética sintética e ampliam a BSD para a fórmula do coeficiente principal de curvas elípticas sobre os racionais e de variedades abelianas sobre corpos de números. Em 29/12, Sutherland reportou aprovação de 88/88 verificações de onze desafios, incluindo essas formulações fortes; nove desafios foram concluídos após a aplicação de dois patches às provas, sem mudança dos enunciados. O resultado geral formaliza a função L na região à direita de s=1 e numa vizinhança de 1, não sua continuação meromorfa global nem uma equação funcional geral; a versão com torções de Artin estabelece o posto, não o coeficiente principal torcido. Em outra linha, desenvolvimentos Lean de OpenAI e Anthropic sem código compartilhado foram verificados para contraexemplos à conjectura suave de Poincaré em dimensão quatro, distinta do problema tridimensional resolvido por Perelman. Auditorias de dezembro também aprovaram enunciados específicos ligados a abc, Schanuel, Vojta, Zilber–Pink e à hipótese de Riemann estendida para funções zeta de Dedekind. Esses avanços complementam, sem recontabilizar como novos, os registros anteriores de Navier–Stokes e da hipótese clássica de Riemann.",
+      "impact": "O marco não é o valor monetário dos prêmios nem o volume bruto de manuscritos, mas a repetição de descobertas em problemas abertos acompanhadas de artefatos formais auditáveis, inclusive entre laboratórios distintos. Na família 386, a auditoria abrangeu 19.775 módulos e 2.266.284 linhas efetivas; na família 387, 18.097 módulos e 2.738.913 linhas efetivas, segundo o MIT, excluindo Mathlib e a biblioteca de Lean. As dependências se sobrepõem, inclusive entre famílias; as contagens não devem ser somadas como descobertas distintas. A ampliação da BSD ilustra a contribuição da IA para desenvolver estruturas teóricas e aplicá-las a problemas relacionados, e não apenas propor soluções isoladas. Na versão original da família 387, o verificador oficial não concluiu nove desafios por consumo de memória, mesmo em máquinas de até 1,5 TB. Dois patches fornecidos pelos autores modificaram seis arquivos de prova, preservando os enunciados e seus hashes de exportação; depois, os oito testes por desafio foram aprovados. Cada desafio foi compilado e confrontado com seu enunciado em ambientes isolados, com múltiplos verificadores e apenas os três axiomas usuais de Lean. Isso fortalece a hipótese de uma fase já observável de descoberta matemática assistida por IA em 2026, anterior à previsão de IA pesquisadora de 2029. Contudo, verificação formal de enunciados definidos não mede originalidade, compreensão humana, produtividade causal líquida, escolha autônoma de agendas ou transferência para ciência experimental. As auditorias adicionais de Schanuel e Zilber–Pink tiveram verificações de desafios aprovadas, mas replays integrais suplementares não concluídos em um dos verificadores. Uma segunda auditoria de Michael Rubinstein (Universidade de Waterloo), sobre o commit original, reportou em 29/12 (08:01 UTC) a compilação de 18.108 módulos sem erros, aprovação de 11/11 comparações em cada um dos verificadores con-ron e con-leche e replay oficial de 18.085/18.108 módulos; a verificação completa permanecia em andamento. A auditoria preliminar dos enunciados com IA não substitui o exame de especialistas, especialmente das definições próprias para variedades abelianas e da formulação relativa a Kato. O reconhecimento institucional e a atribuição dos resultados são etapas distintas: o Clay reconheceu a importância histórica da proposta BSD em 23/12 e em 29/12 ainda a classifica como Active. As regras do prêmio exigem publicação qualificada, pelo menos dois anos desde a publicação e aceitação ampla pela comunidade matemática. Não há fundamento para declarar AGI ou antecipar os marcos gerais de descoberta científica em 2029. Acompanhar formalizações revisadas, reprodutibilidade independente, correspondência exata dos enunciados, retratações, dependências compartilhadas, inteligibilidade, custos de verificação, resultados por unidade de esforço humano e transferência entre disciplinas.",
       "timeline": [
         "4–8 dez 2026 — Duas implementações sem código compartilhado da conjectura suave de Poincaré 4D passam por verificação; equivalência dos enunciados analisada pelo auditor.",
         "12–19 dez 2026 — Auditorias de outros enunciados de teoria dos números e geometria aritmética; em 15/12 passam os desafios de Beal e Fermat.",
         "19–20 dez 2026 — Divulgação da família Birch–Swinnerton-Dyer e verificação independente de seis desafios (48/48).",
+        "23–24 dez 2026 — Clay reconhece a importância histórica da proposta BSD; MIT repete os 48 testes da família 386 em máquinas com isolamento mais estrito, todos aprovados.",
+        "27 dez 2026 — OpenAI divulga a família 387, oito manuscritos datados de 25/12, com BSD forte sobre os racionais e sua extensão a variedades abelianas sobre corpos de números.",
+        "29 dez 2026 — MIT conclui 88/88 verificações da família 387 (dois desafios no commit publicado e nove após dois patches sem mudança dos enunciados); auditoria independente de Waterloo mantém verificações adicionais em andamento.",
         "2027–2028 — Acompanhar auditorias independentes adicionais, exposição dos argumentos, reprodução e custo total do ciclo de descoberta.",
         "2029 — Reforça a previsão de agentes pesquisadores acelerando ciclos científicos, sem alterar datas ou confundir matemática formal com pesquisa generalista."
       ],
-      "maturity": "Manuscritos públicos e provas formais com verificação independente dos enunciados descritos; não equivale a revisão por pares de todos os manuscritos, reconhecimento do Clay ou da AMS, nem a reprodução do processo generativo do modelo interno. As verificações de dezembro são heterogêneas e possuem limites explícitos de escopo.",
+      "maturity": "Manuscritos públicos; 48/48 verificações independentes da família 386 e 88/88 da família 387 pelo MIT (esta última no commit 0364b3e06d1c com dois patches para nove desafios). A segunda auditoria, em Waterloo, reforça os resultados e ainda não está concluída. Os testes formais demonstram que as proposições especificadas decorrem dos axiomas usuais de Lean, não que todas as definições correspondam integralmente aos objetos matemáticos pretendidos nem que todos os manuscritos estejam revisados. O reconhecimento pelo Clay, a aceitação pela comunidade e a reprodução do processo de descoberta do modelo interno continuam distintos. A classificação confirms se refere à tendência tecnológica de descoberta matemática assistida por IA, não ao reconhecimento definitivo de cada conjectura.",
       "source": {
-        "name": "Andrew Sutherland (MIT) — Lean exports of OpenAI’s proofs of weak BSD and related results, 20/12/2026",
-        "url": "https://math.mit.edu/~drew/openai-bsd/"
+        "name": "Andrew Sutherland (MIT) — Verificação independente de BSD forte e resultados relacionados (29/12/2026)",
+        "url": "https://math.mit.edu/~drew/full-bsd/"
       },
       "related_sources": [
         {
-          "name": "OpenAI — histórico das famílias 381–386",
+          "name": "Andrew Sutherland (MIT) — Lean exports of OpenAI’s proofs of weak BSD and related results, 20/12/2026",
+          "url": "https://math.mit.edu/~drew/openai-bsd/"
+        },
+        {
+          "name": "OpenAI — escopo da formalização BSD forte (família 387)",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/387.md"
+        },
+        {
+          "name": "Michael Rubinstein (Universidade de Waterloo) — auditoria independente da família 387",
+          "url": "https://mrubinst.github.io/openai-bsd-lean-check/"
+        },
+        {
+          "name": "Universidade de Waterloo — relatório resumido da verificação",
+          "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/"
+        },
+        {
+          "name": "Clay — atualização institucional de 23/12/2026",
+          "url": "https://www.claymath.org/news/millennium-prize-problems-update-2/"
+        },
+        {
+          "name": "Clay — enunciado oficial da conjectura, por Andrew Wiles",
+          "url": "https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf"
+        },
+        {
+          "name": "OpenAI — histórico das famílias 381–387",
           "url": "https://github.com/openai/math/blob/main/history.md"
         },
         {
