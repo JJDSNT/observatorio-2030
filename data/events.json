@@ -1,6 +1,85 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "events": [
+    {
+      "id": "evt-2026-12-31-singularity-year-end",
+      "date": "2026-12-31",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31",
+      "recorded_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "topic": "agi",
+      "status": "confirms",
+      "title": "2026: o ano em que a singularidade deixou de ser uma hipótese distante?",
+      "summary": "Se os anos anteriores foram marcados pela ascensão da inteligência artificial generativa, 2026 consolidou a era da IA agentiva e abriu uma nova fronteira: a descoberta científica.<br><br>As máquinas passaram da geração de conteúdo à execução de tarefas complexas, avançando sobre o próprio processo de produção do conhecimento. Na matemática, particularmente, a <a href=\"https://openai.com/index/sharing-ai-progress-in-mathematics/\" target=\"_blank\" rel=\"noopener noreferrer\">descoberta de teoremas e a construção de demonstrações</a> com auxílio da IA começaram a transformar a maneira de fazer ciência.<br><br>Mas talvez o acontecimento mais significativo do ano tenha sido a crescente participação da inteligência artificial em seu próprio desenvolvimento.<br><br>Em dezembro, a <a href=\"https://www.anthropic.com/research/ai-changing-ai-research\" target=\"_blank\" rel=\"noopener noreferrer\">Anthropic</a> revelou que, ao final de novembro, aproximadamente metade de seu trabalho de pesquisa e desenvolvimento já era conduzido por IA sob supervisão humana. Em fevereiro, essa proporção era inferior a 1%. A <a href=\"https://openai.com/index/research-acceleration-jagged-frontier/\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI</a> também apresentou evidências de uma aceleração no ritmo de evolução das capacidades de seus modelos.<br><br>Ganha forma, assim, um ciclo que durante décadas pertenceu ao campo das especulações futuristas: máquinas inteligentes contribuindo para a construção de máquinas ainda mais inteligentes.<br><br>Nesse contexto, algumas das personalidades mais influentes da inteligência artificial revisaram suas expectativas. <a href=\"https://www.wsj.com/tech/ai/demis-hassabis-ai-deepmind-google-isomorphic-2b4e3153\" target=\"_blank\" rel=\"noopener noreferrer\">Demis Hassabis</a>, cofundador do Google DeepMind e ganhador do Nobel de Química, passou a situar a chegada da inteligência artificial geral (AGI) entre 2028 e 2029. <a href=\"https://importai.substack.com/p/import-ai-476-creativity-and-rsi?r=61xo\" target=\"_blank\" rel=\"noopener noreferrer\">Jack Clark</a>, cofundador da Anthropic, passou a considerar 2027 o ano mais provável para que a IA seja capaz de desenvolver autonomamente sua própria sucessora.<br><br><a href=\"https://a16z.com/podcast/openai-ceo-on-where-ai-takes-us-next/\" target=\"_blank\" rel=\"noopener noreferrer\">Sam Altman</a> declarou que estamos na véspera da singularidade. <a href=\"https://www.youtube.com/watch?v=JtqP8AufO64\" target=\"_blank\" rel=\"noopener noreferrer\">Elon Musk</a> foi além, afirmando que já entramos nela. <a href=\"https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111\" target=\"_blank\" rel=\"noopener noreferrer\">Geoffrey Hinton</a>, por sua vez, voltou a alertar para os desafios de preservar o controle humano diante da possibilidade de uma inteligência superior à nossa.<br><br>Nem todos, entretanto, compartilham a mesma visão sobre o caminho que estamos percorrendo.<br><br><a href=\"https://www.youtube.com/watch?v=ZtYVXLhw778&t=1107s\" target=\"_blank\" rel=\"noopener noreferrer\">Yann LeCun</a> reconhece as extraordinárias conquistas da IA na linguagem, na matemática e na programação, mas não acredita que as arquiteturas atuais sejam o caminho para uma inteligência verdadeiramente geral.<br><br>Uma criança, muito antes de aprender a falar, já desenvolve uma compreensão intuitiva da física do mundo ao seu redor. Para LeCun, aprender como a realidade funciona, antecipar as consequências das próprias ações e adaptar-se a situações desconhecidas são capacidades fundamentais da inteligência. É nessa direção que ele defende uma mudança de paradigma, baseada na construção de modelos de mundo.<br><br>Seu posicionamento acrescenta uma dimensão importante ao debate. Enquanto avançamos sobre os domínios abstratos do conhecimento, a compreensão do mundo físico permanece uma das grandes fronteiras da inteligência artificial.<br><br>É curioso revisitar, diante desse cenário, as antigas previsões de <a href=\"https://podcasts.apple.com/us/podcast/why-agi-is-close-but-not-here-yet-ray-kurzweil-ep-261/id1648228034?i=1000771036778\" target=\"_blank\" rel=\"noopener noreferrer\">Ray Kurzweil</a>, que há décadas situa a chegada da AGI em 2029 e da singularidade em 2045. Independentemente da precisão dessas datas, aquilo que parecia pertencer a um futuro distante tornou-se objeto de discussão e investigação nos principais laboratórios de inteligência artificial.<br><br>Ainda não sabemos se estamos na singularidade, na sua véspera ou simplesmente atravessando um período extraordinário de aceleração tecnológica. Talvez nem sequer exista um instante preciso que possamos identificar como seu início.<br><br>O que sabemos é que 2026 consolidou a inteligência artificial agentiva, transformou a maneira de fazer pesquisa e fortaleceu um dos possíveis mecanismos da singularidade: o autoaperfeiçoamento da inteligência artificial.<br><br>Se até aqui fomos nós que impulsionamos sua evolução, entramos em 2027 diante da perspectiva de que ela própria passe a desempenhar um papel cada vez mais decisivo na construção de seu futuro — e, consequentemente, do nosso.",
+      "impact": "<strong>Avaliação do Observatório:</strong> a síntese de encerramento de 2026 confirma a aceleração da pesquisa em IA e reforça a trajetória de automação cognitiva e de IA pesquisadora. A avaliação externa da <a href=\"https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/\" target=\"_blank\" rel=\"noopener noreferrer\">METR</a> estimou aceleração de 1,9× (IC 95%: 1,5–2,8×) no ritmo de melhoria das capacidades avaliadas dos modelos da Anthropic; a atribuição causal à IA permanece incerta. Nenhum dos 542 fluxos acompanhados pela Anthropic atingiu automação integral como prática habitual. Os novos indicadores internos e as previsões dos especialistas não demonstram AGI, autoaperfeiçoamento recursivo pleno ou singularidade. Preservam-se as datas da timeline vigente.",
+      "timeline": [
+        "2026 — Consolidação da IA agentiva e avanço na pesquisa científica",
+        "2027 — Aproximação da AGI mínima em tarefas digitais",
+        "2028 — AGI digital economicamente relevante",
+        "2029 — Agentes pesquisadores aceleram ciclos de descoberta científica",
+        "2030 — Convergência entre IA e ação física"
+      ],
+      "maturity": "Síntese editorial fundamentada em relatórios internos de pesquisa de dezembro, avaliação externa da METR e declarações prospectivas de pesquisadores e líderes da indústria. As métricas de atividade não equivalem a produtividade causal, e as previsões pessoais não são validação experimental. Complementa os marcos de 21/10, 05/11 e 18/11 sobre AGI e aceleração da pesquisa em IA.",
+      "source": {
+        "name": "Anthropic — How AI is changing AI research (21/12/2026)",
+        "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+      },
+      "related_sources": [
+        {
+          "name": "OpenAI — Research acceleration: The jagged frontier (atualização de 23/12/2026)",
+          "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+        },
+        {
+          "name": "METR — Independent Assessment of AI R&D Acceleration at Anthropic (05/11/2026)",
+          "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+        },
+        {
+          "name": "Wall Street Journal — Entrevista com Demis Hassabis (21/10/2026)",
+          "url": "https://www.wsj.com/tech/ai/demis-hassabis-ai-deepmind-google-isomorphic-2b4e3153"
+        },
+        {
+          "name": "Jack Clark — Import AI 476: Creativity and RSI (12/10/2026)",
+          "url": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi?r=61xo"
+        },
+        {
+          "name": "a16z — OpenAI CEO on Where AI Takes Us Next (06/12/2026)",
+          "url": "https://a16z.com/podcast/openai-ceo-on-where-ai-takes-us-next/"
+        },
+        {
+          "name": "Tim Pool Show — The Singularity is Here with Elon Musk (06/12/2026)",
+          "url": "https://www.youtube.com/watch?v=JtqP8AufO64"
+        },
+        {
+          "name": "ABC News — Entrevista com Geoffrey Hinton (27/12/2026)",
+          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111"
+        },
+        {
+          "name": "MBZUAI — AI pioneers dismiss industry’s race for AGI (12/12/2026)",
+          "url": "https://mbzuai.ac.ae/news-events/news/ai-pioneers-dismiss-industrys-race-agi"
+        },
+        {
+          "name": "MBZUAI — AI Frontiers Summit: Rethinking AGI (gravação integral, 13/12/2026)",
+          "url": "https://www.youtube.com/watch?v=ZtYVXLhw778&t=1107s"
+        },
+        {
+          "name": "Moonshots with Peter Diamandis — Why AGI Is Close but Not Here Yet | Ray Kurzweil (03/06/2026)",
+          "url": "https://podcasts.apple.com/us/podcast/why-agi-is-close-but-not-here-yet-ray-kurzweil-ep-261/id1648228034?i=1000771036778"
+        },
+        {
+          "name": "OpenAI — Sharing AI progress in mathematics (06/10/2026)",
+          "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/"
+        },
+        {
+          "name": "Simons Foundation — Simons Foundation Launches $15M Effort To Help Mathematicians Navigate AI Era (15/10/2026)",
+          "url": "https://www.simonsfoundation.org/news/simons-foundation-launches-15m-effort-to-help-mathematicians-navigate-ai-era/"
+        },
+        {
+          "name": "Anthropic — Updating the alignment and AI R&D risk assessments (10/12/2026)",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ]
+    },
     {
       "id": "evt-2026-08-10-adaptive-cognitive-architectures",
       "date": "2026-12-26",
