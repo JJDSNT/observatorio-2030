@@ -98,6 +98,16 @@ main { scroll-margin-top: 72px; padding-top: 46px; }
 .topic-pair .topic { min-height: 150px; }
 
 .events { margin-bottom: 90px; }
+.event-year { margin: 0 0 18px; }
+.event-year-summary { display: flex; align-items: center; gap: 12px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); cursor: pointer; list-style: none; }
+.event-year-summary::-webkit-details-marker { display: none; }
+.event-year-summary::after { content: ""; flex: none; width: 9px; height: 9px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg); transition: transform .15s ease; }
+.event-year[open] > .event-year-summary::after { transform: rotate(45deg); }
+.event-year-summary:hover { border-color: var(--accent); }
+.event-year-summary:focus-visible { outline: 2px solid var(--accent2); outline-offset: 3px; }
+.event-year-title { font-size: 21px; font-weight: 800; color: var(--accent); }
+.event-year-count { margin-left: auto; font-size: 13px; color: var(--muted); }
+.event-year-items { padding-top: 1px; padding-bottom: 1px; }
 .empty { padding: 40px; border: 1px dashed var(--line); border-radius: 14px; text-align: center; color: var(--muted); }
 .event { border-left: 3px solid var(--accent); padding: 5px 0 5px 20px; margin: 25px 0; }
 .event { scroll-margin-top: 90px; }

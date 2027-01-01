@@ -226,6 +226,8 @@ function route() {
     const target = document.getElementById(`marco-${eventId}`);
     document.querySelectorAll('.event.targeted').forEach(item => item.classList.remove('targeted'));
     if (target) {
+      const archive = target.closest('details.event-year');
+      if (archive) archive.open = true;
       target.classList.add('targeted');
       requestAnimationFrame(() => target.scrollIntoView({ block: 'start', behavior: 'auto' }));
     }
@@ -304,13 +306,24 @@ Promise.all([get('data/timeline.json'), get('data/topics.json'), get('data/event
   const allGroups = [...topicGroups, ...(topicsByGroup.has('other') ? [{ id: 'other', label: 'OTHER TOPICS', title: 'Outros tópicos' }] : [])];
   document.querySelector('#topics').innerHTML = allGroups.filter(group => topicsByGroup.get(group.id)?.length).map(group => `<section class="topic-group"><div class="topic-group-head"><span>${group.label}</span><h3>${group.title}</h3></div><div class="topic-pair">${topicsByGroup.get(group.id).map(topic => `<article class="topic"><h3>${topic.name}</h3><p>${topic.watch}</p></article>`).join('')}</div></section>`).join('');
 
-    const formatDate = date => date ? new Date(`${date}T12:00:00`).toLocaleDateString('pt-BR') : 'não confirmada';
+  const formatDate = date => date ? new Date(`${date}T12:00:00`).toLocaleDateString('pt-BR') : 'não confirmada';
   const labels = { confirms: 'Confirma', accelerates: 'Antecipa', delays: 'Atrasa', contradicts: 'Contradiz', under_review: 'Em validação' };
   const sortedEvents = [...events.events].sort((a, b) => (b.published_at || b.date || '').localeCompare(a.published_at || a.date || ''));
-  document.querySelector('#events').innerHTML = sortedEvents.length ? sortedEvents.map(event => {
+  const eventYears = new Map();
+  for (const event of sortedEvents) {
+    const publicationDate = event.published_at || event.date || '';
+    const year = /^\d{4}-/.test(publicationDate) ? publicationDate.slice(0, 4) : 'Sem ano';
+    if (!eventYears.has(year)) eventYears.set(year, []);
+    eventYears.get(year).push(event);
+  }
+  const renderEvent = event => {
     const years = Array.isArray(event.timeline) ? event.timeline.join(' · ') : (event.timeline_year || 'Marco ainda não vinculado');
     const dates = [event.published_at ? `Divulgado em ${formatDate(event.published_at)}` : 'Divulgação original não confirmada', event.event_date && event.event_date !== event.published_at ? `Ocorrido em ${formatDate(event.event_date)}` : ''].filter(Boolean).join(' · ');
     return `<article class="event" id="marco-${event.id}"><span class="tag">${labels[event.status] || 'Em acompanhamento'}</span><div class="event-heading"><h3>${event.title}</h3><button type="button" class="event-share" data-event-id="${event.id}" aria-label="Compartilhar marco" title="Compartilhar marco">${shareIcon}</button></div><small>${dates} · ${event.topic}</small><p><strong>Timeline:</strong> ${years}</p><p>${event.summary}</p>${event.impact ? `<p>${event.impact}</p>` : ''}${event.source?.url ? `<p><a href="${event.source.url}" target="_blank" rel="noopener noreferrer">Fonte: ${event.source.name || 'Consultar'}</a></p>` : ''}</article>`;
+  };
+  document.querySelector('#events').innerHTML = sortedEvents.length ? [...eventYears.entries()].map(([year, group], index) => {
+    const count = `${group.length} ${group.length === 1 ? 'publicação' : 'publicações'}`;
+    return `<details class="event-year"${index === 0 ? ' open' : ''}><summary class="event-year-summary"><span class="event-year-title">${year}</span><span class="event-year-count">${count}</span></summary><div class="event-year-items">${group.map(renderEvent).join('')}</div></details>`;
   }).join('') : '<div class="empty">Nenhum marco registrado ainda.</div>';
   eventsRendered = true;
   route();

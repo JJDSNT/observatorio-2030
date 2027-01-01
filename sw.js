@@ -1,4 +1,4 @@
-const CACHE = 'observatorio-2030-v6';
+const CACHE = 'observatorio-2030-v7';
 const SHELL = [
   './',
   './index.html',

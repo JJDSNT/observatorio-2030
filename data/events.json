@@ -1,6 +1,140 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "events": [
+    {
+      "id": "evt-2027-01-01-agentic-science",
+      "date": "2027-01-01",
+      "event_date": "2026-12-31",
+      "published_at": "2027-01-01",
+      "recorded_at": "2027-01-01",
+      "updated_at": "2027-01-01",
+      "topic": "ai",
+      "status": "confirms",
+      "title": "2027: o ano da ciência agentiva?",
+      "summary": "Se 2025 foi marcado pela emergência dos agentes de inteligência artificial, 2026 representou sua consolidação. Ao longo do ano, porém, algo ainda mais significativo começou a tomar forma: a participação da inteligência artificial na expansão das próprias fronteiras do conhecimento humano.<br><br>Os últimos dias de dezembro nos ofereceram uma perspectiva particularmente instigante. Um autor anônimo publicou mais de 18 milhões de linhas de demonstrações matemáticas formalizadas, reivindicando avanços em uma das questões mais abrangentes da matemática moderna: o programa de Langlands.<br><br>A dimensão do trabalho chegou a ultrapassar os limites de um dos sistemas utilizados para verificá-lo. Uma <a href=\"https://math.mit.edu/~drew/gln/\" target=\"_blank\" rel=\"noopener noreferrer\">auditoria independente conduzida pelo matemático Andrew Sutherland, do MIT</a> registrou seis verificações bem-sucedidas e duas inconclusivas por limitações computacionais. Embora ainda seja necessário confirmar a correspondência entre as demonstrações e os problemas matemáticos originais, o episódio revela a extraordinária escala que essas investigações podem alcançar.<br><br>A transformação, entretanto, não se restringe à matemática.<br><br>Em novembro, a <a href=\"https://www.anthropic.com/research/claude-black-hole-physics\" target=\"_blank\" rel=\"noopener noreferrer\">Anthropic apresentou dois resultados de pesquisa</a> relacionados à física dos buracos negros e à gravidade quântica. Para desenvolvê-los, agentes trabalharam durante semanas, compartilharam descobertas e estabeleceram conexões entre problemas distintos.<br><br>Em dezembro, pesquisadores também utilizaram o <a href=\"https://openai.com/index/gpt-ada-physics/\" target=\"_blank\" rel=\"noopener noreferrer\">GPT-Ada, da OpenAI</a>, para avançar sobre questões relacionadas à expansão acelerada do universo e à simulação das interações entre partículas fundamentais.<br><br>Começa a ganhar forma uma nova maneira de fazer ciência.<br><br>A inteligência artificial passa a participar da formulação de hipóteses, da exploração de alternativas, da realização de cálculos e da construção de teorias. Sua integração com laboratórios robotizados abre ainda a possibilidade de confrontar essas hipóteses com a própria natureza.<br><br>Não estamos, contudo, diante de pesquisadores artificiais plenamente confiáveis. Estudos recentes ainda revelam limitações importantes na condução autônoma de investigações complexas e na interpretação de evidências.<br><br>A ciência agentiva, uma das expectativas para 2026, talvez encontre em 2027 seu verdadeiro momento de afirmação. Não necessariamente porque as primeiras descobertas acontecerão neste ano, mas porque elas poderão deixar de ser acontecimentos excepcionais e passar a integrar um processo recorrente de produção científica.<br><br>As implicações dessa transformação tornam-se ainda mais profundas quando consideramos que a própria inteligência artificial é objeto de investigação científica.<br><br>O que acontecerá quando máquinas capazes de produzir conhecimento começarem a utilizar suas descobertas para ampliar a própria capacidade de descobrir?<br><br>Talvez 2027 nos ofereça os primeiros elementos para compreender a dimensão dessa transformação.",
+      "impact": "<strong>Avaliação do Observatório:</strong> os avanços reforçam a hipótese de que agentes pesquisadores podem acelerar ciclos de descoberta antes da previsão-base de 2029. Em dezembro, o <a href=\"https://arxiv.org/abs/2612.18501\" target=\"_blank\" rel=\"noopener noreferrer\">OpenPhysics-Bench</a> relatou avanços além das referências anteriores em 30 dos 41 problemas em aberto, ao longo de 1.200 execuções com 20 configurações; isso não equivale a 30 soluções completas nem à taxa de sucesso em uma tentativa. Já o <a href=\"https://arxiv.org/abs/2612.13502\" target=\"_blank\" rel=\"noopener noreferrer\">AI4Sci-Bench</a> obteve, com o melhor modelo, 24,3% de sucesso por tentativa em tarefas científicas de ponta a ponta; o <a href=\"https://arxiv.org/abs/2612.50691\" target=\"_blank\" rel=\"noopener noreferrer\">estudo ADL</a> de 31/12 revelou limites em experimentação física prolongada com vários instrumentos. Os três são preprints. A OpenAI declarou em setembro ter atingido sua meta de pesquisador em nível de estágio, sob direção humana; não demonstrou um pesquisador generalista plenamente autônomo. O marco confirma a trajetória qualitativa de ciência agentiva, não a solução definitiva de Langlands, AGI ou singularidade. Acompanhar em 2027 recorrência, reprodutibilidade, originalidade, custo total, autonomia, replicação experimental independente e papel da supervisão humana. A previsão-base permanece inalterada.",
+      "timeline": [
+        "2026 — Consolidação da IA agentiva e demonstrações de descoberta científica, inclusive em matemática e física.",
+        "2027 — Acompanhar expansão, recorrência e escala dos ciclos de ciência agentiva; autonomia e validação independentes permanecem critérios decisivos.",
+        "2029 — Reforça a previsão de agentes pesquisadores acelerando ciclos de descoberta científica, sem antecipar formalmente a data."
+      ],
+      "maturity": "Síntese editorial de evidências de pesquisa e medições preliminares. O desafio anônimo constantterm/gln teve seis de oito verificações aprovadas pelo MIT em 31/12/2026; dois testes com con-ron não concluíram por limite interno de tamanho, e a equivalência semântica dos enunciados segue em aberto. A autoria e o papel específico da IA naquela biblioteca não estão comprovados. Os resultados de física de Anthropic e OpenAI foram divulgados em preprints; não demonstram compreensão geral da realidade física. Benchmark de pesquisa e casos selecionados não substituem replicação independente.",
+      "source": {
+        "name": "Andrew Sutherland (MIT) — Verification files for Lean proofs of Langlands reciprocity for GLn and related results (atualização 31/12/2026)",
+        "url": "https://math.mit.edu/~drew/gln/"
+      },
+      "related_sources": [
+        {
+          "name": "Repositório constantterm/gln — formalização anônima",
+          "url": "https://github.com/constantterm/gln"
+        },
+        {
+          "name": "OpenAI — The arithmetic tensor curve, Paper VIII (30/12/2026)",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VIII/README.md"
+        },
+        {
+          "name": "Anthropic — Claude solves two open problems in the physics of black holes (17/11/2026)",
+          "url": "https://www.anthropic.com/research/claude-black-hole-physics"
+        },
+        {
+          "name": "OpenAI — GPT-Ada helps physicists make progress on decades-old problems (21/12/2026)",
+          "url": "https://openai.com/index/gpt-ada-physics/"
+        },
+        {
+          "name": "OpenPhysics-Bench (11/12/2026)",
+          "url": "https://arxiv.org/abs/2612.18501"
+        },
+        {
+          "name": "AI4Sci-Bench (08/12/2026)",
+          "url": "https://arxiv.org/abs/2612.13502"
+        },
+        {
+          "name": "Verifiable autonomous experimentation across virtual and physical laboratories (31/12/2026)",
+          "url": "https://arxiv.org/abs/2612.50691"
+        },
+        {
+          "name": "OpenAI — Research acceleration: The view inside OpenAI (06/09/2026)",
+          "url": "https://openai.com/index/research-acceleration-view-inside-openai/"
+        },
+        {
+          "name": "Yann LeCun — World models: Enabling the next AI revolution (13/11/2026)",
+          "url": "https://doi.org/10.1002/aaai.70110"
+        },
+        {
+          "name": "Google Research — Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
+          "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2027-01-01-spacex-lunarlink",
+      "date": "2027-01-01",
+      "event_date": "2026-12-28",
+      "published_at": "2027-01-01",
+      "recorded_at": "2027-01-01",
+      "updated_at": "2027-01-01",
+      "topic": "cislunar",
+      "status": "confirms",
+      "title": "Lunarlink: da exploração lunar à infraestrutura cislunar",
+      "summary": "Durante décadas, viajar à Lua significou levar consigo praticamente tudo o que seria necessário para sobreviver, comunicar-se e operar em sua superfície.<br><br>Essa realidade poderá começar a mudar.<br><br>Nos últimos dias de 2026, a <a href=\"https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/\" target=\"_blank\" rel=\"noopener noreferrer\">SpaceX apresentou às autoridades regulatórias norte-americanas</a> uma proposta para a implantação de uma constelação de 605 satélites destinada a estabelecer uma infraestrutura de comunicação entre a Terra e a Lua.<br><br>Denominado Lunarlink, o projeto prevê 288 satélites em órbita lunar e outros 317 distribuídos pelo espaço cislunar, atendendo tanto às operações na superfície da Lua quanto às espaçonaves em trânsito.<br><br>A iniciativa é particularmente interessante porque não procura simplesmente viabilizar uma missão espacial. Ela parte da perspectiva de que haverá missões suficientes para justificar uma infraestrutura compartilhada e permanente.<br><br>A ideia, naturalmente, não é inédita.<br><br>A China já utiliza satélites de retransmissão do programa <a href=\"https://www.cnsa.gov.cn/english/n6465652/n6465653/c10489434/content.html\" target=\"_blank\" rel=\"noopener noreferrer\">Queqiao</a> para apoiar suas missões lunares. A Agência Espacial Europeia desenvolve o programa <a href=\"https://resilience.esa.int/moon-projects/moonlight\" target=\"_blank\" rel=\"noopener noreferrer\">Moonlight</a>, concebido para oferecer serviços de comunicação e navegação, enquanto a NASA trabalha na construção do <a href=\"https://www.nasa.gov/communicating-with-missions/lunanet/\" target=\"_blank\" rel=\"noopener noreferrer\">LunaNet</a>, uma arquitetura interoperável de serviços lunares.<br><br>O que diferencia a proposta da SpaceX é sua escala e a perspectiva de integração com a infraestrutura Starlink já existente ao redor da Terra.<br><br>Imagine pesquisadores de uma universidade operando um veículo robótico na superfície lunar sem precisar construir toda uma infraestrutura própria de comunicação. Ou equipamentos científicos transmitindo continuamente suas observações, enquanto diferentes organizações compartilham os mesmos serviços de conectividade e navegação.<br><br>A existência dessa infraestrutura poderia reduzir as barreiras de acesso à Lua e favorecer o surgimento de novas atividades científicas, comerciais e industriais.<br><br>A proposta ainda precisa superar importantes desafios regulatórios, tecnológicos e econômicos. Sua implantação dependerá também do amadurecimento da logística espacial que a Starship pretende viabilizar.<br><br>Entretanto, sua própria concepção já sinaliza uma mudança importante na maneira como começamos a pensar a exploração espacial.<br><br>Se as primeiras missões lunares foram concebidas como expedições a um destino distante, as próximas poderão integrar um ambiente progressivamente conectado, com serviços compartilhados e operações contínuas.<br><br>A Lua começa a ser vista não apenas como um lugar a ser visitado, mas como uma extensão do espaço econômico e tecnológico da humanidade.<br><br>E talvez seja justamente a construção dessa infraestrutura, mais do que a próxima chegada de astronautas à superfície lunar, que marque o início de uma nova era da exploração espacial.",
+      "impact": "<strong>Avaliação do Observatório:</strong> o pedido regulatório SAT-LOA-20261228-00510, apresentado em 28/12/2026, reforça o vetor de infraestrutura cislunar até 2030. Não é a primeira infraestrutura de retransmissão lunar: a China lançou Queqiao-2 em 2024, o <a href=\"https://resilience.esa.int/moon-projects/moonlight\" target=\"_blank\" rel=\"noopener noreferrer\">Moonlight</a> prevê uma arquitetura escalável inicial de cinco satélites e a NASA contratou serviços de retransmissão da Intuitive Machines em 2024. A <a href=\"https://www.nasa.gov/directorates/somd/space-communications-navigation-program/lunanet-interoperability-specification/\" target=\"_blank\" rel=\"noopener noreferrer\">especificação LunaNet</a> busca interoperabilidade entre operadores e serviços; a adesão efetiva de Lunarlink não está demonstrada. A diferença da iniciativa da SpaceX está na escala proposta e na integração prevista por enlaces ópticos com Starlink. É uma proposta, não uma rede operacional; ainda não há autorização confirmada, calendário público, financiamento ou custos demonstrados. Recuperação integral da Starship não equivale a reutilização recorrente ou logística lunar madura. Monitorar status da FCC, demonstrações de Starship e transferência orbital de propelente, primeiro satélite ou serviço piloto, cobertura, navegação, disponibilidade, interoperabilidade e demanda comercial. Mantém-se a previsão-base de 2030.",
+      "timeline": [
+        "2026 — Pedido de autorização Lunarlink: 605 satélites propostos, sem implantação demonstrada.",
+        "2027 — Lunar Pathfinder tem lançamento previsto pela ESA; acompanhar autorização Lunarlink, protótipos, transporte orbital e interoperabilidade.",
+        "2028–2030 — Reforça a tendência de desenvolvimento de infraestrutura cislunar EUA–China e internacional; não pressupõe constelação integral operacional em 2030."
+      ],
+      "maturity": "Pedido regulatório público reportado por Reuters e imprensa especializada, registrado em 28/12/2026 sob SAT-LOA-20261228-00510. Os anexos técnicos da FCC não puderam ser lidos diretamente nesta revisão. Os números 288/317 são corroborados por diferentes veículos. Aprovação, cronograma, financiamento, disponibilidade, navegação e implantação efetiva ainda não demonstrados. A classificação confirms refere-se ao movimento de formação de infraestrutura, não ao serviço operacional.",
+      "source": {
+        "name": "Reuters — SpaceX seeks US approval for Lunarlink satellite network around moon (29/12/2026)",
+        "url": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/"
+      },
+      "related_sources": [
+        {
+          "name": "FCC — ICFS application SAT-LOA-20261228-00510",
+          "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-LOA-20261228-00510"
+        },
+        {
+          "name": "Story From Space — resumo técnico e links dos anexos da FCC (30/12/2026)",
+          "url": "https://storyfromspace.com/news/spacex-lunarlink-605-satellite-lunar-network/"
+        },
+        {
+          "name": "Data Center Dynamics — Lunarlink deployment (31/12/2026)",
+          "url": "https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/"
+        },
+        {
+          "name": "CNSA — Queqiao-2 (20/03/2024)",
+          "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10489434/content.html"
+        },
+        {
+          "name": "ESA — Moonlight",
+          "url": "https://resilience.esa.int/moon-projects/moonlight"
+        },
+        {
+          "name": "ESA — Lunar Pathfinder",
+          "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/lunar-science-tech-demos/lunar-pathfinder"
+        },
+        {
+          "name": "NASA — LunaNet",
+          "url": "https://www.nasa.gov/communicating-with-missions/lunanet/"
+        },
+        {
+          "name": "NASA — LunaNet Interoperability Specification",
+          "url": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/lunanet-interoperability-specification/"
+        },
+        {
+          "name": "NASA — Near Space Network lunar relay services contract (17/09/2024)",
+          "url": "https://www.nasa.gov/news-release/nasa-selects-lunar-relay-contractor-for-near-space-network-services/"
+        },
+        {
+          "name": "NASA — Artemis lander development for 2028 Moon missions",
+          "url": "https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/"
+        },
+        {
+          "name": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
     {
       "id": "evt-2026-12-31-singularity-year-end",
       "date": "2026-12-31",
