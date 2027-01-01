@@ -109,14 +109,19 @@ main { scroll-margin-top: 72px; padding-top: 46px; }
 .event-year-count { margin-left: auto; font-size: 13px; color: var(--muted); }
 .event-year-items { padding-top: 1px; padding-bottom: 1px; }
 .empty { padding: 40px; border: 1px dashed var(--line); border-radius: 14px; text-align: center; color: var(--muted); }
-.event { border-left: 3px solid var(--accent); padding: 5px 0 5px 20px; margin: 25px 0; }
-.event { scroll-margin-top: 90px; }
+.event { position: relative; border-left: 3px solid var(--line); padding: 6px 0 6px 14px; margin: 8px 0; scroll-margin-top: 90px; }
+.event:has(> .event-disclosure[open]) { border-left-color: var(--accent); }
 .event.targeted { border-left-color: var(--accent2); background: linear-gradient(90deg, rgba(120, 169, 255, .12), transparent 80%); border-radius: 0 10px 10px 0; }
-.event small { color: var(--muted); }
-.event h3 { margin: 6px 0; }
-.event-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
-.event-heading h3 { flex: 1; min-width: 0; }
-.event-share { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; padding: 0; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--muted); cursor: pointer; }
+.event-title { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 8px 56px 8px 0; cursor: pointer; list-style: none; }
+.event-title::-webkit-details-marker { display: none; }
+.event-title::before { content: ""; flex: none; width: 8px; height: 8px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg); transition: transform .15s ease; }
+.event-disclosure[open] > .event-title::before { transform: rotate(45deg); }
+.event-title:hover { color: var(--accent); }
+.event-title:focus-visible { outline: 2px solid var(--accent2); outline-offset: 2px; border-radius: 6px; }
+.event-title h3 { flex: 1; min-width: 0; margin: 0; overflow-wrap: anywhere; }
+.event-content { padding: 10px 0 8px; }
+.event-content small { display: block; color: var(--muted); margin-top: 4px; }
+.event-share { position: absolute; top: 6px; right: 0; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--muted); cursor: pointer; }
 .event-share:hover { color: var(--accent); border-color: var(--accent); }
 .event-share:focus-visible { outline: 2px solid var(--accent2); outline-offset: 2px; }
 .share-status { color: var(--accent); font-size: 13px; }

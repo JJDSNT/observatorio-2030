@@ -228,6 +228,8 @@ function route() {
     if (target) {
       const archive = target.closest('details.event-year');
       if (archive) archive.open = true;
+      const disclosure = target.querySelector('details.event-disclosure');
+      if (disclosure) disclosure.open = true;
       target.classList.add('targeted');
       requestAnimationFrame(() => target.scrollIntoView({ block: 'start', behavior: 'auto' }));
     }
@@ -319,7 +321,7 @@ Promise.all([get('data/timeline.json'), get('data/topics.json'), get('data/event
   const renderEvent = event => {
     const years = Array.isArray(event.timeline) ? event.timeline.join(' · ') : (event.timeline_year || 'Marco ainda não vinculado');
     const dates = [event.published_at ? `Divulgado em ${formatDate(event.published_at)}` : 'Divulgação original não confirmada', event.event_date && event.event_date !== event.published_at ? `Ocorrido em ${formatDate(event.event_date)}` : ''].filter(Boolean).join(' · ');
-    return `<article class="event" id="marco-${event.id}"><span class="tag">${labels[event.status] || 'Em acompanhamento'}</span><div class="event-heading"><h3>${event.title}</h3><button type="button" class="event-share" data-event-id="${event.id}" aria-label="Compartilhar marco" title="Compartilhar marco">${shareIcon}</button></div><small>${dates} · ${event.topic}</small><p><strong>Timeline:</strong> ${years}</p><p>${event.summary}</p>${event.impact ? `<p>${event.impact}</p>` : ''}${event.source?.url ? `<p><a href="${event.source.url}" target="_blank" rel="noopener noreferrer">Fonte: ${event.source.name || 'Consultar'}</a></p>` : ''}</article>`;
+    return `<article class="event" id="marco-${event.id}"><details class="event-disclosure"><summary class="event-title"><h3>${event.title}</h3></summary><div class="event-content"><span class="tag">${labels[event.status] || 'Em acompanhamento'}</span><small>${dates} · ${event.topic}</small><p><strong>Timeline:</strong> ${years}</p><p>${event.summary}</p>${event.impact ? `<p>${event.impact}</p>` : ''}${event.source?.url ? `<p><a href="${event.source.url}" target="_blank" rel="noopener noreferrer">Fonte: ${event.source.name || 'Consultar'}</a></p>` : ''}</div></details><button type="button" class="event-share" data-event-id="${event.id}" aria-label="Compartilhar marco" title="Compartilhar marco">${shareIcon}</button></article>`;
   };
   document.querySelector('#events').innerHTML = sortedEvents.length ? [...eventYears.entries()].map(([year, group], index) => {
     const count = `${group.length} ${group.length === 1 ? 'publicação' : 'publicações'}`;
