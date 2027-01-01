@@ -29,6 +29,10 @@ function route() {
     try { id = decodeURIComponent(hash.slice('marco='.length)); } catch (_) { return; }
     const target = document.getElementById('marco-' + id);
     if (target) {
+      const archive = target.closest('details.event-year');
+      if (archive) archive.open = true;
+      const disclosure = target.querySelector('details.event-disclosure');
+      if (disclosure) disclosure.open = true;
       target.classList.add('targeted');
       requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
     }
@@ -53,14 +57,25 @@ Promise.all([load('./data/topics.json'),load('./data/events.json')]).then(([topi
   $('#updated').textContent = data.updated ? 'Última revisão: ' + formatDate(data.updated) : 'Estrutura pronta · aguardando marcos avaliados';
   $('#topics').innerHTML = '<div class="topic-pair">' + topics.topics.map(topic => '<article class="topic"><h3>' + escapeHtml(topic.name) + '</h3><p>' + escapeHtml(topic.watch) + '</p></article>').join('') + '</div>';
   const sorted = [...data.events].sort((a,b) => String(b.published_at || b.date || '').localeCompare(String(a.published_at || a.date || '')));
-  eventsContainer.innerHTML = sorted.length ? sorted.map(item => {
+  const eventYears = new Map();
+  for (const item of sorted) {
+    const publicationDate = String(item.published_at || item.date || '');
+    const year = /^\d{4}-/.test(publicationDate) ? publicationDate.slice(0, 4) : 'Sem ano';
+    if (!eventYears.has(year)) eventYears.set(year, []);
+    eventYears.get(year).push(item);
+  }
+  const renderEvent = item => {
     const dates = [
       item.published_at ? 'Divulgado em ' + formatDate(item.published_at) : 'Divulgação original não confirmada',
       item.event_date && item.event_date !== item.published_at ? 'Ocorrido em ' + formatDate(item.event_date) : '',
     ].filter(Boolean).join(' · ');
     const sourceUrl = item.source?.url;
     const source = typeof sourceUrl === 'string' && /^https?:\/\//i.test(sourceUrl) ? '<p><a href="' + escapeHtml(sourceUrl) + '" target="_blank" rel="noopener noreferrer">Fonte: ' + escapeHtml(item.source.name || 'Consultar') + '</a></p>' : '';
-    return '<article class="event" id="marco-' + escapeHtml(item.id) + '"><span class="tag">' + escapeHtml(item.stage || item.status || 'Evidência em avaliação') + '</span><div class="event-heading"><h3>' + escapeHtml(item.title) + '</h3><button type="button" class="event-share" data-event-id="' + escapeHtml(item.id) + '" aria-label="Compartilhar marco" title="Compartilhar marco">' + shareIcon + '</button></div><small>' + escapeHtml(dates) + '</small><p>' + escapeHtml(item.summary) + '</p>' + (item.barrier ? '<p><strong>Obstáculo enfrentado:</strong> ' + escapeHtml(item.barrier) + '</p>' : '') + (item.impact ? '<p><strong>Impacto na tese 2500:</strong> ' + escapeHtml(item.impact) + '</p>' : '') + (item.limitations ? '<p><strong>Limitações:</strong> ' + escapeHtml(item.limitations) + '</p>' : '') + source + '</article>';
+    return '<article class="event" id="marco-' + escapeHtml(item.id) + '"><details class="event-disclosure"><summary class="event-title"><h3>' + escapeHtml(item.title) + '</h3></summary><div class="event-content"><span class="tag">' + escapeHtml(item.stage || item.status || 'Evidência em avaliação') + '</span><small>' + escapeHtml(dates) + '</small><p>' + escapeHtml(item.summary) + '</p>' + (item.barrier ? '<p><strong>Obstáculo enfrentado:</strong> ' + escapeHtml(item.barrier) + '</p>' : '') + (item.impact ? '<p><strong>Impacto na tese 2500:</strong> ' + escapeHtml(item.impact) + '</p>' : '') + (item.limitations ? '<p><strong>Limitações:</strong> ' + escapeHtml(item.limitations) + '</p>' : '') + source + '</div></details><button type="button" class="event-share" data-event-id="' + escapeHtml(item.id) + '" aria-label="Compartilhar marco" title="Compartilhar marco">' + shareIcon + '</button></article>';
+  };
+  eventsContainer.innerHTML = sorted.length ? [...eventYears.entries()].map(([year, group], index) => {
+    const count = group.length + (group.length === 1 ? ' publicação' : ' publicações');
+    return '<details class="event-year"' + (index === 0 ? ' open' : '') + '><summary class="event-year-summary"><span class="event-year-title">' + escapeHtml(year) + '</span><span class="event-year-count">' + escapeHtml(count) + '</span></summary><div class="event-year-items">' + group.map(renderEvent).join('') + '</div></details>';
   }).join('') : '<div class="empty">Nenhum marco publicado nesta linha ainda. As áreas de monitoramento já estão disponíveis.</div>';
   rendered = true;
   route();
