@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2027-01-01",
   "events": [
+    {
+      "id": "2027-01-01-ciencia-envelhecimento-validacao-clinica",
+      "title": "2027: a ciência do envelhecimento e o desafio da validação clínica",
+      "published_at": "2027-01-01",
+      "topic": "systemic",
+      "stage": "Editorial · perspectiva científica para 2027",
+      "summary": "Entre as muitas questões que acompanharão a ciência em 2027, uma merece particular atenção: até que ponto os processos biológicos associados ao envelhecimento podem ser modificados e suas consequências revertidas?\n\nAo longo de 2026, essa investigação ganhou novos contornos. A reprogramação epigenética parcial chegou aos primeiros ensaios clínicos humanos, enquanto pesquisas em regeneração celular, reparação molecular e manutenção dos tecidos ampliaram nossa compreensão sobre os mecanismos envolvidos na deterioração biológica.\n\nNeste novo ano, poderemos acompanhar a evolução dos estudos da Life Biosciences, a perspectiva de novos ensaios clínicos da NewLimit e o desenvolvimento das iniciativas reunidas pelo XPRIZE Healthspan. São abordagens distintas, que compartilham o interesse pela preservação ou recuperação de funções comprometidas pelo envelhecimento.\n\nParalelamente, a inteligência artificial vem ampliando a capacidade de investigação da biologia, favorecendo a identificação de alvos terapêuticos, a descoberta de moléculas e a exploração de mecanismos celulares.\n\nO avanço dessas pesquisas, contudo, traz consigo uma questão igualmente importante: como distinguir alterações em marcadores biológicos de uma recuperação efetiva e duradoura da funcionalidade do organismo?\n\nÉ justamente nessa distinção que talvez resida um dos futuros pontos de inflexão da ciência da longevidade.\n\nAinda é cedo para determinar quando ou mesmo sob quais condições essa inflexão ocorrerá. O que torna 2027 interessante é a possibilidade de acompanharmos a evolução das evidências científicas que poderão, gradualmente, nos aproximar dela.",
+      "limitations": "Síntese editorial prospectiva, não anúncio de eficácia clínica. O ER-100 está em fase 1; os dados de 56 dias em três participantes foram divulgados pela empresa, sem grupo de controle. O início dos ensaios da NewLimit é uma previsão da empresa. As metas do XPRIZE não são resultados demonstrados. Uma alteração em relógios biológicos não comprova rejuvenescimento sistêmico nem extensão da vida saudável; segurança, recuperação funcional sustentada e replicação continuam por demonstrar.",
+      "barrier": "Demonstrar a correspondência entre modificações biológicas e recuperação funcional clinicamente relevante, com segurança, duração e reprodutibilidade.",
+      "impact": "Perspectiva de monitoramento: acompanhar evidências de recuperação e preservação funcional, distinguindo resultados moleculares, celulares, teciduais e sistêmicos. Não estabelece uma data de inflexão nem altera, por si só, a plausibilidade da hipótese 2500.",
+      "source": {
+        "name": "Experimental Gerontology — Concordance between changes in epigenetic clocks and changes in clinical outcomes in geroscience intervention trials: A systematic review (dezembro de 2026)",
+        "url": "https://doi.org/10.1016/j.exger.2026.113367"
+      },
+      "related_sources": [
+        {
+          "name": "ClinicalTrials.gov — ER-100 (NCT07290244), fase 1",
+          "url": "https://clinicaltrials.gov/study/NCT07290244"
+        },
+        {
+          "name": "Life Biosciences — Dados preliminares do ER-100 (08/10/2026)",
+          "url": "https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/"
+        },
+        {
+          "name": "NewLimit — Atualização agosto–outubro de 2026 (desenvolvimento pré-clínico)",
+          "url": "https://blog.newlimit.com/p/2026-summer"
+        },
+        {
+          "name": "XPRIZE Healthspan — 20 equipes finalistas avançam para ensaios clínicos (2026)",
+          "url": "https://www.xprize.org/news/20-healthspan-finalist-teams-advance-in-the-race-to-extend-healthy-aging"
+        },
+        {
+          "name": "Science — Autonomous biomedical research with an artificial intelligence agent (2026)",
+          "url": "https://doi.org/10.1126/science.adz4351"
+        },
+        {
+          "name": "Nature — An AI-native experimental laboratory for autonomous biomolecular operations (2026)",
+          "url": "https://doi.org/10.1038/s41586-026-11228-6"
+        },
+        {
+          "name": "Nature Biotechnology — Integration of proteomic aging clocks in a phase 2a clinical trial supports simultaneous geroprotective assessment (2026)",
+          "url": "https://doi.org/10.1038/s41587-026-03286-y"
+        },
+        {
+          "name": "npj Aging — Redesigning the algorithm of time: a call for integral longevity and personalized geromedicine (02/12/2026)",
+          "url": "https://doi.org/10.1038/s41514-026-00589-x"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-sustentabilidade-informacional",
       "title": "Sustentabilidade informacional cerebral: estabilidade, plasticidade e aprendizagem contínua",
